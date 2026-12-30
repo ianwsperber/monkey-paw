@@ -196,3 +196,31 @@ class Register(unittest.TestCase):
             (root / "effects.json").write_text("{}")
             with self.assertRaises(ValueError):
                 reg.score(root, dest, blind, date(2027, 1, 30))
+
+
+class ClockTest(unittest.TestCase):
+    def test_flags_either_arm_without_comparing_point_tests(self):
+        import clocks
+
+        def item(k, day, p, alt, kind="by"):
+            return dict(
+                id=k,
+                question="Same case?",
+                start=1,
+                end=day,
+                kind=kind,
+                scenario_pct=p,
+                comparison_pct=alt,
+            )
+
+        result = clocks.audit(
+            [
+                item("a", 1, 0.1, 0.2),
+                item("b", 7, 0.5, 0.5),
+                item("c", 8, 0.9, 0.4),
+                item("d", 9, 0, 0, "at"),
+            ]
+        )
+        self.assertEqual(result["flagged"], ["b", "c"])
+        self.assertEqual(len(result["declines"]), 1)
+        self.assertEqual(result["declines"][0]["alternative_pp"], -0.1)

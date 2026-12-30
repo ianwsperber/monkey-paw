@@ -7,6 +7,7 @@ import json
 from datetime import date, timedelta
 from pathlib import Path
 
+import clocks
 import evaluate as ev
 
 
@@ -151,7 +152,23 @@ def freeze(root, dest):
     targets = [dest / name for name in ["summary.json", "blind.csv", "lock.json"]]
     if any(p.exists() for p in targets):
         raise ValueError("Choose an empty destination")
-    ev.write(targets[0], overview(s, rows, m))
+    summary = overview(s, rows, m)
+    check = clocks.audit(
+        dict(
+            id=k,
+            question=r["test"],
+            kind=r["kind"],
+            start=r["start"],
+            end=r["end"],
+            scenario_pct=r["p"] * 100,
+            comparison_pct=r["alternative"] * 100,
+        )
+        for k, r in rows.items()
+        if r["group"] == "outcome"
+    )
+    for k in check["flagged"]:
+        summary["tests"][k].setdefault("warnings", []).append("cumulative_conflict")
+    ev.write(targets[0], summary)
     ev.table(targets[1], blind_rows(s, rows))
     ev.write(
         targets[2],

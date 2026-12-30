@@ -1,0 +1,27 @@
+{
+  "repeated_series": 5,
+  "tested": [
+    "b-focus-2-11",
+    "b-focus-2-15",
+    "b-focus-2-16",
+    "b-focus-2-17",
+    "b-focus-2-26",
+    "b-focus-2-27",
+    "b-focus-2-8",
+    "b-focus-2-9",
+    "gap-1-35",
+    "gap-1-37"
+  ],
+  "flagged": [
+    "b-focus-2-26",
+    "b-focus-2-27"
+  ],
+  "declines": [
+    {
+      "early": "b-focus-2-26",
+      "late": "b-focus-2-27",
+      "scenario_pp": -2.5,
+      "alternative_pp": -1.0
+    }
+  ]
+}

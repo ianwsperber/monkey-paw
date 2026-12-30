@@ -67,3 +67,5 @@ For downstream readers, summary.json separates three ideas.
 - **Why inspect this** shows whether neither reviewer saw the lead on any unaided list, and how far research moved the prompted prior in percentage points. Neither increases the forecast automatically.
 
 The full study retains distributions, citations, panel disagreement, attainment, timing among successes, decomposition, bounds and sensitivity rankings. The compact export changes no probability or user interface.
+
+The compact view also flags `cumulative_conflict` when two by-tests share the same wording and start day but a later direct estimate is lower in either world. Run `python3 benchmarks/surprise/clocks.py STUDY` to see the affected pairs. This checks consistency across different rows, independently of the simulator's within-row timing and accepted hard constraints. It cannot find all rephrasings. Inspect the definitions before interpreting a series. The warning leaves all original probabilities and ranks intact.

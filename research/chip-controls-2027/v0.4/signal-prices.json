@@ -1,0 +1,374 @@
+{
+  "s0": {
+    "kind": "by",
+    "start": 1,
+    "end": 30,
+    "test": "At least one independently operated commercial foundry or outsourced semiconductor assembly and testing provider publishes a new or revised customer-facing compliance notice requiring evidence of an approved-designer application or specifying a below-35-billion-transistor attestation route for qualifying non-HBM transactions completed in 2027. Require a dated operational notice applicable to actual customer submissions.",
+    "p": 0.315,
+    "spread": 0.08999999999999997,
+    "providers": [
+      {
+        "yes": 0.27,
+        "base": 0.035,
+        "first": [
+          8,
+          34,
+          32,
+          26
+        ],
+        "base_first": [
+          15,
+          38,
+          27,
+          20
+        ],
+        "timing_limit": null,
+        "comparison": "comparable",
+        "sources": [
+          "f102",
+          "f112",
+          "f115",
+          "f145",
+          "f151",
+          "f206"
+        ],
+        "why": "The previously adopted application requirement and qualifying below-35-billion-transistor attestation route create concrete reasons to revise customer submission procedures at the beginning of 2027. The 2026-12-23 guidance and its differing temporary-authorization calculation increase the incentive to clarify documentation. Foundries and assembly providers commonly handle sensitive submissions through customer portals, contractual correspondence and existing procedures, limiting observable publication. Some qualifying notices may already have appeared before January. Removing the requirements sharply reduces the incentive, although prepared communications, voluntary verification and subsequent policy changes preserve a small probability. No reliable historical publication rate is supplied. Timing concentrates around the first working weeks, with relatively more early residual activity under removal."
+      },
+      {
+        "yes": 0.36,
+        "base": 0.045,
+        "first": [
+          0.09,
+          0.34,
+          0.31,
+          0.26
+        ],
+        "base_first": [
+          0.16,
+          0.33,
+          0.26,
+          0.25
+        ],
+        "timing_limit": null,
+        "comparison": "comparable",
+        "sources": [
+          "f102",
+          "f112",
+          "f145",
+          "f151",
+          "f206"
+        ],
+        "why": "Existing fabrication due-diligence procedures provide an established channel for customer documentation changes. The post-2026 application condition and qualifying 2027 non-HBM attestation below 35 billion transistors make early January operational updates plausible. The 2026-12-23 guidance and the regulatory text differ regarding calculation of temporary status, potentially prompting clarification. Publication is less certain because suppliers may already have updated customers, use private submission portals or rely on general contractual language. The alternative sharply reduces demand for these exact attestations, although previously prepared notices, voluntary screening and subsequent policy changes preserve a small probability. No supplied evidence establishes a reliable public-notice frequency."
+      }
+    ],
+    "alternative": 0.04,
+    "ends": [
+      1,
+      7,
+      15,
+      30
+    ],
+    "mass": [
+      0.027,
+      0.1071,
+      0.099,
+      0.0819
+    ]
+  },
+  "s1": {
+    "kind": "by",
+    "start": 1,
+    "end": 30,
+    "test": "An official United States enactment record, final regulation or binding executive instrument published during the observation window establishes at least one additional semiconductor or advanced-computing licensing, denial or authorization requirement beyond the measures unconditionally scheduled at the evidence cutoff. Require legally completed adoption and an explicit substantive requirement, whether immediately effective or assigned a later effective date. Exclude enrolled bills, proposals and statements of intent.",
+    "p": 0.94,
+    "spread": 0.019999999999999907,
+    "providers": [
+      {
+        "yes": 0.95,
+        "base": 0.84,
+        "first": [
+          55,
+          38,
+          4,
+          3
+        ],
+        "base_first": [
+          53,
+          38,
+          5,
+          4
+        ],
+        "timing_limit": null,
+        "comparison": "comparable",
+        "sources": [
+          "f15",
+          "f24",
+          "f25",
+          "f26",
+          "f27",
+          "f28",
+          "f98",
+          "f115"
+        ],
+        "why": "Congressional passage by a unanimous recorded House vote, presentment on 2026-12-21, the scheduled congressional sessions and stated presidential intention make completed adoption unusually likely compared with ordinary pending legislation. The constitutional calculation points to 2027-01-01, although intervening action, publication delays and the return exception remain uncertainties. Existing designer provisions alone cannot satisfy the additional-requirement test. I treat the pending bill as contingent subsequent policy in both scenarios because enactment was unconfirmed at the cutoff. The alternative therefore retains substantial enactment probability, with some allowance for implementation of the removal premise to change immediate political or legal decisions. Official publication may follow legal adoption by several days. Other binding instruments provide smaller additional opportunities."
+      },
+      {
+        "yes": 0.93,
+        "base": 0.86,
+        "first": [
+          0.39,
+          0.47,
+          0.09,
+          0.05
+        ],
+        "base_first": [
+          0.38,
+          0.47,
+          0.09,
+          0.06
+        ],
+        "timing_limit": null,
+        "comparison": "comparable",
+        "sources": [
+          "f15",
+          "f25",
+          "f27",
+          "f28",
+          "f122",
+          "f155",
+          "f203",
+          "f206"
+        ],
+        "why": "The supplied records establish congressional passage and presentment on 2026-12-21. The ordinary constitutional calculation reaches 2027-01-01, conditional on presidential inaction and the ability to return the bill. The reported presidential intention and unanimous House vote imply unusually high adoption odds relative to ordinary pending legislation. Enactment itself would establish substantive additional requirements. Official publication could follow the legal event. The alternative removes existing and unconditionally scheduled restrictions while leaving subsequent policy open, so the pending legislation remains capable of qualifying in both worlds. Removal could prompt reconsideration or replacement, producing a modest difference. Earlier enactment, veto, changed congressional circumstances and publication delays remain uncertainties. The supplied primary-source summaries could not be independently refreshed under the no-tools constraint."
+      }
+    ],
+    "alternative": 0.85,
+    "ends": [
+      1,
+      7,
+      15,
+      30
+    ],
+    "mass": [
+      0.4426,
+      0.39905,
+      0.06085,
+      0.037500000000000006
+    ]
+  },
+  "s2": {
+    "kind": "at",
+    "start": 11,
+    "end": 11,
+    "test": "On day 11, both the United States expanded listed-entity affiliates rule and China's previously suspended October 2025 foreign-produced rare-earth restrictions under Announcement 61 remain legally suspended or have been formally withdrawn, as established by operative domestic instruments publicly available by that day. Require separate confirmation for both jurisdictions.",
+    "p": 0.8500000000000001,
+    "spread": 0.07999999999999996,
+    "providers": [
+      {
+        "yes": 0.89,
+        "base": 0.88,
+        "first": null,
+        "base_first": null,
+        "timing_limit": null,
+        "comparison": "comparable",
+        "sources": [
+          "f103",
+          "f113",
+          "f165",
+          "f169",
+          "f174",
+          "f175"
+        ],
+        "why": "Both jurisdictions previously implemented corresponding temporary suspensions, and the 2026-12-24 bilateral announcement supplies strong evidence favoring another coordinated extension. The published instruments establish suspension only through 2027-01-10, so the day-11 test requires additional domestic action in both jurisdictions. Administrative delay, disagreement over implementation and renewed trade friction create correlated failure risks. Removing the semiconductor restrictions could improve diplomatic incentives while reducing the urgency of formally extending the broader American affiliates suspension. Nonapplication of selected American restrictions does not itself establish the legal status of the complete affiliates rule. These competing effects leave the probabilities nearly identical. Historical extensions support a high baseline, although the small number of precedents limits calibration."
+      },
+      {
+        "yes": 0.81,
+        "base": 0.86,
+        "first": null,
+        "base_first": null,
+        "timing_limit": "This is a fixed-date state observation with no timing grid.",
+        "comparison": "comparable",
+        "sources": [
+          "f113",
+          "f165",
+          "f169",
+          "f174",
+          "f177",
+          "f184"
+        ],
+        "why": "Both published suspensions extend through 2027-01-10. The agreement announced on 2026-12-24 strongly favors continued suspension on 2027-01-11, consistent with earlier negotiated extensions. Separate operative domestic instruments remain necessary, and delayed publication in either jurisdiction defeats the joint test. Continued semiconductor restrictions and threatened countermeasures modestly increase the possibility of a breakdown. Removal reduces that pressure while potentially changing bargaining incentives. Nonapplication alone does not establish formal suspension or withdrawal of the broader American affiliates rule. The short implementation interval and uncertain coverage of the bilateral agreement limit confidence."
+      }
+    ],
+    "alternative": 0.87,
+    "ends": [
+      11
+    ],
+    "mass": [
+      0.8500000000000001
+    ]
+  },
+  "s3": {
+    "kind": "by",
+    "start": 1,
+    "end": 30,
+    "test": "At least two independently controlled commercial cloud or data-center providers publish new customer notices requiring ownership, headquarters, end-user or remote-computing eligibility verification as a condition of continuing an existing accelerator-computing service. Require an identifiable service and an explicit compliance deadline, suspension provision or access restriction. Exclude ordinary password, billing and routine identity updates.",
+    "p": 0.305,
+    "spread": 0.030000000000000027,
+    "providers": [
+      {
+        "yes": 0.32,
+        "base": 0.07,
+        "first": [
+          1,
+          13,
+          30,
+          56
+        ],
+        "base_first": [
+          3,
+          20,
+          29,
+          48
+        ],
+        "timing_limit": null,
+        "comparison": "comparable",
+        "sources": [
+          "f10",
+          "f11",
+          "f14",
+          "f185",
+          "f204"
+        ],
+        "why": "The existing worldwide end-use requirements, additional destination controls and 2027-02-17 authorization deadline create incentives for multiple providers to verify continuing customers during January. Recent cloud-provider designations reinforce those incentives. The two-provider threshold and requirement for explicit operational consequences substantially reduce the probability because providers can conduct reviews privately or have issued notices before the window. Under removal, previously prepared notices, independent compliance obligations and subsequent restrictions leave a residual probability. The evidence supplies no measured historical frequency of qualifying public notices, making the estimates especially uncertain. Conditional timing favors later January as providers approach the February deadline."
+      },
+      {
+        "yes": 0.29,
+        "base": 0.08,
+        "first": [
+          0.01,
+          0.11,
+          0.29,
+          0.59
+        ],
+        "base_first": [
+          0.01,
+          0.15,
+          0.31,
+          0.53
+        ],
+        "timing_limit": null,
+        "comparison": "comparable",
+        "sources": [
+          "f10",
+          "f11",
+          "f14",
+          "f185",
+          "f204"
+        ],
+        "why": "The effective 2026-11-19 controls and the 2027-02-17 authorization deadline create incentives for providers to verify existing customers during January. Recent multinational cloud designations reinforce those incentives. However, the historical evidence establishes regulatory exposure without establishing a frequent practice of publishing qualifying notices. Private communications, earlier compliance work, exemptions and the requirement for two independent providers substantially reduce the probability. Removal leaves residual contractual screening, independent foreign requirements and possible subsequent restrictions. Both scenarios allow accelerated verification or reversal before publication."
+      }
+    ],
+    "alternative": 0.07500000000000001,
+    "ends": [
+      1,
+      7,
+      15,
+      30
+    ],
+    "mass": [
+      0.0030499999999999998,
+      0.03675,
+      0.09004999999999999,
+      0.17515
+    ]
+  },
+  "s4": {
+    "kind": "by",
+    "start": 1,
+    "end": 30,
+    "test": "At least one government outside the United States publishes a newly adopted binding restriction on civilian exports of semiconductor inputs, purchases of foreign advanced processors, semiconductor equipment transactions or cross-border accelerator-computing services. Require a named product or service category and an identifiable affected country or supplier class. Exclude unchanged renewals, investigations without remedies, prospective threats and automatic expiration of a previously published suspension.",
+    "p": 0.37,
+    "spread": 0.040000000000000036,
+    "providers": [
+      {
+        "yes": 0.39,
+        "base": 0.21,
+        "first": [
+          3,
+          22,
+          30,
+          45
+        ],
+        "base_first": [
+          3,
+          18,
+          27,
+          52
+        ],
+        "timing_limit": null,
+        "comparison": "comparable",
+        "sources": [
+          "f48",
+          "f52",
+          "f56",
+          "f58",
+          "f67",
+          "f127",
+          "f129",
+          "f138",
+          "f166",
+          "f169",
+          "f174",
+          "f175",
+          "f177"
+        ],
+        "why": "Previous Chinese materials controls, independent European equipment restrictions and established investigation procedures demonstrate multiple pathways to a qualifying foreign measure. Explicit Chinese countermeasure warnings increase near-term adoption risk under continued American restrictions. The broader diplomatic extension agreement, continuing consultations and commercial costs favor restraint or delayed implementation. The test excludes automatic suspension expirations, unchanged renewals and announcements without binding remedies, considerably narrowing the historical comparison. Independent industrial policy, existing investigations and foreign technology-security objectives sustain meaningful probability under removal. The worldwide scope increases opportunities in both scenarios, although historical examples provide insufficient observations for a precise monthly base rate. Timing allows rapid responses followed by more numerous opportunities for formal adoption later in January."
+      },
+      {
+        "yes": 0.35,
+        "base": 0.19,
+        "first": [
+          0.025,
+          0.19,
+          0.32,
+          0.465
+        ],
+        "base_first": [
+          0.025,
+          0.16,
+          0.29,
+          0.525
+        ],
+        "timing_limit": null,
+        "comparison": "comparable",
+        "sources": [
+          "f30",
+          "f31",
+          "f48",
+          "f53",
+          "f56",
+          "f67",
+          "f74",
+          "f131",
+          "f166",
+          "f174",
+          "f177"
+        ],
+        "why": "Historical Chinese materials controls, Dutch equipment restrictions and European dual-use revisions establish recurring independent routes to new binding measures worldwide. China's explicit countermeasure warnings raise near-term adoption risk under continued American restrictions, including responses to existing technology and computing controls. Negotiated suspensions, European preference for consultation and the short observation period constrain that increase. The alternative retains foreign industrial policy, existing investigations, independent security reviews and potential subsequent American measures. Newly adopted restrictions remain possible in either scenario. Automatic suspension expirations, unchanged extensions and threats receive no qualifying probability themselves. Administrative preparation favors later January publication, although rapid action and negotiated reversals remain possible."
+      }
+    ],
+    "alternative": 0.2,
+    "ends": [
+      1,
+      7,
+      15,
+      30
+    ],
+    "mass": [
+      0.010224999999999998,
+      0.07615,
+      0.11449999999999999,
+      0.16912500000000003
+    ]
+  }
+}

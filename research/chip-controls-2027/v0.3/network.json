@@ -1,0 +1,1460 @@
+[
+  {
+    "source": "gap-0-12",
+    "target": "a-free-0",
+    "lag": 60,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        60,
+        4,
+        "A proposed verification rule gives regulators a concrete framework to finalize after reviewing public comments."
+      ],
+      [
+        60,
+        4,
+        "A published verification proposal advances the regulatory process toward binding technical requirements by establishing specifications and soliciting implementation feedback."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "a-free-0",
+    "target": "gap-1-80",
+    "lag": 90,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        90,
+        4,
+        "Mandatory location verification makes compliant accelerator designs commercially necessary for manufacturers serving affected export markets."
+      ],
+      [
+        90,
+        4,
+        "Mandatory geographic verification gives accelerator manufacturers a commercial incentive to integrate verification capabilities into products sold internationally."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "b-focus-2-2",
+    "target": "b-open-1",
+    "lag": 1,
+    "factor": 0.25,
+    "votes": [
+      "-",
+      "-"
+    ],
+    "nominations": [
+      [
+        1,
+        0.25,
+        "Statutory denial of licenses for accelerators exceeding the bandwidth threshold would sharply restrict deliveries of unmodified Blackwell products."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "a-focus-2-5",
+    "target": "a-open-4",
+    "lag": 90,
+    "factor": 0.5,
+    "votes": [
+      "-",
+      "-"
+    ],
+    "nominations": [
+      [
+        90,
+        0.5,
+        "Mandatory license denials remove eligible accelerator products from the Chinese market and reduce subsequent sales opportunities."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "b-focus-1-5",
+    "target": "added-p21-0",
+    "lag": 14,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        14,
+        4,
+        "New servicing license requirements can force equipment manufacturers to discontinue maintenance while authorization remains unavailable."
+      ],
+      [
+        14,
+        4,
+        "New servicing license requirements can force equipment manufacturers to discontinue maintenance when authorization remains unavailable."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "added-p49-1",
+    "target": "added-p49-2",
+    "lag": 60,
+    "factor": 2.8284271247461903,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        60,
+        2,
+        "Withdrawal of maintenance across dozens of installed systems creates immediate demand for independent domestic service providers."
+      ],
+      [
+        30,
+        4,
+        "Withdrawal of manufacturer maintenance across numerous installed systems creates immediate demand for independent domestic servicing contracts."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "added-p59-0",
+    "target": "added-p28-0",
+    "lag": 21,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        21,
+        4,
+        "A maintenance licensing exemption enables suppliers to restart previously interrupted repairs at eligible Chinese fabrication facilities."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "added-p141-0",
+    "target": "gap-1-63",
+    "lag": 30,
+    "factor": 0.5,
+    "votes": [
+      "-",
+      "-"
+    ],
+    "nominations": [
+      [
+        30,
+        0.5,
+        "Continued equipment and servicing authorizations help Korean memory manufacturers prevent extended production losses at their Chinese facilities."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "added-p74-0",
+    "target": "added-p42-1",
+    "lag": 90,
+    "factor": 2.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        90,
+        2,
+        "Recognition-based exemptions give additional governments a commercial incentive to establish equivalent controls and seek US recognition."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "a-focus-0-7",
+    "target": "a-focus-0-8",
+    "lag": 60,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        60,
+        4,
+        "A formal Commission examination develops the evidence and institutional basis for a subsequent Council determination of economic coercion."
+      ],
+      [
+        60,
+        4,
+        "A formal Commission examination develops the evidentiary record needed for a subsequent Council determination of economic coercion."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "a-focus-0-8",
+    "target": "a-focus-0-9",
+    "lag": 60,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        60,
+        4,
+        "A Council coercion determination enables the Commission to pursue binding response measures if negotiations fail."
+      ],
+      [
+        60,
+        4,
+        "A Council determination enables the Commission to pursue formal response measures if negotiations fail to resolve the identified coercion."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "b-focus-0-13",
+    "target": "gap-0-29",
+    "lag": 60,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        60,
+        4,
+        "A binding European prohibition creates an enforceable legal basis for sanctions against operators that comply with covered foreign restrictions."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "a-free-1",
+    "target": "gap-0-36",
+    "lag": 30,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        30,
+        4,
+        "A Chinese blocking order provides courts and regulators with a specific legal basis for enforcement against companies observing the covered foreign restrictions."
+      ],
+      [
+        30,
+        4,
+        "A binding Chinese prohibition supplies an explicit legal basis for enforcement proceedings against companies observing the specified foreign restrictions."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "added-n0-1",
+    "target": "added-n11-0",
+    "lag": 30,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        30,
+        4,
+        "Worldwide technology licensing obligations encourage universities and research institutions to introduce mandatory reviews before international collaboration."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "added-p13-0",
+    "target": "added-n11-2",
+    "lag": 90,
+    "factor": 2.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        90,
+        2,
+        "Suspension of international development work encourages research partners to relocate experiments or procurement through amended agreements."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "added-p11-0",
+    "target": "added-p11-1",
+    "lag": 30,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        30,
+        4,
+        "An explicit financing condition permits lenders to withhold scheduled disbursements when accelerator export authorization remains outstanding."
+      ],
+      [
+        30,
+        4,
+        "An explicit financing condition gives lenders a contractual basis to withhold scheduled disbursements when accelerator authorization remains outstanding."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "added-p16-0",
+    "target": "added-p16-1",
+    "lag": 60,
+    "factor": 4.0,
+    "votes": [
+      "X",
+      "+"
+    ],
+    "nominations": [
+      [
+        60,
+        4,
+        "Suspended construction reduces the value of retaining costly electricity reservations and increases the likelihood of their surrender."
+      ]
+    ],
+    "keep": false,
+    "phase": "propose"
+  },
+  {
+    "source": "added-p61-0",
+    "target": "added-p103-1",
+    "lag": 60,
+    "factor": 2.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        60,
+        2,
+        "Surrender of a large data-center electricity reservation makes existing grid capacity available for allocation to industrial customers."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "added-p58-0",
+    "target": "added-p119-2",
+    "lag": 30,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        30,
+        4,
+        "Suspending customer access leaves installed accelerators idle and gives operators an incentive to offer discounted short-term reservations."
+      ],
+      [
+        14,
+        4,
+        "Suspending existing customer access leaves installed accelerators generating less revenue and encourages operators to offer discounted short-term reservations."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "added-p88-0",
+    "target": "added-p44-2",
+    "lag": 60,
+    "factor": 2.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        60,
+        2,
+        "Cancellation of a large installed accelerator commitment creates spare computing capacity that operators can sell to university consortia."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "added-p6-0",
+    "target": "added-p22-0",
+    "lag": 30,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        30,
+        4,
+        "Prolonged inability to fulfill authorized orders increases inventory impairment and purchase-obligation losses for accelerator suppliers."
+      ],
+      [
+        14,
+        4,
+        "Prolonged inability to fulfill authorized orders increases the likelihood that suppliers must recognize impaired inventory or unavoidable purchase obligations."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "added-p22-0",
+    "target": "added-p133-2",
+    "lag": 90,
+    "factor": 2.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        90,
+        2,
+        "Substantial inventory losses weaken the commercial justification for continued investment in dedicated Chinese-market accelerator designs."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "added-p65-0",
+    "target": "added-p65-2",
+    "lag": 30,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        30,
+        4,
+        "Released high-bandwidth-memory production commitments give manufacturers both available capacity and a financial incentive to secure replacement customers."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "added-p75-0",
+    "target": "added-p92-3",
+    "lag": 90,
+    "factor": 2.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        90,
+        2,
+        "Persistent restrictions on US-bound gallium increase the incentive for governments to guarantee revenues for alternative domestic recovery projects."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "added-p51-0",
+    "target": "added-p81-1",
+    "lag": 60,
+    "factor": 2.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        60,
+        2,
+        "Restrictions on indium phosphide supplies encourage optical-component manufacturers to finance alternative substrate capacity through advance commitments."
+      ],
+      [
+        60,
+        2,
+        "Restrictions on indium phosphide substrates encourage optical component manufacturers to finance alternative production capacity through prepaid supply commitments."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "b-focus-1-17",
+    "target": "gap-0-43",
+    "lag": 365,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        365,
+        4,
+        "Commissioning a large permanent-magnet facility creates sufficient production capacity to exceed the annual output threshold after ramp-up."
+      ],
+      [
+        365,
+        4,
+        "Commissioning substantial magnet manufacturing capacity provides the production infrastructure needed to sustain commercial output above three thousand tonnes annually."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "a-free-0",
+    "target": "gap-1-87",
+    "lag": 60,
+    "factor": 2.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        60,
+        2,
+        "Mandatory foreign location verification creates sovereignty and privacy concerns that can prompt other governments to exclude affected accelerators from public procurement."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "added-p106-1",
+    "target": "added-p106-2",
+    "lag": 1,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        1,
+        4,
+        "Authorization for additional upgrade equipment removes a regulatory obstacle to installing and qualifying more advanced memory production processes."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "added-p56-0",
+    "target": "added-p13-0",
+    "lag": 60,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        60,
+        4,
+        "Individual licensing requirements for backside power delivery technology can interrupt collaborative development when participating institutions cannot obtain timely authorization."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "a-focus-0-13",
+    "target": "gap-0-29",
+    "lag": 60,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        60,
+        4,
+        "An effective European blocking prohibition establishes enforceable obligations that expose companies complying with conflicting foreign restrictions to domestic sanctions."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "b-focus-2-3",
+    "target": "a-focus-2-6",
+    "lag": 7,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        7,
+        4,
+        "Authorization requirements covering continued overseas training arrangements can compel operators to suspend existing Chinese customer allocations while applications remain unresolved."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "added-p88-0",
+    "target": "added-p44-3",
+    "lag": 60,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        60,
+        4,
+        "Cancellation of large commercial allocations releases installed computing capacity that operators can redirect toward university consortium contracts and subsequent research usage."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "added-p43-1",
+    "target": "added-p103-1",
+    "lag": 60,
+    "factor": 2.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        60,
+        2,
+        "Released data-center electricity reservations make substantial existing connection capacity available for reassignment to industrial customers awaiting grid access."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "added-p0-0",
+    "target": "added-p0-1",
+    "lag": 1,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        1,
+        4,
+        "Allowing foreign-operated computing infrastructure makes service-based bids eligible and enables subsequent awards under which providers retain accelerator ownership."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "a-focus-1-0",
+    "target": "b-open-1",
+    "lag": 1,
+    "factor": 0.25,
+    "votes": [
+      "-",
+      "-"
+    ],
+    "nominations": [
+      [
+        1,
+        0.25,
+        "Statutory mandatory denial substantially obstructs authorization of large commercial shipments of covered high-performance accelerators to mainland China."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "a-open-1",
+    "target": "a-focus-1-25",
+    "lag": 90,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        90,
+        4,
+        "Expanded authorization for high-performance accelerator exports restores access to Chinese customers and enables NVIDIA to accumulate substantial recognized shipment revenue."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "added-p146-0",
+    "target": "b-focus-1-16",
+    "lag": 21,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        21,
+        4,
+        "Additional magnet licensing requirements can delay replacement shipments sufficiently to exhaust automotive suppliers' inventories and interrupt production."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "b-focus-1-2",
+    "target": "added-p75-1",
+    "lag": 120,
+    "factor": 2.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        120,
+        2,
+        "Presumptive denial of US-bound gallium licenses increases the incentive for American purchasers to guarantee long-term demand for alternative recovery projects."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "a-focus-1-17",
+    "target": "gap-1-49",
+    "lag": 30,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        30,
+        4,
+        "Commissioning a large domestic accelerator installation supplies the computing infrastructure needed to conduct and document sustained large-scale model pretraining."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "added-p123-0",
+    "target": "added-p33-1",
+    "lag": 1,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        1,
+        4,
+        "A binding numerical attestation threshold gives foundries a defined compliance pathway for accepting and completing eligible production orders during 2028."
+      ]
+    ],
+    "keep": true,
+    "phase": "propose"
+  },
+  {
+    "source": "added-p17-0",
+    "target": "added-p17-1",
+    "lag": 30,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        30,
+        4,
+        "A signed controlling-interest transfer agreement gives the parties a contractual basis for completing the acquisition after outstanding closing conditions are satisfied."
+      ],
+      [
+        30,
+        4,
+        "A signed control-transfer agreement gives the parties a contractual basis for completing the acquisition after regulatory review."
+      ]
+    ],
+    "keep": true,
+    "phase": "gaps"
+  },
+  {
+    "source": "b-focus-0-2",
+    "target": "b-focus-0-7",
+    "lag": 60,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        60,
+        4,
+        "Opening a formal examination enables the Commission to gather evidence and submit a coercion determination proposal to the Council."
+      ]
+    ],
+    "keep": true,
+    "phase": "gaps"
+  },
+  {
+    "source": "b-focus-0-7",
+    "target": "a-focus-0-10",
+    "lag": 90,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        90,
+        4,
+        "A Council coercion determination enables the Commission to implement sustained response measures if subsequent negotiations fail."
+      ]
+    ],
+    "keep": true,
+    "phase": "gaps"
+  },
+  {
+    "source": "b-focus-1-8",
+    "target": "gap-1-26",
+    "lag": 60,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        30,
+        4,
+        "A binding Chinese blocking order creates an enforceable obligation whose subsequent violation can expose companies to substantial monetary penalties."
+      ],
+      [
+        60,
+        4,
+        "A binding blocking order gives Chinese authorities a legal basis for imposing substantial penalties on companies observing prohibited foreign restrictions."
+      ]
+    ],
+    "keep": true,
+    "phase": "gaps"
+  },
+  {
+    "source": "a-focus-0-19",
+    "target": "gap-0-33",
+    "lag": 60,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        60,
+        4,
+        "Restrictions targeting major European equipment producers give the European Union a concrete commercial injury around which to organize retaliatory measures."
+      ],
+      [
+        60,
+        4,
+        "Chinese restrictions targeting European equipment manufacturers would intensify pressure on EU authorities to impose reciprocal commercial measures."
+      ]
+    ],
+    "keep": true,
+    "phase": "gaps"
+  },
+  {
+    "source": "gap-1-23",
+    "target": "b-focus-0-22",
+    "lag": 30,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        30,
+        4,
+        "Additional European servicing authorization requirements can prevent ASML from renewing maintenance contracts at affected Chinese fabrication facilities."
+      ],
+      [
+        30,
+        4,
+        "European servicing controls could prevent ASML from renewing maintenance contracts at Chinese facilities awaiting individual authorizations."
+      ]
+    ],
+    "keep": true,
+    "phase": "gaps"
+  },
+  {
+    "source": "added-p49-0",
+    "target": "added-p49-2",
+    "lag": 60,
+    "factor": 2.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        60,
+        2,
+        "Withdrawal of manufacturer maintenance across dozens of installed systems creates immediate demand for independent Chinese servicing providers."
+      ]
+    ],
+    "keep": true,
+    "phase": "gaps"
+  },
+  {
+    "source": "added-p36-0",
+    "target": "added-p21-1",
+    "lag": 30,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        30,
+        4,
+        "Loss of manufacturer servicing increases equipment downtime and process instability that can interrupt production or cause rejected semiconductor lots."
+      ]
+    ],
+    "keep": true,
+    "phase": "gaps"
+  },
+  {
+    "source": "added-p125-0",
+    "target": "added-p125-3",
+    "lag": 180,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        180,
+        4,
+        "Reassigning upgrade investment abroad leaves existing Chinese memory production lines economically dependent on continued manufacture of older product generations."
+      ]
+    ],
+    "keep": true,
+    "phase": "gaps"
+  },
+  {
+    "source": "b-focus-2-1",
+    "target": "added-p3-0",
+    "lag": 30,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        30,
+        4,
+        "An application deadline for retaining temporary authorization leaves later applicants exposed to fabrication postponements while awaiting approval."
+      ],
+      [
+        30,
+        4,
+        "The application deadline removes temporary eligibility for late applicants and can delay fabrication while their approvals remain outstanding."
+      ]
+    ],
+    "keep": true,
+    "phase": "gaps"
+  },
+  {
+    "source": "added-p45-0",
+    "target": "added-p45-1",
+    "lag": 30,
+    "factor": 2.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        30,
+        2,
+        "Foundry requirements for third-party certification create paying customers for independent providers of semiconductor export-eligibility verification."
+      ]
+    ],
+    "keep": true,
+    "phase": "gaps"
+  },
+  {
+    "source": "added-p137-0",
+    "target": "added-p103-2",
+    "lag": 90,
+    "factor": 2.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        90,
+        2,
+        "Prolonged accelerator installation postponements make reserved electricity connections available for subsequent reassignment to industrial customers."
+      ]
+    ],
+    "keep": true,
+    "phase": "gaps"
+  },
+  {
+    "source": "added-p136-0",
+    "target": "gap-0-21",
+    "lag": 60,
+    "factor": 2.8284271247461903,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        60,
+        2,
+        "Operators with suspended customer allocations have commercial incentives to secure outstanding authorizations and restore contracted computing services."
+      ],
+      [
+        60,
+        4,
+        "Suspended operators retain installed equipment and customer relationships that facilitate sustained restoration once authorization becomes available."
+      ]
+    ],
+    "keep": true,
+    "phase": "gaps"
+  },
+  {
+    "source": "added-p34-0",
+    "target": "a-focus-1-16",
+    "lag": 7,
+    "factor": 2.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        7,
+        2,
+        "Extended magnet-related production stoppages at automotive component suppliers can exhaust downstream assembly plants' inventories and interrupt vehicle production."
+      ]
+    ],
+    "keep": true,
+    "phase": "gaps"
+  },
+  {
+    "source": "added-p34-1",
+    "target": "added-p47-5",
+    "lag": 180,
+    "factor": 2.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        180,
+        2,
+        "Binding commitments from multiple automakers provide demand that supports investment in dedicated permanent-magnet-free motor production capacity."
+      ]
+    ],
+    "keep": true,
+    "phase": "gaps"
+  },
+  {
+    "source": "added-p41-0",
+    "target": "added-p41-3",
+    "lag": 90,
+    "factor": 2.0,
+    "votes": [
+      "+",
+      "X"
+    ],
+    "nominations": [
+      [
+        90,
+        2,
+        "Restrictions affecting hospital replacement electronics create pressure for civilian exemptions that can subsequently restore interrupted manufacturer deliveries."
+      ]
+    ],
+    "keep": false,
+    "phase": "gaps"
+  },
+  {
+    "source": "added-n36-0",
+    "target": "added-n36-4",
+    "lag": 180,
+    "factor": 2.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        180,
+        2,
+        "Individual licensing requirements increase procurement uncertainty and encourage cloud providers in affected markets to deploy commercially available non-US accelerator alternatives."
+      ]
+    ],
+    "keep": true,
+    "phase": "gaps"
+  },
+  {
+    "source": "added-n20-0",
+    "target": "added-n20-2",
+    "lag": 180,
+    "factor": 2.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        180,
+        2,
+        "Construction of equivalent manufacturing capabilities across countries increases the likelihood that companies subsequently operate matching commercial production facilities in multiple locations."
+      ]
+    ],
+    "keep": true,
+    "phase": "gaps"
+  },
+  {
+    "source": "b-focus-1-18",
+    "target": "gap-1-47",
+    "lag": 60,
+    "factor": 2.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        60,
+        2,
+        "Commissioning several large domestic accelerator installations expands the computing capacity available for independent Chinese developers to conduct exceptionally large pretraining runs."
+      ]
+    ],
+    "keep": true,
+    "phase": "gaps"
+  },
+  {
+    "source": "a-focus-0-15",
+    "target": "gap-0-31",
+    "lag": 60,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        60,
+        4,
+        "Binding procurement exclusions require contracting authorities to reject covered US suppliers as subsequent tenders reach award decisions."
+      ]
+    ],
+    "keep": true,
+    "phase": "gaps"
+  },
+  {
+    "source": "b-focus-1-26",
+    "target": "b-soft-4",
+    "lag": 60,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        60,
+        4,
+        "Customer acceptance enables fabrication operators to integrate the domestic immersion scanner into commercial production after process validation."
+      ]
+    ],
+    "keep": true,
+    "phase": "gaps"
+  },
+  {
+    "source": "added-p12-0",
+    "target": "added-p12-1",
+    "lag": 14,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        14,
+        4,
+        "New authorization requirements create incentives for foreign fabrication operators to seek facility-specific relief to maintain production."
+      ]
+    ],
+    "keep": true,
+    "phase": "gaps"
+  },
+  {
+    "source": "b-focus-1-8",
+    "target": "added-p83-1",
+    "lag": 120,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        120,
+        4,
+        "Conflicting legal obligations increase the incentive for foreign suppliers to divest controlling interests in Chinese service subsidiaries."
+      ]
+    ],
+    "keep": true,
+    "phase": "gaps"
+  },
+  {
+    "source": "added-p38-0",
+    "target": "added-p68-1",
+    "lag": 60,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        60,
+        4,
+        "Mandatory demonstrations across competing accelerator architectures encourage bidders to develop implementations that subsequently pass operational acceptance testing."
+      ]
+    ],
+    "keep": true,
+    "phase": "gaps"
+  },
+  {
+    "source": "b-free-1",
+    "target": "gap-0-38",
+    "lag": 60,
+    "factor": 0.5,
+    "votes": [
+      "-",
+      "-"
+    ],
+    "nominations": [
+      [
+        60,
+        0.5,
+        "Excluding foreign training accelerators from centrally financed infrastructure reduces their potential share of subsequent public computing awards."
+      ]
+    ],
+    "keep": true,
+    "phase": "gaps"
+  },
+  {
+    "source": "added-p126-0",
+    "target": "gap-0-45",
+    "lag": 365,
+    "factor": 2.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        365,
+        2,
+        "Initial production acceptance allows fabrication operators to accumulate operating experience and stabilize output using domestic replacement equipment."
+      ]
+    ],
+    "keep": true,
+    "phase": "gaps"
+  },
+  {
+    "source": "added-p123-2",
+    "target": "added-p123-3",
+    "lag": 30,
+    "factor": 2.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        30,
+        2,
+        "Commercial verification services with accepted signed reports enable designers to purchase separately priced transistor-count assessments at scale."
+      ]
+    ],
+    "keep": true,
+    "phase": "gaps"
+  },
+  {
+    "source": "added-p43-0",
+    "target": "added-p61-1",
+    "lag": 60,
+    "factor": 2.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        60,
+        2,
+        "Released electricity reservations allow utilities to offer existing connection capacity to industrial customers awaiting energization."
+      ]
+    ],
+    "keep": true,
+    "phase": "gaps"
+  },
+  {
+    "source": "gap-0-64",
+    "target": "b-focus-0-24",
+    "lag": 21,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        21,
+        4,
+        "Extended interruptions to Taiwanese chip deliveries can exhaust European automotive inventories and force coordinated assembly stoppages."
+      ]
+    ],
+    "keep": true,
+    "phase": "gaps"
+  },
+  {
+    "source": "added-n38-1",
+    "target": "b-free-6",
+    "lag": 60,
+    "factor": 2.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        60,
+        2,
+        "Persistently low fabrication utilization raises fixed costs per wafer and compresses subsequent foundry gross margins."
+      ]
+    ],
+    "keep": true,
+    "phase": "gaps"
+  },
+  {
+    "source": "added-n0-1",
+    "target": "added-p129-0",
+    "lag": 14,
+    "factor": 4.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        14,
+        4,
+        "Worldwide technology licensing requirements can delay European research institutions seeking access to controlled backside-power-delivery software and documentation."
+      ]
+    ],
+    "keep": true,
+    "phase": "gaps"
+  },
+  {
+    "source": "b-focus-1-18",
+    "target": "a-open-6",
+    "lag": 45,
+    "factor": 2.0,
+    "votes": [
+      "+",
+      "+"
+    ],
+    "nominations": [
+      [
+        45,
+        2,
+        "Large domestic accelerator installations provide the computing capacity needed to complete substantial pretraining runs entirely on Chinese-designed hardware."
+      ]
+    ],
+    "keep": true,
+    "phase": "gaps"
+  }
+]

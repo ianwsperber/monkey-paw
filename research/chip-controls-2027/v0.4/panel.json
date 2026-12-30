@@ -1,0 +1,281 @@
+{
+  "states": [
+    "Since day 1, at least two independently controlled supplier groups have each implemented a qualifying broad withdrawal affecting the same customer country and the same supply channel.",
+    "Since day 1, at least one qualifying broad withdrawal has occurred, but the narrow threshold has not been reached.",
+    "Since day 1, no qualifying broad withdrawal has occurred, and at least one government has implemented a qualifying class-wide liberalization of semiconductor or advanced-computing access.",
+    "Since day 1, neither a qualifying broad withdrawal nor a qualifying class-wide liberalization has occurred, including continued restraint, unchanged access and adjustments below the specified thresholds."
+  ],
+  "broad": "At least one identifiable supplier group worldwide implements a new suspension or termination of previously provided cross-border commercial supply or service for an entire customer country or an objectively defined civilian customer class within that country. Qualifying channels are advanced computing accelerators, high-bandwidth memory, semiconductor manufacturing equipment and servicing, semiconductor design or fabrication software and technology, foundry or advanced packaging services, and remotely supplied accelerator computing. The withdrawal must cover at least one identifiable product family or service offering previously commercially supplied to the affected market. Customer classes must be defined by geography, ownership, headquarters, industry or regulatory eligibility and encompass multiple potential customers. Require an implemented withdrawal affecting existing fulfillment or service availability. Exclude isolated customer disputes, ordinary product retirement worldwide, prospective warnings, unsuccessful applications without previous supply and temporary technical outages. The narrow event is a subset of this inclusive event.",
+  "resolution": "Use only the supplied evidence for the opening assessment at 2026-12-30T09:09:45Z. Independent fresh-source retrieval was unavailable under the no-tools instruction. The supplied BIS regulatory observations dated 2026-12-29 for EAR parts 742, 744, 748 and 774 support continuing advanced-computing, equipment, memory, foreign direct product, end-user, fabrication and remote-access restrictions, with transaction-specific conditions and exceptions. The supplied rule published 2024-12-05 took effect 2024-12-02 with specified compliance obligations from 2024-12-31. Conditional China and Macau processor review took effect 2026-01-15 and remains distinct from approval, shipment and customer acceptance. The rule effective 2026-11-19 added targeted requirements involving Brazil, Indonesia, Malaysia, Singapore and Thailand, revised worldwide data-center and fabrication requirements and rescinded the AI Diffusion framework. Separate technology restrictions took effect 2026-12-15 and additional Entity List restrictions took effect 2026-12-18. The supplied operative text establishes post-2026 designer application conditions and a qualifying below-35-billion-transistor non-HBM attestation alternative for transactions completed in 2027. The BIS guidance dated 2026-12-23 describes temporary eligibility for timely applicants for 180 days from 2026-12-31, whereas the supplied regulatory text calculates expiration from submission. Preserve that discrepancy and resolve individual legal coverage using controlling operative authority. Do not interpolate the unspecified 2028 threshold from the supplied 2027 and 2029 provisions. The limited existing remote-access transition ends 2027-02-17 under the supplied guidance dated 2026-12-01. The affiliates expansion is suspended through 2027-01-10 under the supplied rule dated 2026-11-09. The bilateral announcement dated 2026-12-24 does not independently establish domestic implementation. S.6088 remained contingent following presentment on 2026-12-21, documented by the congressional calendar dated 2026-12-28. Neither the enrolled text dated 2026-12-22 nor reported presidential intentions establish unconditional commencement on 2027-01-01. Treat proposed legislation, proposed regulations and announced diplomatic arrangements as prospective until their respective legal conditions are satisfied. Preserve independent foreign controls and existing commercial conditions as opening facts. Evaluate all subsequent outcomes without requiring causal attribution to any particular restriction. Day 1 is 2027-01-01 and day 1096 is 2029-12-31 inclusive. Recalculate the four mutually exclusive states using events from day 1 through each of days 7, 30, 90, 180, 365, 730 and 1096, in the listed priority order. Record withdrawals on actual implementation dates. Require either an explicit dated statement from an affected supplier, customer, regulator or court documenting implementation, or two independent reputable reporting organizations citing identifiable firsthand evidence of implemented withdrawal. Establish previous commercial supply through dated records or explicit retrospective confirmation. Assign the customer country by the affected operating establishment receiving physical supply or using remote services. Count independently controlled ultimate corporate parents, consolidating subsidiaries, distributors acting solely for the same principal, renamings and duplicate reports. For narrow classification, use the six channels enumerated in the broad test and require different supplier groups within one channel and customer country. Simultaneous withdrawals are unnecessary. A qualifying liberalization requires an effective binding measure removing a semiconductor-specific license requirement, categorical prohibition or mandatory or presumptive denial policy for an objectively defined product and customer class in at least one destination, or establishing a general authorization for that class. Exclude individual approvals, unchanged renewals, nonbinding guidance and mere postponement of a restriction that never operated. Use enacted law, official gazettes, operative regulations and binding judicial or administrative orders for legal effects, taking account of suspensions, transition periods and superseding instruments. A scheduled transition counts as a commercial event only upon independent evidence of actual implementation. For cumulative events, later restoration, repeal or reversal does not erase a previously satisfied event. Correct demonstrable factual errors and exclude measures invalidated before taking effect. For interval tests require the specified observations within the inclusive interval. For point tests require the specified state on that exact day. Existing projects may supply baselines, but only new commitments, changes, commercial deployments or measured forecast-period observations qualify. Exclude actions occurring between the evidence cutoff and day 1 from new-event counts. Use contemporaneous dated public records for the early signals, with no publication grace period. For states allow 45 calendar days after each observation date for retrospective confirmation. For targets allow 120 calendar days after their observation endpoints, extended to 180 days for annual or quarterly statistical series and audited financial statements. Publication grace never extends the underlying observation window. Prefer primary official records, audited disclosures, original transaction and commissioning records, and original statistical releases over derivative accounts. Use the latest corrections available within the applicable grace period. Require comparable definitions across periods, consolidate duplicate observations and exclude unsupported estimates, announcements of capacity without operation and allegations without confirmation. When evidence conflicts, controlling legal authority governs legal status and direct transaction or operational evidence governs implementation. An affirmative result requires sufficient public evidence by the applicable publication deadline. Insufficient evidence resolves negative for these public-confirmation tests without establishing that private events did not occur. Keep all measurements available on identical calendar dates regardless of the opening policy configuration.",
+  "targets": [
+    {
+      "test": "The United States implements at least one additional binding class-wide restriction on advanced processors, high-bandwidth memory, semiconductor production equipment or servicing, semiconductor design technology, foundry services or remote accelerator access. Require a new licensing obligation, mandatory or presumptive denial, prohibition or elimination of an existing general authorization for a previously eligible product and destination or customer class. Exclude provisions already unconditionally scheduled at the evidence cutoff, individual entity listings and administrative restatements.",
+      "kind": "by",
+      "start": 1,
+      "end": 365,
+      "why": "The first year allows legislative decisions, regulatory implementation and administrative responses to commercial developments to alter the substantive reach of the opening regime."
+    },
+    {
+      "test": "At least two independently legislating supplier jurisdictions outside the United States implement additional binding export or cross-border servicing restrictions covering semiconductor manufacturing equipment, manufacturing software, advanced packaging equipment or high-bandwidth memory. Each must newly restrict at least one identifiable product or service category and destination combination also covered by the supplied opening U.S. controls. Count a common European Union measure once and exclude duplicative national implementation.",
+      "kind": "by",
+      "start": 1,
+      "end": 547,
+      "why": "Eighteen months permits international negotiations and domestic implementation while capturing independent regulatory convergence and the possibility of continued supplier-country divergence."
+    },
+    {
+      "test": "Civilian manufacturers in at least two countries each publicly confirm a new production-line suspension lasting at least seven consecutive calendar days because of unavailable semiconductor components, semiconductor-grade gallium or germanium, or rare-earth permanent magnets. Require at least three independently controlled manufacturing groups worldwide and explicit identification of the unavailable input in company, government or industry-association records. Exclude planned maintenance and voluntary inventory reductions.",
+      "kind": "by",
+      "start": 1,
+      "end": 1096,
+      "why": "The full horizon retains a severe downstream supply-disruption outcome, including material restrictions, reciprocal commercial pressure and unexpected shortages transmitted into civilian manufacturing."
+    },
+    {
+      "test": "At least two independently controlled accelerator designers headquartered outside mainland China each complete commercial deliveries to mainland China or Macau of at least 1000 newly delivered data-center accelerator packages in each of two distinct forecast-window calendar quarters. Qualifying packages must provide at least 140 GB of accelerator memory and at least 4.5 TB/s of published memory bandwidth. Require vendor, customer, customs or securities disclosures identifying completed deliveries and sufficient quantities. Exclude license awards, unfilled orders, existing domestic inventory and demonstrations.",
+      "kind": "by",
+      "start": 1,
+      "end": 730,
+      "why": "Two years allow licensing, importing-country acceptance, product redesign and purchasing decisions to produce sustained international supply across multiple vendors."
+    },
+    {
+      "test": "At least three independently controlled semiconductor manufacturers publicly document a new delay of at least 90 calendar days in a commercial fabrication or advanced-packaging production milestone, or an incremental capital expenditure of at least USD 250 million per manufacturer, associated with unavailable or delayed manufacturing equipment, servicing, semiconductor software or high-bandwidth memory. Require an identifiable facility, a previously published schedule or cost baseline and a revised company or government record. Convert foreign-currency amounts using the reporting-date official exchange rate.",
+      "kind": "by",
+      "start": 1,
+      "end": 731,
+      "why": "Two complete calendar years expose equipment replacement cycles, installation schedules, servicing dependencies and the financial consequences of qualifying alternative manufacturing inputs."
+    },
+    {
+      "test": "At least two independently controlled companies each move a previously publicly identified semiconductor fabrication, advanced packaging or accelerator data-center project across national borders. Require cancellation or material reduction of the original location and a binding replacement investment commitment in another country for the same identified project or explicitly transferred capacity. Each transfer must involve at least USD 500 million in committed investment or at least 50 MW of data-center IT capacity. Require board-approved expenditure, executed construction contracts, regulatory investment filings or equivalent binding records.",
+      "kind": "by",
+      "start": 1,
+      "end": 912,
+      "why": "Large location changes require financing and contractual commitments. Thirty months allows geographic reallocation, including unexpected investment gains outside established production and computing centers."
+    },
+    {
+      "test": "At least two independently controlled mainland-China-headquartered accelerator designers each achieve commercial deployment of a newly introduced domestically designed data-center accelerator family at two or more unaffiliated civilian customer organizations. For each designer require at least 1000 operational accelerator packages across qualifying customers and evidence of continued production use or an additional completed purchase at least 90 days after initial deployment. Require customer, operator, procurement or audited commercial evidence. Exclude demonstrations, related-party installations and announced future capacity.",
+      "kind": "by",
+      "start": 1,
+      "end": 1096,
+      "why": "The full horizon permits hardware qualification, software adaptation and repeat procurement to reveal sustained domestic substitution and the commercial feedback supporting further development."
+    },
+    {
+      "test": "At least three countries across at least two World Bank geographic regions, classified as low-income or middle-income under the classification available at the evidence cutoff and excluding mainland China, Brazil, Indonesia, Malaysia and Thailand, each commission a new civilian shared-computing facility or expansion containing at least 1000 newly operational data-center accelerator packages. Require published access for unaffiliated domestic universities, public research institutions or small businesses and documented allocation to at least one such organization. Count each country once and exclude procurement announcements without operation.",
+      "kind": "by",
+      "start": 1,
+      "end": 1004,
+      "why": "Nearly three years allow international procurement and public computing initiatives to reveal whether substantial civilian access expands beyond the most directly exposed destinations."
+    },
+    {
+      "test": "In at least eight of the twelve complete forecast-window calendar quarters, including at least three quarters of 2029, mainland China's share of worldwide semiconductor manufacturing equipment billings is at most 75 percent of its full-year 2026 share. Use SEMI's geographically consistent equipment billings series, dividing mainland China billings by worldwide billings for each quarter and dividing annual totals for the baseline. Require comparable geographic and product coverage throughout.",
+      "kind": "during",
+      "start": 1,
+      "end": 1096,
+      "why": "Repeated quarterly observations distinguish sustained geographic redistribution of equipment demand from short inventory cycles, temporary licensing delays and isolated shipment fluctuations."
+    },
+    {
+      "test": "Both worldwide semiconductor sales and worldwide semiconductor manufacturing equipment billings for calendar year 2029 exceed their respective calendar year 2026 totals in constant 2026 U.S. dollars. Use annual SIA or WSTS worldwide semiconductor sales and SEMI worldwide equipment billings, deflating both nominal dollar series by the annual U.S. GDP implicit price deflator from the Bureau of Economic Analysis. Require both strict inequalities using consistent annual coverage.",
+      "kind": "during",
+      "start": 732,
+      "end": 1096,
+      "why": "A complete final calendar year tests whether aggregate industry expansion survives geographic fragmentation and substitution. The common deflator measures general purchasing-power growth and cannot establish physical output or causal losses."
+    }
+  ],
+  "signals": [
+    {
+      "test": "At least one independently operated commercial foundry or outsourced semiconductor assembly and testing provider publishes a new or revised customer-facing compliance notice requiring evidence of an approved-designer application or specifying a below-35-billion-transistor attestation route for qualifying non-HBM transactions completed in 2027. Require a dated operational notice applicable to actual customer submissions.",
+      "kind": "by",
+      "start": 1,
+      "end": 30,
+      "why": "Early customer documentation reveals whether scheduled fabrication provisions translate into observable commercial procedures and whether implementation uncertainty persists."
+    },
+    {
+      "test": "An official United States enactment record, final regulation or binding executive instrument published during the observation window establishes at least one additional semiconductor or advanced-computing licensing, denial or authorization requirement beyond the measures unconditionally scheduled at the evidence cutoff. Require legally completed adoption and an explicit substantive requirement, whether immediately effective or assigned a later effective date. Exclude enrolled bills, proposals and statements of intent.",
+      "kind": "by",
+      "start": 1,
+      "end": 30,
+      "why": "Early binding decisions can change commercial expectations before their full implementation. This signal leaves the legislative vehicle, adoption date and subsequent enforcement open."
+    },
+    {
+      "test": "On day 11, both the United States expanded listed-entity affiliates rule and China's previously suspended October 2025 foreign-produced rare-earth restrictions under Announcement 61 remain legally suspended or have been formally withdrawn, as established by operative domestic instruments publicly available by that day. Require separate confirmation for both jurisdictions.",
+      "kind": "at",
+      "start": 11,
+      "end": 11,
+      "why": "The first day following the supplied suspension deadlines distinguishes implemented bilateral restraint from political announcements and retains the possibility of asymmetric treatment."
+    },
+    {
+      "test": "At least two independently controlled commercial cloud or data-center providers publish new customer notices requiring ownership, headquarters, end-user or remote-computing eligibility verification as a condition of continuing an existing accelerator-computing service. Require an identifiable service and an explicit compliance deadline, suspension provision or access restriction. Exclude ordinary password, billing and routine identity updates.",
+      "kind": "by",
+      "start": 1,
+      "end": 30,
+      "why": "Providers can change customer screening before transitional authorization deadlines, giving an early indication of potential service disruption and unequal compliance burdens."
+    },
+    {
+      "test": "At least one government outside the United States publishes a newly adopted binding restriction on civilian exports of semiconductor inputs, purchases of foreign advanced processors, semiconductor equipment transactions or cross-border accelerator-computing services. Require a named product or service category and an identifiable affected country or supplier class. Exclude unchanged renewals, investigations without remedies, prospective threats and automatic expiration of a previously published suspension.",
+      "kind": "by",
+      "start": 1,
+      "end": 30,
+      "why": "Early foreign restrictions can transmit pressure through purchasing, materials and technology markets while leaving the responding jurisdiction and diplomatic motivation unrestricted."
+    }
+  ],
+  "nominations": {
+    "n0": {
+      "maps_to": "s0",
+      "reason": "The foundry procedure signal captures observable implementation of the scheduled designer and attestation provisions without treating their commencement as an independently verified future fact."
+    },
+    "n1": {
+      "maps_to": "t0",
+      "reason": "The additional binding restriction endpoint captures substantive United States tightening across legislative and administrative routes while requiring actual implementation."
+    },
+    "n2": {
+      "maps_to": "narrow",
+      "reason": "Multiple independent cloud-provider withdrawals are a direct instance of concentrated access disruption when they affect the same customer country and computing channel."
+    },
+    "n3": {
+      "maps_to": "t0",
+      "reason": "The tightening branch falls under additional operative licensing restrictions. Class-wide easing is separately preserved by the alternative state."
+    },
+    "n4": {
+      "maps_to": "t3",
+      "reason": "The international delivery endpoint requires completed commercial supply from multiple independent accelerator designers and separates shipment from approval."
+    },
+    "n5": {
+      "maps_to": "t1",
+      "reason": "The foreign supplier-jurisdiction endpoint directly measures binding additional restrictions overlapping the opening United States equipment and technology coverage."
+    },
+    "n6": {
+      "maps_to": "s4",
+      "reason": "The early foreign action signal retains binding purchasing and export responses. Subsidies and explicit causal motivation remain outside its narrower public criterion."
+    },
+    "n7": {
+      "maps_to": "t5",
+      "reason": "The project transfer endpoint retains consequential international data-center relocation while excluding delays or cancellations without a verified replacement location."
+    },
+    "n8": {
+      "maps_to": "other",
+      "reason": "Clarification of the missing 2028 attestation treatment is an important legal uncertainty, but a clarification alone does not establish changed market access or implemented commercial consequences."
+    },
+    "n9": {
+      "maps_to": "t4",
+      "reason": "The manufacturing endpoint operationalizes material production delays and additional capital costs using published facility baselines and explicit economic thresholds."
+    },
+    "n10": {
+      "maps_to": "other",
+      "reason": "International research-program delays remain a consequential technology-transfer risk, but the proposed attribution and substantial-delay standards lack consistently observable program-level measures."
+    },
+    "n11": {
+      "maps_to": "t6",
+      "reason": "The domestic deployment endpoint directly tests multiple independent designers, unaffiliated civilian customers, operational scale and evidence of sustained commercial adoption."
+    },
+    "n12": {
+      "maps_to": "other",
+      "reason": "Comparable workload costs remain important, but the supplied evidence does not establish a reproducible opening price panel with matched quality, utilization and regional coverage."
+    },
+    "n13": {
+      "maps_to": "other",
+      "reason": "Regional cloud concentration is commercially significant, but consistent country-level advanced-computing market shares and independent-provider classifications are insufficiently specified for reliable resolution."
+    },
+    "n14": {
+      "maps_to": "t5",
+      "reason": "The investment endpoint captures documented cross-border replacement commitments by multiple companies while avoiding dependence on disclosed export-control motivation."
+    },
+    "n15": {
+      "maps_to": "third",
+      "reason": "The liberalization branch captures substantive regulatory feedback through implemented market opening. Additional tightening is separately measured by the United States restriction endpoint."
+    },
+    "n16": {
+      "maps_to": "t7",
+      "reason": "The shared-computing endpoint retains geographic spillovers into developing economies using operational capacity and actual civilian access instead of causal attribution."
+    },
+    "n17": {
+      "maps_to": "t8",
+      "reason": "Persistent equipment-billings redistribution supplies a measurable geographic divergence indicator over at least eight quarters, although it cannot establish real shipment volumes across every controlled category."
+    },
+    "n18": {
+      "maps_to": "t9",
+      "reason": "The final-year endpoint directly compares inflation-adjusted worldwide semiconductor sales and equipment billings against 2026. Access constraints remain independently measurable through the defining states."
+    },
+    "n19": {
+      "maps_to": "other",
+      "reason": "Worldwide productivity and diffusion losses are consequential, but their proposed resolution depends on future study availability, disputed identification methods and an unspecified materiality threshold."
+    },
+    "n20": {
+      "maps_to": "s0",
+      "reason": "The early foundry documentation signal measures actual customer-facing implementation of the designer and non-HBM attestation provisions."
+    },
+    "n21": {
+      "maps_to": "other",
+      "reason": "Early continuity of equipment, memory and software deliveries is important, but publicly identifying their particular licensing pathways across multiple regions would be unreliable."
+    },
+    "n22": {
+      "maps_to": "s1",
+      "reason": "The early legal adoption signal captures completed legislative or administrative decisions without presuming a particular enactment mechanism or commencement date."
+    },
+    "n23": {
+      "maps_to": "broad",
+      "reason": "Implemented withdrawal of existing remote-computing service qualifies when it affects an identifiable civilian customer class and satisfies the public-confirmation requirements."
+    },
+    "n24": {
+      "maps_to": "t3",
+      "reason": "The completed accelerator delivery endpoint preserves sustained market access across multiple suppliers while distinguishing actual customer supply from available licensing pathways."
+    },
+    "n25": {
+      "maps_to": "t1",
+      "reason": "Additional binding restrictions across independent supplier jurisdictions directly capture international equipment, manufacturing technology and servicing alignment."
+    },
+    "n26": {
+      "maps_to": "s4",
+      "reason": "The early foreign measure signal retains restrictive purchasing and export decisions. Industrial preferences without restrictions and later responses are outside its narrower threshold."
+    },
+    "n27": {
+      "maps_to": "other",
+      "reason": "Comparative procurement delays between regional and multinational providers require matched transactions and eligibility information that companies may never publicly disclose."
+    },
+    "n28": {
+      "maps_to": "other",
+      "reason": "Financial and insurance withdrawals affecting otherwise eligible businesses constitute a distinct spillover risk beyond the defined semiconductor and computing supply channels."
+    },
+    "n29": {
+      "maps_to": "other",
+      "reason": "Binding clarification of the 2028 transistor-count treatment remains legally relevant, but the panel avoids assuming an intermediate threshold or equating clarification with substantive access changes."
+    },
+    "n30": {
+      "maps_to": "other",
+      "reason": "Commercial qualification of domestic equipment, software and memory is distinct from accelerator adoption. Public evidence of repeat manufacturing use and usable yields may remain unavailable."
+    },
+    "n31": {
+      "maps_to": "other",
+      "reason": "Sustained relative workload-cost increases require a stable cross-market benchmark and comparable operating assumptions absent from the supplied evidence."
+    },
+    "n32": {
+      "maps_to": "t5",
+      "reason": "The project transfer endpoint directly measures cross-border relocation through verified original reductions and binding replacement commitments."
+    },
+    "n33": {
+      "maps_to": "other",
+      "reason": "Research spending reductions and product cancellations are important supplier feedback, but separating restricted-market losses from replacement demand and ordinary product cycles requires additional identification assumptions."
+    },
+    "n34": {
+      "maps_to": "other",
+      "reason": "The scheduled 2029 attestation alternative is preserved in the legal baseline. Establishing its use to release previously delayed individual designs would require unusually detailed commercial disclosures."
+    },
+    "n35": {
+      "maps_to": "other",
+      "reason": "International repeat purchases of alternative accelerator ecosystems remain a distinct competitive tail beyond the selected domestic deployment and international import endpoints."
+    },
+    "n36": {
+      "maps_to": "broad",
+      "reason": "The defining withdrawal event captures the access-loss component when civilian institutional customer classes lose previously supplied computing or semiconductor services. Research delays alone remain insufficient."
+    },
+    "n37": {
+      "maps_to": "third",
+      "reason": "The alternative state directly retains effective class-wide liberalization, including substantive removal of licensing and denial requirements following negotiations or implementation problems."
+    },
+    "n38": {
+      "maps_to": "t9",
+      "reason": "The worldwide industry endpoint retains aggregate commercial performance using observable inflation-adjusted measures. A causal cumulative loss relative to an unobserved comparison remains separately unidentified."
+    },
+    "n39": {
+      "maps_to": "t8",
+      "reason": "Sustained geographic equipment redistribution provides a reproducible fragmentation indicator. The defining withdrawals, international deliveries, relocation and substitution endpoints separately capture other dimensions of fragmentation."
+    }
+  }
+}

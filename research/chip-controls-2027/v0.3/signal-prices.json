@@ -1,0 +1,266 @@
+{
+  "s0": {
+    "kind": "at",
+    "start": 1,
+    "end": 1,
+    "test": "On day 1, an official US enactment record and applicable commencement provisions establish that a newly enacted federal statute has operative individual licensing and mandatory denial requirements for defined foreign recipients of advanced data-center integrated circuits beyond the confirmed opening regulatory transitions. Require public confirmation by the close of day 1. Congressional passage, presentment and presidential statements alone do not qualify.",
+    "p": 0.29,
+    "spread": 0.36,
+    "providers": [
+      {
+        "yes": 0.47,
+        "base": 0.47,
+        "first": null,
+        "sources": [
+          "f0",
+          "f1",
+          "f28",
+          "f59",
+          "f109",
+          "f153",
+          "f154",
+          "f156"
+        ],
+        "why": "Presentment on 2026-12-21, the constitutional timetable, scheduled congressional sessions and the reported presidential intention make enactment without signature plausible on 2027-01-01. The enrolled text provides immediate individual licensing and specified mandatory denials upon enactment. Nevertheless, the exact test also requires an official enactment record publicly available by the close of a federal holiday. Administrative publication delays, earlier presidential action and remaining constitutional uncertainty materially reduce the probability relative to eventual enactment. The pending statute was unconfirmed at cutoff and falls outside the confirmed opening transitions. Both scenarios therefore retain the same prospective legislative process, with negligible time for divergent policy responses. Historical same-day publication rates are unavailable."
+      },
+      {
+        "yes": 0.11,
+        "base": 0.11,
+        "first": null,
+        "sources": [
+          "f0",
+          "f1",
+          "f28",
+          "f108",
+          "f109",
+          "f188",
+          "f189",
+          "f190"
+        ],
+        "why": "Presentment on 2026-12-21, the constitutional consideration period and the announced presidential intention make enactment without signature on 2027-01-01 plausible. The enrolled text contains immediately applicable licensing and mandatory denial provisions. However, expiration of the consideration period at the end of the day leaves exceptionally little opportunity for an official public enactment record by that same deadline, particularly on a federal holiday. Earlier presidential action remains possible. I treat this unconfirmed legislation as a separate contingent policy development in both scenarios because it was outside the confirmed opening regime at the cutoff. The inherited legislative timetable therefore produces identical estimates. Same-day publication frequencies are unavailable in the supplied evidence."
+      }
+    ],
+    "alternative": 0.29,
+    "ends": [
+      1
+    ],
+    "mass": [
+      0.29
+    ]
+  },
+  "s1": {
+    "kind": "at",
+    "start": 11,
+    "end": 11,
+    "test": "At the close of day 11, the expanded US listed-entity affiliate restrictions whose suspension was described in the supplied 2026-11-09 Federal Register record remain legally suspended under a publicly available operative instrument covering that date. Require confirmation of continued suspension extending beyond 2027-01-10. A diplomatic announcement without domestic legal effect does not qualify.",
+    "p": 0.885,
+    "spread": 0.030000000000000027,
+    "providers": [
+      {
+        "yes": 0.87,
+        "base": 0.87,
+        "first": null,
+        "sources": [
+          "f22",
+          "f43",
+          "f80",
+          "f111",
+          "f128",
+          "f149",
+          "f182"
+        ],
+        "why": "The published suspension extends through 2027-01-10, and the subsequent bilateral announcement supports another extension through 2027-07-10. Prior extensions demonstrate an established administrative pathway, making timely domestic implementation likely. The announcement leaves uncertainty over the precise instruments covered, publication timing and possible changes in negotiations. The broader listed-entity affiliate rule is distinct from the semiconductor-specific opening restrictions, so their removal does not itself establish or terminate its legal suspension. The short interval and inherited diplomatic commitments provide little basis for different probabilities. The estimate requires an operative public instrument and gives no credit for diplomatic assurances alone."
+      },
+      {
+        "yes": 0.9,
+        "base": 0.9,
+        "first": null,
+        "sources": [
+          "f43",
+          "f49",
+          "f80",
+          "f128",
+          "f149",
+          "f182"
+        ],
+        "why": "The existing published suspension runs through 2027-01-10. The bilateral extension announced on 2026-12-24 provides strong evidence favoring another domestic implementing instrument before 2027-01-11, reinforced by the precedent of earlier extensions. Residual risk comes from implementation delays, differences in the instruments covered and renewed diplomatic disagreement. The expanded affiliate rule is a broader measure with a separate legal timetable. Both scenarios inherit the same diplomatic agreement and existing suspension, and the short interval provides little evidence for a material difference in formal implementation. The announcement alone cannot satisfy the test."
+      }
+    ],
+    "alternative": 0.885,
+    "ends": [
+      11
+    ],
+    "mass": [
+      0.885
+    ]
+  },
+  "s2": {
+    "kind": "at",
+    "start": 28,
+    "end": 28,
+    "test": "At the close of day 28, China's previously suspended US-specific presumptive refusal of covered gallium, germanium, antimony or superhard-material exports under paragraph two of Announcement 46 is legally operative for at least one of those product classes, or a binding replacement imposes equivalent or stricter US-specific denial. Require a publicly verifiable operative legal record by that date.",
+    "p": 0.3,
+    "spread": 0.020000000000000018,
+    "providers": [
+      {
+        "yes": 0.31,
+        "base": 0.19,
+        "first": null,
+        "sources": [
+          "f60",
+          "f75",
+          "f80",
+          "f83",
+          "f157",
+          "f159",
+          "f160",
+          "f163"
+        ],
+        "why": "The separately dated suspension expires on 2027-01-27 under the supplied operative record, making renewed presumptive refusal legally plausible on day 28 without a fresh prohibition. Repeated suspensions and the announced bilateral extension support a substantial probability of further accommodation. The diplomatic announcement does not establish coverage of this particular provision. Continuing semiconductor restrictions increase incentives to permit expiry or impose an equivalent replacement, reinforced by explicit Chinese countermeasure warnings. Removal reduces those incentives while leaving other trade disputes and inherited Chinese policies intact. Uncertainty centers on the precise domestic implementation instruments and whether China preserves differentiation among covered materials."
+      },
+      {
+        "yes": 0.29,
+        "base": 0.17,
+        "first": null,
+        "sources": [
+          "f60",
+          "f75",
+          "f80",
+          "f83",
+          "f159",
+          "f160"
+        ],
+        "why": "The published suspension expires on 2027-01-27, making renewed legal operation on 2027-01-28 the default absent another instrument. Repeated suspensions and the announced bilateral extension support a substantial probability of continued restraint, although the announcement does not specifically establish an extension of this separately dated provision. Continued US semiconductor restrictions increase the incentive to permit reactivation or adopt an equivalent denial measure. Removing them reduces that incentive while leaving independent trade disputes and the existing legal timetable intact. The limited history of comparable suspensions makes the precise probabilities uncertain."
+      }
+    ],
+    "alternative": 0.18,
+    "ends": [
+      28
+    ],
+    "mass": [
+      0.3
+    ]
+  },
+  "s3": {
+    "kind": "by",
+    "start": 1,
+    "end": 30,
+    "test": "At least one commercial cloud provider operating accelerator services in two or more countries publicly issues a new customer notice specifying an impending suspension, withdrawal or quantitative reduction of an existing civilian customer's accelerator access, with an identified effective date no later than 2027-03-31 and an identified affected destination, ownership class or customer group. Exclude generic compliance reminders and notices limited to prospective customers.",
+    "p": 0.25,
+    "spread": 0.020000000000000018,
+    "providers": [
+      {
+        "yes": 0.24,
+        "base": 0.065,
+        "first": [
+          0.035,
+          0.205,
+          0.31,
+          0.45
+        ],
+        "sources": [
+          "f3",
+          "f4",
+          "f8",
+          "f98",
+          "f101",
+          "f197"
+        ],
+        "why": "The 2026-11-19 rule already covers specified worldwide accelerator access, with a 2027-02-17 authorization deadline for qualifying existing arrangements. January provides a plausible customer notification period. Multinational providers have substantial exposure, although exceptions, licensing and confidential customer communications reduce the probability of a qualifying public notice. The baseline includes ordinary service withdrawals, capacity reallocations and independent foreign restrictions. Public notices identifying existing customers and quantitative reductions appear considerably less common than general compliance announcements. No systematic historical notice frequency is supplied. The estimates rely exclusively on the supplied cutoff evidence without independent source verification."
+      },
+      {
+        "yes": 0.26,
+        "base": 0.045,
+        "first": [
+          0.02,
+          0.16,
+          0.29,
+          0.53
+        ],
+        "sources": [
+          "f4",
+          "f8",
+          "f21",
+          "f98",
+          "f101",
+          "f197"
+        ],
+        "why": "The existing worldwide remote-access restrictions and 2027-02-17 authorization deadline create a concrete incentive to notify affected customers during January. Multinational providers have substantial existing accelerator infrastructure, but qualifying exceptions, successful licensing and confidential customer communications substantially reduce the probability of a qualifying public notice. The later January intervals receive more weight as authorization decisions approach. In the alternative, independent commercial disruptions, foreign restrictions and subsequent policy changes retain a small background probability. The supplied evidence provides no reliable historical frequency for notices meeting every criterion."
+      }
+    ],
+    "alternative": 0.055,
+    "ends": [
+      1,
+      7,
+      15,
+      30
+    ],
+    "mass": [
+      0.0068000000000000005,
+      0.045399999999999996,
+      0.0749,
+      0.12290000000000001
+    ]
+  },
+  "s4": {
+    "kind": "by",
+    "start": 1,
+    "end": 30,
+    "test": "At least two unrelated commercial semiconductor foundries or outsourced assembly and testing providers publicly issue new customer documentation specifying different fabrication acceptance, approval or verification requirements for designers applying from 2027-01-01 compared with eligible designers who applied by 2026-12-31. Each document must identify an additional required submission, approval step or waiting condition applicable to the later cohort. Repetition of government guidance without a provider-specific procedure does not qualify.",
+    "p": 0.155,
+    "spread": 0.07,
+    "providers": [
+      {
+        "yes": 0.19,
+        "base": 0.012,
+        "first": [
+          0.025,
+          0.205,
+          0.335,
+          0.435
+        ],
+        "sources": [
+          "f10",
+          "f120",
+          "f146",
+          "f180",
+          "f184",
+          "f187"
+        ],
+        "why": "The confirmed designer transition creates a concrete distinction between timely applicants retaining temporary authorization and later applicants requiring another qualifying pathway. Existing foundry diligence procedures make provider-specific implementation plausible. The requirement for two unrelated providers to publish new qualifying documentation within thirty days substantially reduces the probability because commercial acceptance procedures are frequently communicated privately or established before the deadline. The guidance and regulatory wording also leave some implementation uncertainty. Removal sharply reduces the incentive to retain this exact application-date distinction, although previously prepared documentation or subsequent rules could still produce qualifying publications. Historical public-documentation frequencies are unavailable."
+      },
+      {
+        "yes": 0.12,
+        "base": 0.008,
+        "first": [
+          0.015,
+          0.135,
+          0.3,
+          0.55
+        ],
+        "sources": [
+          "f10",
+          "f51",
+          "f120",
+          "f180",
+          "f184",
+          "f187"
+        ],
+        "why": "The confirmed 2027-01-01 eligibility transition creates a specific procedural distinction between timely applicants and later applicants. BIS guidance dated 2026-12-23 preserves temporary authorization for eligible timely applicants for 180 days from 2026-12-31, although the published rule uses different timing language. Existing verification alternatives and confidential foundry onboarding procedures reduce the likelihood of two unrelated providers publishing qualifying new documentation. Some providers may already have communicated their procedures before the window. Requiring a second publication shifts conditional timing toward late January. Removal leaves little reason to preserve this exact application-date distinction, although inherited procedures could persist temporarily."
+      }
+    ],
+    "alternative": 0.01,
+    "ends": [
+      1,
+      7,
+      15,
+      30
+    ],
+    "mass": [
+      0.003275,
+      0.027575,
+      0.049824999999999994,
+      0.074325
+    ]
+  }
+}

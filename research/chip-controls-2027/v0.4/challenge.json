@@ -1,0 +1,1464 @@
+{
+  "reviews": [
+    {
+      "open": "Coverage is broad but incomplete. The existing tests capture licensing, manufacturing equipment, memory, supplier withdrawal, substitution, financing, electricity, research access and downstream industrial disruption. Worldwide discovery still underrepresents actual licensing throughput, enforcement reach, sustained production losses, internationally mobile research teams, semiconductor prices, commercial computing utilization, and the possibility that restrictions accelerate competing technology ecosystems. Important missing outcomes include simultaneous supply disruptions across manufacturing regions, sustained declines in effective computing costs despite restricted hardware, and internationally distributed production that changes future dependence on controlled suppliers.",
+      "focused": "European coverage distinguishes negotiation, autonomous controls, formal anti-coercion proceedings, countermeasures and industrial support. Missing branches include unsuccessful proceedings, implemented negotiated settlements, enforcement of conflicting legal obligations and measurable commercial effects of retaliation. Chinese coverage includes materials restrictions, procurement, investigations and domestic substitution. It needs stronger separation of formal restrictions, actual export availability, realized purchasing decisions and reciprocal concessions. AI coverage has numerous attainment tests but lacks a coherent comparison of elapsed time, effective training capacity, efficiency, geographic breadth and non-attainment. For an illustrative sensitivity calculation using the nine-month historical computing-capacity doubling interval in f85 dated 2026-10-29, a sustained effective-compute ratio of 0.5, 0.75, 1 or 1.125 against the matched alternative corresponds to approximately 9 months slower, 3.7 months slower, unchanged or 1.5 months faster attainment, respectively. For non-U.S. developers outside China, illustrative ratios of 0.8, 1 and 1.2 correspond to 2.9 months slower, unchanged and 2.4 months faster. These are conditional scenarios without empirically established bounds. They assume equal algorithmic progress and persistent proportional differences in productive capacity. The aggregate non-U.S. milestone follows the earliest qualifying developer, so its delay cannot be calculated by averaging regional delays. Both worlds can miss a milestone. If only one attains it, observed time differences are lower bounds through day 1096.",
+      "recursion": "Early pivotal decisions need branches for continued restrictions, effective relaxation, late implementation, judicial interruption and commercial inaction. A positive x521 can coexist with deliveries under other eligibility categories, while a negative answer leaves existing licensing and remote-access restrictions operative. A positive x14 needs actual provider compliance and continuity tests alongside x249. A negative x14 leaves the existing x119 pathway and independent foreign restrictions relevant. Both authorization and refusal can stimulate alternative purchases, financing changes and infrastructure relocation. Later x580 and x724 agreements require implementation, durability and transaction-level recovery. Negative answers leave unilateral relief and selective commercial restoration open. Domestic success under x117, x273 or x578 can reduce import demand, increase foreign adoption and provoke additional controls. Failure can instead preserve foreign dependence, constrain utilization or redirect investment. The supplied links leave most tests disconnected. Particularly consequential missing connections run from x625 to x65 and x676, x239 to x1066 and x735, x327 to x540 and fabrication output, x572 to commodity prices and x420, x875 to x1084 and x498, and x1025 to x117 and measured model performance. The zero-weight links into x124 do not establish an absence of electricity reallocation effects.",
+      "disagreement": "Several cumulative test prices violate temporal or logical nesting. Examples include x1079, x612 and x213 for U.S.-designed installations, x479 and x446 for Chinese enterprise restrictions, x423 and x455 for European examinations, x1115 and x290 for European adoption, x897 and x745 for magnet exports, and x251 and x429 for developer attainment. The inclusive non-U.S. tests x412 and x481 cannot consistently fall below their corresponding Chinese subsets x1027 and x167 under identical classifications and protocols. The stronger x738 and x1012 thresholds require consistent relationships with x261. The alternative values for x521 and x934 deserve reconciliation with the opening intervention and subsequent enactment assumptions. Large reported pricing discrepancies concentrate in x602, x947, x922, x804, x887, x75, x687 and x779, where financial reporting lags or production definitions could dominate apparent disagreement. Large opposing discrepancies in x941, x323, x71, x263, x428, x943 and x694 warrant independent examination of underlying mechanisms. Wide spreads in x922, x804, x75, x1013, x897, x1112, x211 and x663 indicate unresolved assumptions. The reported gap field lacks a documented reference-price definition. It cannot reliably be interpreted as the difference between the two opening worlds. Commercial price effects need direct measures of hardware, computing services, materials and downstream products, with product mix and availability separately observed.",
+      "limits": "No live verification was possible under the prohibition on tools and web access. The supplied primary-source descriptions support the existing advanced-computing, equipment, high-bandwidth-memory, foreign-direct-product, end-user, fabrication and specified support controls, including the expansion effective 2024-12-02, conditional China and Macau review effective 2026-01-15, targeted destination and remote-access changes effective 2026-11-19, specified technology controls effective 2026-12-15 and Entity List changes effective 2026-12-18. The supplied BIS regulatory observations dated 2026-12-29 support the post-2026 designer application condition and the qualifying 2027 non-HBM attestation threshold below 35 billion transistors. The scheduled 2029 threshold is below 40 billion. The 2028 treatment remains unresolved in the supplied evidence. The BIS FAQ dated 2026-12-23 and regulatory text differ on the temporary designer-status calculation. The remote-access transition identified on 2026-12-01 ends on 2027-02-17 for specified existing arrangements. The affiliates suspension published 2026-11-09 runs through 2027-01-10. The bilateral announcement dated 2026-12-24 does not establish domestic implementation. Chinese materials suspensions have distinct 2027-01-10 and 2027-01-27 endpoints. The enrolled legislation dated 2026-12-22 and presentment record dated 2026-12-28 establish a conditional constitutional pathway, without confirming enactment on 2027-01-01. Subsequent legislation, independent foreign controls, commercial decisions and reactions remain open. The comparison removes the specified opening U.S. restrictions while preserving inherited equipment, investments, knowledge and independent foreign measures, with subsequent choices endogenous in both worlds. Private licensing records, undisclosed computing utilization, uncertain hardware conversions and changing benchmarks limit causal identification. Some supplied tests also rely on undefined preceding criteria. Observations end on their specified integer day. Later publication may establish an earlier observation without extending the observation period. Missing evidence should remain unresolved unless a test explicitly measures public disclosure. Historical activity cannot itself satisfy a new-event test.",
+      "gaps": [
+        {
+          "test": "On 2027-01-01, do effective U.S. regulations retain conditional individual review for at least one commercially available advanced data-center accelerator below both 21,000 TPP and 6,500 GB/s DRAM bandwidth for an eligible mainland Chinese civilian customer, after applying statutory restrictions and operative exceptions?",
+          "kind": "at",
+          "start": 1,
+          "end": 1,
+          "why": "Establishes whether the existing conditional commercial pathway survives the opening."
+        },
+        {
+          "test": "On 2027-01-11, does effective U.S. law apply the expanded listed-entity ownership restriction to an otherwise unlisted civilian semiconductor customer wholly owned by a covered listed entity, with no applicable suspension or exception?",
+          "kind": "at",
+          "start": 11,
+          "end": 11,
+          "why": "Separates uninterrupted suspension from a temporary activation before later implementation."
+        },
+        {
+          "test": "On 2027-01-11, are all six Chinese export-control announcements covered by the suspension published on 2026-11-09 still suspended or repealed under operative Chinese instruments?",
+          "kind": "at",
+          "start": 11,
+          "end": 11,
+          "why": "Tests domestic implementation independently of the announced bilateral extension."
+        },
+        {
+          "test": "On 2027-07-11, is the expanded U.S. listed-entity ownership restriction legally operative for otherwise unlisted civilian semiconductor customers majority-owned by covered listed entities?",
+          "kind": "at",
+          "start": 192,
+          "end": 192,
+          "why": "Captures the second potential suspension endpoint and renewed compliance exposure."
+        },
+        {
+          "test": "On 2027-04-30, does binding U.S. regulatory text expressly preserve temporary authorized status for an otherwise eligible unapproved designer whose application was submitted on 2026-10-01 and remains pending, despite more than 180 days having elapsed since submission?",
+          "kind": "at",
+          "start": 120,
+          "end": 120,
+          "why": "Resolves the practical difference between the regulatory and guidance calculations."
+        },
+        {
+          "test": "By 2027-06-30, have at least 25 previously unapproved integrated-circuit designers received newly effective permanent U.S. approved-designer status according to dated official approval records?",
+          "kind": "by",
+          "start": 1,
+          "end": 181,
+          "why": "Measures administrative throughput before temporary eligibility becomes a wider constraint."
+        },
+        {
+          "test": "By 2027-03-02, has a new effective U.S. federal instrument extended individual authorization requirements to civilian remote accelerator access supplied from facilities physically inside the United States to unlisted mainland Chinese commercial customers?",
+          "kind": "by",
+          "start": 1,
+          "end": 61,
+          "why": "Tests early domestic hosting coverage independently of any particular legislative pathway."
+        },
+        {
+          "test": "By 2027-04-01, has the U.S. government publicly completed a new formal assessment identifying at least two foreign semiconductor-equipment supply jurisdictions and specifying whether their national controls satisfy published U.S. equivalence criteria?",
+          "kind": "by",
+          "start": 1,
+          "end": 91,
+          "why": "Separates the assessment decision from subsequent equipment restrictions and diplomatic reactions."
+        },
+        {
+          "test": "By 2027-05-31, has the United States issued a legally effective expansion of export or servicing restrictions covering at least one previously unrestricted semiconductor manufacturing equipment category supplied to mainland Chinese civilian facilities?",
+          "kind": "by",
+          "start": 1,
+          "end": 151,
+          "why": "Identifies early implementation before the existing later equipment checkpoints."
+        },
+        {
+          "test": "By 2027-12-31, has a binding U.S. measure newly required producers of commercially exported advanced AI accelerators to implement hardware-based location verification or end-use monitoring for at least one defined civilian transaction class?",
+          "kind": "by",
+          "start": 1,
+          "end": 365,
+          "why": "Separates an operative product requirement from allegations, agreements and proposed standards."
+        },
+        {
+          "test": "By 2028-12-31, has a national regulator outside the United States prohibited public procurement of a named AI accelerator family on the basis of mandatory foreign monitoring or location-verification functionality, according to an effective published decision?",
+          "kind": "by",
+          "start": 1,
+          "end": 731,
+          "why": "Captures a third-party purchasing response to competing technology-governance requirements."
+        },
+        {
+          "test": "By 2029-12-31, has a U.S. federal court issued an enforceable order preventing application of a semiconductor export, servicing or remote-computing restriction to an entire defined civilian transaction class for at least 90 consecutive days within the window?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Judicial intervention can change commercial access without an executive liberalization."
+        },
+        {
+          "test": "By 2029-12-31, has a newly effective U.S. rule imposed individual authorization on exports of downloadable general-purpose AI model weights to at least five previously unrestricted countries, excluding restrictions confined to named entities?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Tests whether controls expand from physical computing resources to knowledge diffusion."
+        },
+        {
+          "test": "During calendar 2027, do published U.S. licensing statistics establish at least 1,000 completed individual semiconductor-related export-license decisions for mainland China and Macau, with a median processing time exceeding 90 calendar days?",
+          "kind": "during",
+          "start": 1,
+          "end": 365,
+          "why": "Administrative delay can constrain supply even when discretionary approval remains available."
+        },
+        {
+          "test": "During calendar 2028, do official U.S. licensing statistics show that approved applications constitute at least half of completed individual advanced-computing export-license decisions for mainland China and Macau, excluding returned-without-action applications?",
+          "kind": "during",
+          "start": 366,
+          "end": 731,
+          "why": "Measures realized review policy separately from nominal eligibility and supplier announcements."
+        },
+        {
+          "test": "By 2028-12-31, do public supplier and purchaser records establish that at least two independently controlled mainland Chinese civilian operators each received at least 10,000 newly delivered foreign-designed data-center accelerators and subsequently placed at least 80 percent of those units into operational service?",
+          "kind": "by",
+          "start": 1,
+          "end": 731,
+          "why": "Distinguishes usable commercial installations from authorizations, physical arrivals and inventories."
+        },
+        {
+          "test": "By 2029-12-31, do final court judgments or completed administrative enforcement records establish unauthorized commercial delivery during the forecast window of at least 50,000 advanced data-center accelerators to mainland Chinese civilian recipients, counting distinct physical units once?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Measures documented residual supply without treating allegations as completed transactions."
+        },
+        {
+          "test": "During either complete calendar year 2028 or 2029, do at least three independently controlled semiconductor or computing suppliers each report annual incremental export-compliance operating expenses exceeding US$100 million, excluding penalties and inventory charges?",
+          "kind": "during",
+          "start": 366,
+          "end": 1096,
+          "why": "Captures recurring administrative costs beyond delayed shipments and isolated enforcement cases."
+        },
+        {
+          "test": "By 2028-12-31, have at least two governments outside the United States and European Union implemented new individual authorization requirements for civilian remote computing services supplied to foreign customers, with published effective rules covering customer classes beyond named entities?",
+          "kind": "by",
+          "start": 1,
+          "end": 731,
+          "why": "Tests international diffusion of service controls independent of equipment alignment."
+        },
+        {
+          "test": "By 2029-12-31, has a government in Africa, Latin America, South Asia or the Middle East implemented a new restriction on commercial cloud procurement requiring that both physical computing infrastructure and customer access administration remain inside its territory?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Local control of computing services can fragment international capacity even with available hardware."
+        },
+        {
+          "test": "By 2029-12-31, have at least two national governments outside the United States, mainland China and European Union established new binding semiconductor export arrangements that recognize each other's licenses without requiring U.S. participation, followed by at least one publicly confirmed commercial transaction?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Captures independent regulatory coordination and alternative international commercial relationships."
+        },
+        {
+          "test": "By 2029-12-31, has the European Commission formally closed an anti-coercion examination concerning U.S. semiconductor or computing-access restrictions without an affirmative Council determination or applicable Union response measure?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Distinguishes an unsuccessful examination from prolonged deliberation and implemented retaliation."
+        },
+        {
+          "test": "By 2029-12-31, has the Council formally rejected or failed to approve a published Commission proposal identifying a U.S. semiconductor measure as economic coercion, with the final disposition established by official Council records?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Tests institutional disagreement that can prevent escalation after formal examination."
+        },
+        {
+          "test": "By 2029-12-31, has an EU member-state authority imposed an enforceable penalty or remedial order on a commercial supplier for complying with an identified U.S. semiconductor restriction covered by an operative European blocking measure?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Measures whether conflicting legal obligations create realized enforcement exposure."
+        },
+        {
+          "test": "By 2028-12-31, have effective U.S. and European legal instruments implemented a newly agreed semiconductor-equipment exemption permitting at least one previously individually licensed European equipment or servicing transaction class to proceed without duplicate authorization?",
+          "kind": "by",
+          "start": 1,
+          "end": 731,
+          "why": "Tests implementation of negotiated relief before the final-year recognition measures."
+        },
+        {
+          "test": "By 2029-12-31, have at least two independently controlled European equipment suppliers publicly documented completed mainland Chinese civilian sales or servicing transactions totaling at least €500 million under a newly implemented international licensing-equivalence arrangement?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Determines whether negotiated arrangements preserve commercially meaningful trade."
+        },
+        {
+          "test": "During any complete twelve-month period ending within the forecast window, do Eurostat trade records show U.S.-origin imports on tariff lines newly subjected to EU countermeasures declining at least 25 percent relative to the preceding twelve months while corresponding imports from other origins rise?",
+          "kind": "during",
+          "start": 366,
+          "end": 1096,
+          "why": "Measures realized trade displacement beyond the nominal value of covered tariff lines."
+        },
+        {
+          "test": "By 2029-12-31, has the United States implemented a new tariff, procurement exclusion or services restriction expressly identifying an applicable EU semiconductor-related countermeasure in its official legal or explanatory record?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Captures escalation following European retaliation and its potential wider economic consequences."
+        },
+        {
+          "test": "By 2029-12-31, has the EU implemented an emergency semiconductor procurement or priority-order measure resulting in at least €100 million of publicly documented completed civilian component deliveries?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Separates crisis-stage activation from practical supply stabilization."
+        },
+        {
+          "test": "By 2028-12-31, has China's Ministry of Commerce issued a final determination in the integrated-circuit anti-discrimination investigation opened on 2025-09-13 that imposes an effective import, transaction or procurement restriction?",
+          "kind": "by",
+          "start": 1,
+          "end": 731,
+          "why": "Captures a new remedy arising from an inherited investigation."
+        },
+        {
+          "test": "By 2029-12-31, has a Chinese authority issued an enforceable monetary penalty or transaction-restoration order against a company for compliance with a foreign semiconductor restriction prohibited under a Chinese blocking instrument?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Tests commercial enforcement of conflicting legal obligations beyond issuance of a blocking order."
+        },
+        {
+          "test": "During calendar 2027, do published mainland Chinese central-government and centrally administered enterprise accelerator procurement awards covering at least 100,000 identified units allocate at least 75 percent of awarded units to mainland Chinese-designed accelerators?",
+          "kind": "during",
+          "start": 1,
+          "end": 365,
+          "why": "Measures realized domestic purchasing preferences without requiring a nationwide formal mandate."
+        },
+        {
+          "test": "During calendar 2029, do published mainland Chinese central-government and centrally administered enterprise accelerator procurement awards covering at least 100,000 identified units allocate at least 25 percent of awarded units to U.S.-designed accelerators?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Tests whether foreign suppliers retain material access after domestic substitution and possible relief."
+        },
+        {
+          "test": "By 2028-12-31, do official Chinese records establish issuance of a new general civilian export authorization for at least two previously individually licensed critical-material categories covering recipients in at least three foreign countries?",
+          "kind": "by",
+          "start": 1,
+          "end": 731,
+          "why": "Captures selective de-escalation even when underlying licensing rules remain operative."
+        },
+        {
+          "test": "During any three consecutive complete forecast-window months, does the published European price of equivalent-purity gallium or germanium exceed its mainland Chinese domestic price by at least 100 percent in every month, using consistent tax, currency and product specifications?",
+          "kind": "during",
+          "start": 1,
+          "end": 1096,
+          "why": "Detects sustained material scarcity that customs quantities alone can conceal."
+        },
+        {
+          "test": "During any complete forecast-window quarter, do Chinese customs statistics show combined exports of unwrought gallium to the United States, Japan, South Korea and the Netherlands falling at least 75 percent by weight against the corresponding 2026 quarter?",
+          "kind": "during",
+          "start": 1,
+          "end": 1096,
+          "why": "Measures actual disruption to a critical semiconductor input across multiple manufacturing economies."
+        },
+        {
+          "test": "During calendar 2029, do official trade and production statistics establish that at least two of the United States, Japan, South Korea and the European Union obtain more than half of their apparent gallium consumption from primary production or recycling outside mainland China?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Tests whether investment and recycling materially reduce dependence at economy-wide scale."
+        },
+        {
+          "test": "By 2029-12-31, have the United States and China each reversed at least one operative concession implemented under the same newly announced semiconductor and critical-material agreement, with both reversals effective for at least 30 consecutive days?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Measures renewed escalation after a negotiated settlement initially succeeds."
+        },
+        {
+          "test": "During calendar 2028, does a mainland Chinese commercial logic foundry report at least three consecutive months of production exceeding 20,000 300-millimeter wafer starts per month at a nominal process of 7 nanometers or smaller, with facility-specific public disclosures?",
+          "kind": "during",
+          "start": 366,
+          "end": 731,
+          "why": "Tests advanced production scale beyond total wafer capacity and individual teardown findings."
+        },
+        {
+          "test": "By 2029-12-31, does a mainland Chinese manufacturer or independently audited customer document commercial deliveries of at least one million mainland-fabricated HBM3E or later memory stacks during a complete twelve-month period within the window?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Establishes whether domestic memory production reaches sustained industrial scale."
+        },
+        {
+          "test": "During either calendar 2028 or 2029, do Samsung Electronics and SK hynix collectively reduce actual wafer starts at their existing mainland Chinese memory facilities by at least 25 percent against calendar 2026, using comparable facility-level company or industry production estimates?",
+          "kind": "during",
+          "start": 366,
+          "end": 1096,
+          "why": "Captures gradual production contraction without requiring permanent closure or ownership transfer."
+        },
+        {
+          "test": "By 2029-12-31, has at least one mainland Chinese semiconductor manufacturer commercially commissioned a production line using domestically designed lithography, deposition, etching and inspection equipment for each corresponding production stage, with public identification of the equipment suppliers and production facility?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Tests integrated domestic manufacturing capability beyond isolated equipment qualifications."
+        },
+        {
+          "test": "During calendar 2029, do mainland Chinese semiconductor equipment manufacturers collectively account for at least 20 percent of worldwide wafer-fabrication equipment revenue according to one published industry series with consistent supplier coverage?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Measures competitive displacement at global scale beyond individual corporate revenue thresholds."
+        },
+        {
+          "test": "By 2029-12-31, have at least two independently controlled mainland Chinese semiconductor equipment manufacturers completed commercial equipment deliveries worth at least US$100 million each to unaffiliated wafer fabrication customers outside mainland China?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Tests whether protected domestic demand creates internationally competitive alternative suppliers."
+        },
+        {
+          "test": "During any two consecutive complete forecast-window quarters, does a consistently defined worldwide DRAM contract-price index increase at least 50 percent year over year in both quarters while worldwide DRAM bit shipments decline in both quarters?",
+          "kind": "during",
+          "start": 1,
+          "end": 1096,
+          "why": "Distinguishes a broad memory supply contraction from revenue growth driven by demand."
+        },
+        {
+          "test": "During any two consecutive complete forecast-window quarters, do publicly reported worldwide mature-node foundry wafer prices decline at least 20 percent year over year while corresponding wafer shipments increase at least 15 percent in both quarters?",
+          "kind": "during",
+          "start": 1,
+          "end": 1096,
+          "why": "Tests global oversupply and price competition following redirected manufacturing investment."
+        },
+        {
+          "test": "By 2029-12-31, have publicly documented semiconductor shortages interrupted commercial production for at least ten scheduled operating days at civilian medical-device or electricity-equipment factories in at least two countries outside the United States and China?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Extends downstream disruption coverage beyond automotive manufacturing."
+        },
+        {
+          "test": "By 2029-12-31, have manufacturers independently confirmed overlapping interruptions lasting at least 30 consecutive days at operating commercial semiconductor fabrication or advanced-packaging facilities in at least two of Taiwan, South Korea, Japan and mainland China, each affecting facilities with at least 10,000 monthly wafer-equivalent capacity?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Tests a consequential civilian supply shock across otherwise substitutable manufacturing regions."
+        },
+        {
+          "test": "During calendar 2029, do worldwide silicon wafer shipments measured by area fall at least 15 percent below calendar 2026 while inflation-adjusted worldwide semiconductor manufacturing equipment sales exceed calendar 2026 by at least 20 percent?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Tests whether duplicated investment coincides with substantially weaker physical production."
+        },
+        {
+          "test": "During calendar 2029, do worldwide silicon wafer shipments measured by area exceed calendar 2026 by at least 25 percent while inflation-adjusted equipment expenditure per shipped wafer area falls at least 10 percent?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Captures the opposite outcome of resilient production and improving capital efficiency."
+        },
+        {
+          "test": "By 2029-12-31, have at least three independently controlled semiconductor or accelerator businesses headquartered outside the United States each opened a new research and development center in another country and transferred at least 100 existing technical employees there, according to company and government employment records?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Research-team relocation can redistribute knowledge and development capacity across jurisdictions."
+        },
+        {
+          "test": "During calendar 2029, does the number of semiconductor research publications jointly authored by mainland Chinese and U.S. institutions decline at least 40 percent from calendar 2026 while worldwide semiconductor research publications increase, using one fixed bibliographic classification and affiliation method?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Measures cross-border knowledge fragmentation alongside continued worldwide research growth."
+        },
+        {
+          "test": "By 2028-12-31, has a civilian computing installation in mainland China documented at least 30 consecutive days of aggregate accelerator utilization above 70 percent across at least 50,000 simultaneously available mainland Chinese-designed accelerators, using published operator telemetry or independently audited records?",
+          "kind": "by",
+          "start": 1,
+          "end": 731,
+          "why": "Measures productive use beyond installed hardware counts and nameplate computing capacity."
+        },
+        {
+          "test": "By 2028-12-31, has a civilian computing installation outside both mainland China and the United States documented at least 30 consecutive days of aggregate accelerator utilization above 70 percent across at least 50,000 simultaneously available accelerators, using published operator telemetry or independently audited records?",
+          "kind": "by",
+          "start": 1,
+          "end": 731,
+          "why": "Provides a geographically comparable productive-capacity benchmark outside the two largest markets."
+        },
+        {
+          "test": "By 2029-12-31, has a mainland Chinese developer publicly documented completion of a new general-purpose model pretraining run using at least 100,000 accelerators with measured model FLOP utilization of at least 35 percent over the entire run, including interruptions?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Connects large installed clusters to sustained training efficiency and completed development."
+        },
+        {
+          "test": "By 2029-12-31, has a developer controlled outside both mainland China and the United States publicly documented completion of a new general-purpose model pretraining run using at least 100,000 accelerators with measured model FLOP utilization of at least 35 percent over the entire run, including interruptions?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Creates a directly comparable training-efficiency outcome for other non-U.S. developers."
+        },
+        {
+          "test": "By 2028-12-31, has a newly released China-controlled general-purpose model attained both at least 159 passes in 198 Terminal-Bench 4.1 trials and at least 40 percent headline FrontierPhysics quality under the Artificial Analysis v5.1.1 protocols observed on 2026-12-30, with both results independently published for the same model version?",
+          "kind": "by",
+          "start": 1,
+          "end": 731,
+          "why": "Combines practical and scientific capability in one comparable intermediate milestone."
+        },
+        {
+          "test": "By 2028-12-31, has a newly released general-purpose model controlled outside both China and the United States attained both at least 159 passes in 198 Terminal-Bench 4.1 trials and at least 40 percent headline FrontierPhysics quality under the Artificial Analysis v5.1.1 protocols observed on 2026-12-30, with both results independently published for the same model version?",
+          "kind": "by",
+          "start": 1,
+          "end": 731,
+          "why": "Separates progress elsewhere from progress concentrated in China."
+        },
+        {
+          "test": "By 2029-12-31, has a newly released China-controlled general-purpose model attained both at least 179 passes in 198 Terminal-Bench 4.1 trials and at least 60 percent headline FrontierPhysics quality under the Artificial Analysis v5.1.1 protocols observed on 2026-12-30, with both results independently published for the same model version?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Tests sustained Chinese frontier progress after easier individual benchmarks may saturate."
+        },
+        {
+          "test": "By 2029-12-31, has a newly released general-purpose model controlled outside both China and the United States attained both at least 179 passes in 198 Terminal-Bench 4.1 trials and at least 60 percent headline FrontierPhysics quality under the Artificial Analysis v5.1.1 protocols observed on 2026-12-30, with both results independently published for the same model version?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Tests comparable late advancement beyond the Chinese and U.S. ecosystems."
+        },
+        {
+          "test": "By 2029-12-31, do independently verified first attainment dates for newly released China-controlled and U.S.-controlled models reaching 179 passes in 198 fixed Terminal-Bench 4.1 trials differ by no more than 90 calendar days, with both groups attaining the threshold during the window?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Measures near-synchronous development while keeping actual arrival dates distinct from evaluation publication."
+        },
+        {
+          "test": "By 2029-12-31, does the first independently verified China-controlled model reaching 60 percent headline FrontierPhysics quality under the frozen 54-task protocol arrive at least 365 calendar days after the first qualifying U.S.-controlled model, with both release dates inside the window?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Tests a substantial realized timing gap on a comparatively difficult scientific benchmark."
+        },
+        {
+          "test": "By 2029-12-31, does the first independently verified model controlled outside both China and the United States reaching 60 percent fixed FrontierPhysics headline quality arrive at least 365 calendar days after the first qualifying U.S.-controlled model, with both release dates inside the window?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Provides an equivalent timing test for development outside both leading ecosystems."
+        },
+        {
+          "test": "On 2029-12-31, has no newly released China-controlled model attained 60 percent fixed FrontierPhysics headline quality despite independent evaluation of at least five distinct China-controlled model versions released during 2029 and at least one qualifying U.S.-controlled attainment by 2028-12-31?",
+          "kind": "at",
+          "start": 1096,
+          "end": 1096,
+          "why": "Identifies censored non-attainment with substantial evaluation coverage and a minimum observed lag."
+        },
+        {
+          "test": "On 2029-12-31, has no newly released model controlled outside both China and the United States attained 60 percent fixed FrontierPhysics headline quality despite independent evaluation of at least five distinct models from that group released during 2029 and at least one qualifying U.S.-controlled attainment by 2028-12-31?",
+          "kind": "at",
+          "start": 1096,
+          "end": 1096,
+          "why": "Separates late non-attainment elsewhere from missing evaluation coverage."
+        },
+        {
+          "test": "By 2029-12-31, has a China-controlled model improved its independently measured fixed FrontierPhysics headline quality from below 35 percent to at least 60 percent across successive newly released versions of one model family within 365 calendar days?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Rapid catch-up can coexist with initially constrained hardware access."
+        },
+        {
+          "test": "By 2029-12-31, has a developer controlled outside both China and the United States improved independently measured fixed FrontierPhysics headline quality from below 35 percent to at least 60 percent across successive newly released versions of one model family within 365 calendar days?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Tests accelerated progress outside China using the same elapsed-time criterion."
+        },
+        {
+          "test": "By 2029-12-31, have at least two independently controlled mainland Chinese developers each released a new general-purpose model attaining at least 159 of 198 fixed Terminal-Bench passes using no more than half the documented pretraining compute of an earlier model from the same developer attaining that threshold, with comparable compute accounting?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Measures algorithmic efficiency gains capable of offsetting restricted computing supply."
+        },
+        {
+          "test": "By 2029-12-31, have at least two independently controlled developers outside both China and the United States each released a new general-purpose model attaining at least 159 of 198 fixed Terminal-Bench passes using no more than half the documented pretraining compute of an earlier model from the same developer attaining that threshold, with comparable compute accounting?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Provides the corresponding efficiency test for other non-U.S. research ecosystems."
+        },
+        {
+          "test": "By 2029-12-31, have newly released models independently controlled in at least three distinct non-U.S. countries outside China each achieved 40 percent headline FrontierPhysics quality under the frozen 54-task protocol?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Tests broad scientific capability diffusion beyond a single exceptional foreign developer."
+        },
+        {
+          "test": "During calendar 2029, have at least three independently controlled developers outside the United States released new general-purpose models attaining 159 of 198 fixed Terminal-Bench passes while publicly documenting that most pretraining compute was located in a country different from their controlling headquarters?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Separates geographic hardware deployment from the location of AI development and control."
+        },
+        {
+          "test": "By 2029-12-31, has an independent evaluation reproduced at least 80 percent of the original Terminal-Bench 4.1 tasks and both original model-group rankings using archived model versions after the principal benchmark publisher discontinued regular reporting under that protocol?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Tests whether benchmark discontinuation leaves a usable historical comparison."
+        },
+        {
+          "test": "During the fourth quarter of 2029, is the median publicly available cost per million generated tokens for a fixed downloadable model in mainland China at least 50 percent below its first-quarter 2027 level, using at least three independent providers, identical quality targets and measured throughput while permitting hardware substitution?",
+          "kind": "during",
+          "start": 1005,
+          "end": 1096,
+          "why": "Measures realized user affordability when alternative hardware and software can compensate for restrictions."
+        },
+        {
+          "test": "During the fourth quarter of 2029, is the median publicly available cost per million generated tokens for the same fixed downloadable model in at least three countries outside China and the United States at least 50 percent below its first-quarter 2027 level, using matched providers, identical quality targets and measured throughput?",
+          "kind": "during",
+          "start": 1005,
+          "end": 1096,
+          "why": "Creates a comparable affordability measure for the remaining non-U.S. markets."
+        },
+        {
+          "test": "During calendar 2028, do publicly archived on-demand quotations for the same accelerator configuration from at least three providers show a median price premium of at least 30 percent in Brazil, Indonesia, Malaysia, Singapore or Thailand against comparable regions outside those five countries for six consecutive months?",
+          "kind": "during",
+          "start": 366,
+          "end": 731,
+          "why": "Tests geographical computing-price fragmentation beyond procurement and ownership differences."
+        },
+        {
+          "test": "During calendar 2029, do at least two independently controlled locally headquartered computing operators in the five additional destination countries each retain at least 20 percent of their domestic commercial accelerator-rental market by revenue according to comparable public industry estimates?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Captures durable local competition despite potentially unequal authorization conditions."
+        },
+        {
+          "test": "By 2029-12-31, has an independently controlled commercial cloud provider headquartered in Brazil, Indonesia, Malaysia, Singapore or Thailand entered formal insolvency proceedings after operating at least 5,000 data-center accelerators, with public insolvency and equipment records?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Tests a severe financing and market-concentration outcome without requiring disputed causal attribution."
+        },
+        {
+          "test": "By 2029-12-31, have at least three civilian public research computing facilities in different countries outside the United States reported median waiting times for accelerator allocations exceeding 90 days for two consecutive complete quarters, with comparable published application and allocation records?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Measures constrained research access that installed equipment and allocation announcements can miss."
+        },
+        {
+          "test": "During calendar 2029, do at least three public research computing facilities in different countries outside the United States report at least twice their 2027 completed civilian AI research accelerator-hours while reducing median allocation waiting times by at least 25 percent, using consistent hardware normalization?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Tests successful public capacity expansion and improved research access under the combined regime."
+        },
+        {
+          "test": "By 2029-12-31, has at least one publicly funded civilian computing installation in Africa or Latin America completed a documented training run exceeding one million accelerator-hours and released the resulting general-purpose model with downloadable weights?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Connects emerging-market infrastructure deployment to actual model development and public diffusion."
+        },
+        {
+          "test": "During calendar 2029, do independent industry estimates show internally designed accelerators used by cloud operators accounting for at least 30 percent of worldwide newly installed AI computing capacity measured in consistent dense eight-bit processing equivalents?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Captures substitution outside merchant accelerator revenue measures and potential supplier concentration changes."
+        },
+        {
+          "test": "By 2029-12-31, have at least two independent commercial AI accelerator manufacturers headquartered outside the United States and mainland China each delivered at least 10,000 newly introduced accelerators to unaffiliated paying customers and published production software supporting both training and inference?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Tests emergence of additional hardware ecosystems beyond U.S. and Chinese suppliers."
+        },
+        {
+          "test": "During calendar 2029, do mainland Chinese-designed accelerators account for at least 10 percent of newly installed commercial AI computing capacity outside mainland China, Hong Kong and Macau according to a public international industry series using consistent processing-performance conversion?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Measures international adoption at scale beyond isolated foreign installations."
+        },
+        {
+          "test": "By 2029-12-31, have at least two governments outside mainland China implemented new binding restrictions specifically excluding mainland Chinese-designed AI accelerators from previously eligible civilian public computing procurements?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Tests feedback from competing supplier expansion into international procurement restrictions."
+        },
+        {
+          "test": "During calendar 2029, do publicly reported global accelerator shipments measured in consistent H100-equivalent processing capacity exceed four times calendar 2026 shipments while the U.S. share falls by at least ten percentage points?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Tests rapid worldwide expansion accompanied by geographic deconcentration."
+        },
+        {
+          "test": "During calendar 2029, does the United States receive at least 80 percent of worldwide newly installed AI computing capacity measured in consistent H100-equivalents, including internally consumed accelerators and domestic production?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Tests the opposite tail of sustained concentration in the dominant computing market."
+        },
+        {
+          "test": "By 2029-12-31, have at least two independent research teams published empirical analyses of forecast-window AI development that estimate elapsed time to identical capability milestones separately for China and other non-U.S. developers against an explicit matched alternative removing the opening U.S. semiconductor restrictions, with uncertainty intervals, non-attainment treatment and disclosed data?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Measures whether credible causal timing evidence becomes available beyond descriptive international comparisons."
+        }
+      ]
+    },
+    {
+      "open": "The supplied inventory covers accelerator access, fabrication, equipment servicing, memory, licensing, commercial withdrawals, financing, substitution, electricity allocation and downstream manufacturing. Worldwide discovery remains incomplete. Material omissions include operating capacity lost across multiple regions, semiconductor trade diversion outside the principal destinations, realized compliance costs, concentration in manufacturing and cloud services, independent foreign policy changes, research mobility, physical shortages, price transmission, investment relocation and sustained recovery. Numerous tests condition outcomes on unusually specific earlier disclosures, leaving ordinary commercial adaptation and simultaneous disruptions poorly measured. Several consequential mechanisms have extensive intermediate coverage but no comparable terminal outcome.",
+      "focused": "EU coverage distinguishes negotiations, national alignment, economic coercion proceedings, blocking legislation, industrial support and retaliation. Missing outcomes include negotiated restraint, actual enforcement of conflicting obligations, realized trade effects and continued access following disagreement. China coverage distinguishes procurement restrictions, materials controls, supplier investigations, domestic substitution and negotiated easing. Missing outcomes include implementation at separate suspension deadlines, actual license utilization, sustained material scarcity, foreign commercial retaliation and replacement capacity. AI coverage includes fixed coding and physics milestones, hardware availability and national comparisons. Using the supplied annual cumulative curves for the fixed 40% FrontierPhysics milestone, linear interpolation implies approximately 65 additional restricted waiting days for China, 10 for developers outside China and the United States, and 61 for all non-U.S. developers combined through day 1096. China contributes approximately 8 additional days through day 365 and 32 through day 731. These are descriptive calculations from supplied inputs, not independently established causal estimates. Allowing arbitrary monotone timing between annual observations gives approximate outer bounds of 199 days faster to 329 days slower for China, 168 days faster to 188 days slower for other non-U.S. developers, and 214 days faster to 335 days slower for the combined group. All include unchanged progress. Restricted waiting assigns day 1097 to non-attainment, without assuming eventual attainment. Comparable timing for computing efficiency, research breadth, deployment and independently developed models remains missing.",
+      "recursion": "An early tightening can produce approved transactions, continued supply, selective withdrawal or broad exclusion. Each branch changes purchasing, financing, capacity allocation and subsequent political incentives. Early relaxation can restore incumbent supply, leave private restrictions intact, accelerate substitution through continued uncertainty or trigger renewed controls. Equipment alignment can produce reciprocal exemptions, autonomous restrictions or conflicting legal obligations. Chinese materials restrictions can generate immediate shortages, inventory releases, alternative production and eventual loss of supplier leverage. Successful domestic substitution can induce foreign adoption, renewed restrictions or incumbent price concessions. Failed substitution can increase demand for imports, cloud services and negotiated access. EU rejection can coexist with voluntary national tightening, while formal retaliation can subsequently be suspended or expanded. The supplied links leave major decisions disconnected from realized production, training productivity and later policy responses. The connections from x1071 and x1074 to x124 have zero supplied weight. The early legal decisions associated with x521, x934, x14 and x31 require independent downstream comparisons under both answers. Late pivotal outcomes involving x250, x273, x450, x702, x874, x892 and x1093 require earlier observable intermediate outcomes and alternative pathways.",
+      "disagreement": "Several supplied cumulative assessments violate temporal nesting, including x423 versus x455, x185 versus x411, x1115 versus x290, x479 versus x446, x467 versus x413, x1007 versus x1078, x897 versus x745, x612 versus x213, x671 versus x481, x251 versus x429, x510 versus x557 and x736 versus x675. Geographic nesting also fails for x1027 versus x412, x107 versus x448, x806 versus x781 and x255 versus x876. The stricter threshold in x231 exceeds the inclusive threshold in x495. Comparable definitions and observation conventions require reconciliation before aggregation. Large supplied pricing disagreements concentrate in x602, x947, x922, x804, x887, x75, x687, x779 and x485. Particularly wide spreads affect x922, x804, x75, x1013 and x897. These disagreements combine economic uncertainty, reporting availability, threshold placement and inconsistent treatment of publication lag. Other material disagreements concern coordinated withdrawals, recovery after relief, equipment substitution, research allocations and competitive entry. No independently verified market prices or identification strategy establish that these differences represent causal effects. Authorization-dependent tests can mechanically diverge between opening conditions even when physical outcomes coincide.",
+      "limits": "No tools or web were used, so fresh independent verification of the supplied primary-source extracts was unavailable. The evidence cutoff is 2026-12-30. The supplied BIS regulatory observations dated 2026-12-29 support existing advanced-computing, equipment, high-bandwidth memory, foreign direct product, end-user and fabrication restrictions, with transaction-specific exceptions and conditional China and Macau review. The supplied rule dated 2026-11-19 reports targeted destination and remote-access requirements and rescission of the AI Diffusion framework. Additional specified technology controls took effect 2026-12-15 and Entity List changes took effect 2026-12-18. Existing provisions establish post-2026 designer application conditions and a qualifying below-35-billion non-HBM attestation alternative for 2027. The dated thresholds leave 2028 treatment unresolved. BIS guidance dated 2026-12-23 and the supplied regulatory text differ over temporary authorization timing. The supplied evidence identifies limited shipment savings through 2027-01-14 and remote-access transitions through 2027-02-17. The published affiliates suspension extends through 2027-01-10. The bilateral announcement dated 2026-12-24 does not establish domestic implementation. The congressional record dated 2026-12-28 establishes presentment on 2026-12-21. Unsigned enactment on 2027-01-01 remained conditional, and subsequent implementing rules remained prospective. No unconditional additional January enactment is established. The comparison removes the combined opening U.S. restrictions while retaining independent foreign policies, inherited investments, inventories and technical capabilities initially, with subsequent decisions open in both worlds. Secret licensing, changing benchmark coverage, joint development, undisclosed utilization and missing supplier geography limit identification. Missing observations cannot automatically establish non-attainment. Observation dates govern underlying events and reporting periods, with later publication used only for verification unless publication itself defines the event. Day 365 ends 2027, day 731 ends 2028 and day 1096 ends 2029. References to unspecified preceding criteria and unavailable definitions prevent complete resolution of several supplied tests.",
+      "gaps": [
+        {
+          "test": "On 2027-01-01, does operative U.S. law retain discretionary individual review for at least one commercially available advanced data-center processor below both 21,000 TPP and 6,500 GB/s DRAM bandwidth exported to an unlisted private mainland Chinese civilian customer satisfying all applicable safeguards?",
+          "kind": "at",
+          "start": 1,
+          "end": 1,
+          "why": "Establishes the surviving commercial pathway independently of higher-performance denial requirements."
+        },
+        {
+          "test": "On 2027-01-01, does binding U.S. law require individual authorization for export of commercially available HBM3E memory exceeding 2 GB/s per square millimeter from the United States to an unlisted mainland Chinese civilian accelerator manufacturer after applying published exceptions?",
+          "kind": "at",
+          "start": 1,
+          "end": 1,
+          "why": "Separates continuing memory restrictions from subsequent processor and equipment decisions."
+        },
+        {
+          "test": "On 2027-01-11, is the U.S. expansion of listed-entity restrictions to otherwise unlisted majority-owned foreign affiliates legally suspended or repealed under an operative published instrument?",
+          "kind": "at",
+          "start": 11,
+          "end": 11,
+          "why": "Tests domestic implementation immediately after the documented suspension expires."
+        },
+        {
+          "test": "On 2027-01-11, are all six Chinese export-control announcements covered by the suspension published on 2026-11-09 still suspended or repealed under effective Chinese instruments?",
+          "kind": "at",
+          "start": 11,
+          "end": 11,
+          "why": "Separates Chinese implementation from the corresponding American decision."
+        },
+        {
+          "test": "On 2027-01-15, does the specific U.S. savings provision accompanying the semiconductor technology controls effective 2026-12-15 still permit completion of otherwise restricted shipments already underway on that effective date?",
+          "kind": "at",
+          "start": 15,
+          "end": 15,
+          "why": "Distinguishes an actual extension from unrelated shipment savings provisions."
+        },
+        {
+          "test": "By 2027-02-17, has at least one commercial data-center operator publicly confirmed receiving authorization to continue an existing overseas civilian training arrangement exceeding 12 million aggregate TPP for a mainland Chinese customer?",
+          "kind": "by",
+          "start": 1,
+          "end": 48,
+          "why": "Measures successful continuity before expiration of the limited remote-access transition."
+        },
+        {
+          "test": "During 2027-02-18 through 2027-03-31, do public provider or customer records document at least two independently controlled mainland Chinese AI developers retaining uninterrupted paid access to overseas accelerator clusters of at least 1,000 processors each under arrangements operating before 2027-01-01?",
+          "kind": "during",
+          "start": 49,
+          "end": 90,
+          "why": "Captures continued service regardless of the applicable authorization mechanism."
+        },
+        {
+          "test": "By 2027-03-31, does BIS publish a binding correction or amendment expressly reconciling the temporary authorized-designer expiration calculation with the guidance dated 2026-12-23?",
+          "kind": "by",
+          "start": 1,
+          "end": 90,
+          "why": "Resolves conflicting legal and administrative timing before widespread temporary-status expiration."
+        },
+        {
+          "test": "On 2027-06-30, do published U.S. approved-designer records contain at least 25 more independently controlled commercial IC designers than the corresponding records available on 2026-12-30, excluding renamed entities and duplicate subsidiaries?",
+          "kind": "at",
+          "start": 181,
+          "end": 181,
+          "why": "Measures administrative processing capacity around the temporary authorization deadline."
+        },
+        {
+          "test": "On 2027-07-11, is the expanded U.S. listed-entity affiliates rule legally suspended or repealed under published domestic instruments?",
+          "kind": "at",
+          "start": 192,
+          "end": 192,
+          "why": "Tests persistence beyond the announced bilateral extension period."
+        },
+        {
+          "test": "By 2027-12-31, does an official U.S. record document submission to Congress of at least one proposed commercial advanced-computing export license approval identifying a mainland Chinese or Macanese recipient and an aggregate transaction value?",
+          "kind": "by",
+          "start": 1,
+          "end": 365,
+          "why": "Distinguishes operation of a review procedure from its statutory establishment."
+        },
+        {
+          "test": "By 2028-12-31, does Congress enact a measure preventing or reversing at least one specifically identified proposed semiconductor export license approval previously transmitted for congressional review?",
+          "kind": "by",
+          "start": 1,
+          "end": 731,
+          "why": "Tests whether legislative oversight changes individual commercial decisions."
+        },
+        {
+          "test": "By 2028-12-31, does a binding U.S. federal measure newly require location verification or equivalent chip-security functionality for at least one category of commercially exported civilian AI accelerators, with a compliance date inside the observation window?",
+          "kind": "by",
+          "start": 1,
+          "end": 731,
+          "why": "Separates implemented product requirements from proposed monitoring arrangements and allegations."
+        },
+        {
+          "test": "By 2029-12-31, does a final U.S. federal court judgment or effective injunction suspend enforcement for at least 60 consecutive days of a generally applicable semiconductor export, fabrication, servicing or remote-computing restriction?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Captures judicial reversal outside ordinary legislative and regulatory bargaining."
+        },
+        {
+          "test": "By 2029-12-31, does the United States newly impose individual advanced-computing export authorization requirements on ordinary locally owned civilian data centers in at least three additional countries across at least two continents, measured against operative requirements on 2026-12-30?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Detects renewed geographic expansion without presupposing any particular regulatory framework."
+        },
+        {
+          "test": "On 2029-12-31, do effective U.S. regulations still require individual authorization for otherwise identical commercial exports of 1,024 NVIDIA B200 accelerators to unlisted locally controlled civilian operators while exempting qualifying U.S.-controlled operators in at least three of Brazil, Indonesia, Malaysia, Singapore and Thailand?",
+          "kind": "at",
+          "start": 1096,
+          "end": 1096,
+          "why": "Measures persistence of differential access after subsequent policy changes."
+        },
+        {
+          "test": "During 2027, do U.S. government or supplier records establish that at least 75 percent by physical units of a disclosed cohort of at least 10,000 authorized mainland Chinese civilian accelerator purchases were commercially delivered and accepted within 180 days of authorization, with all 180 days inside the observation period?",
+          "kind": "during",
+          "start": 1,
+          "end": 365,
+          "why": "Measures conversion of approvals into actual supply during early implementation."
+        },
+        {
+          "test": "During 2028 or 2029, does any processor manufacturer publicly disclose that at least 25 percent by value of a cohort of approved mainland Chinese accelerator sales exceeding US$1 billion expired unfulfilled without a formal U.S. license revocation?",
+          "kind": "during",
+          "start": 366,
+          "end": 1096,
+          "why": "Tests persistent commercial friction despite formal export permission."
+        },
+        {
+          "test": "By 2029-12-31, do public company filings from at least three independently controlled semiconductor or cloud suppliers quantify newly incurred export-control compliance operating expenditure totaling at least US$500 million, excluding lost sales, inventory impairments and fines?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Measures realized administrative costs beyond transaction delays and foregone revenue."
+        },
+        {
+          "test": "By 2029-12-31, do final public enforcement findings in at least three jurisdictions establish unauthorized cross-border commercial transfers of advanced computing accelerators occurring during the forecast window with aggregate documented transaction value exceeding US$1 billion?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Measures realized enforcement exposure without treating allegations as completed transactions."
+        },
+        {
+          "test": "During 2027 through 2029, do worldwide semiconductor sales in constant 2026 U.S. dollars exceed their combined 2024 through 2026 total by at least 30 percent, using WSTS annual sales and the U.S. GDP implicit price deflator?",
+          "kind": "during",
+          "start": 1,
+          "end": 1096,
+          "why": "Tests cumulative worldwide expansion alongside existing contraction and regional displacement measures."
+        },
+        {
+          "test": "During 2029, is worldwide silicon wafer area shipped at least 15 percent below calendar 2026 shipments according to comparable SEMI Silicon Manufacturers Group statistics?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Separates physical manufacturing contraction from semiconductor price and product-mix changes."
+        },
+        {
+          "test": "During 2029, do mainland China, Taiwan, South Korea, Japan and the United States collectively account for at least five percentage points less worldwide semiconductor manufacturing equipment expenditure than in 2026, using consistent SEMI regional definitions?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Detects geographical diversification beyond movement between established production centers."
+        },
+        {
+          "test": "During 2029, do the three largest contract semiconductor foundries collectively account for at least five percentage points more worldwide foundry revenue than in 2026, using a single consistent public industry series?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Measures consolidation arising from scale advantages or barriers to entry."
+        },
+        {
+          "test": "By 2029-12-31, do at least three commercial semiconductor fabrication or advanced-packaging facilities in three different countries outside mainland China, Taiwan, Japan, South Korea and the United States commence volume production under investments first contractually committed during the forecast window, each exceeding US$500 million?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Distinguishes newly induced investment geography from inherited construction pipelines."
+        },
+        {
+          "test": "By 2029-12-31, do publicly documented closures or permanent production-line retirements at semiconductor fabrication facilities in at least two countries remove a combined 200,000 monthly 300-millimeter-equivalent wafer starts, excluding capacity simultaneously replaced at the same sites?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Captures permanent manufacturing losses beyond canceled expansion plans."
+        },
+        {
+          "test": "During 2029, does a single consistent industry series report average selling prices for both commodity DRAM and NAND at least 40 percent above their respective 2026 averages using constant-capacity product definitions?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Tests widespread memory scarcity and downstream price transmission."
+        },
+        {
+          "test": "During 2029, do average selling prices for comparable 28-nanometer foundry services decline at least 25 percent from 2026 in both mainland China and Taiwan according to a consistent publicly documented industry series?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Tests mature-node oversupply following substitution and investment reallocation."
+        },
+        {
+          "test": "By 2029-12-31, do public health authorities in at least two countries document shortages of medical imaging or diagnostic equipment lasting at least 30 consecutive days and identify unavailable semiconductor components in each shortage notice?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Extends civilian shortage coverage beyond automotive and computing products."
+        },
+        {
+          "test": "By 2029-12-31, do at least two national electricity network operators publicly document delays exceeding six months to commissioned grid expansion schedules involving unavailable power semiconductor components, with original and revised dates identified?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Tests feedback from semiconductor scarcity into infrastructure needed for additional computing."
+        },
+        {
+          "test": "During 2029, do consumer price indices for computers or information-processing equipment rise at least 15 percent year over year for three consecutive months in at least three countries outside the United States across two continents, using official national statistics?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Measures international consumer exposure beyond supplier revenue and American prices."
+        },
+        {
+          "test": "By 2028-12-31, do at least two national governments in Southeast Asia implement binding commercial advanced-computing end-user verification obligations applicable to domestic data-center operators as well as physical chip importers?",
+          "kind": "by",
+          "start": 1,
+          "end": 731,
+          "why": "Tests locally administered compliance responses beyond transit restrictions."
+        },
+        {
+          "test": "By 2029-12-31, do at least two governments in Africa, Latin America or the Middle East bring into force national restrictions requiring prior authorization for commercial exports or reexports of advanced AI accelerators to at least one foreign destination?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Captures independent policy diffusion outside established equipment-producing economies."
+        },
+        {
+          "test": "By 2029-12-31, does a government in India, Brazil, Saudi Arabia or the United Arab Emirates implement a binding prohibition on supplying a defined category of domestic civilian computing workloads through infrastructure located abroad?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Tests localization responses that can constrain international computing substitution."
+        },
+        {
+          "test": "By 2029-12-31, do commercial cloud operators in at least three countries outside the United States each bring into service at least 25 MW of previously contracted computing capacity using accelerator suppliers headquartered in a different country from the originally contracted supplier?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Measures completed cross-border substitution without requiring disclosure of policy motives."
+        },
+        {
+          "test": "On 2029-12-31, do public operator and utility records establish at least 1,000 MW of uncommissioned civilian AI computing capacity across three or more countries outside the United States, originally scheduled for operation by 2028-12-31 under binding construction or electricity agreements executed during the forecast window?",
+          "kind": "at",
+          "start": 1096,
+          "end": 1096,
+          "why": "Provides an attribution-independent comparison for persistent infrastructure delays."
+        },
+        {
+          "test": "During 2029, do independently controlled domestic providers collectively gain at least five percentage points of commercial accelerator rental revenue share relative to 2026 in at least two of Brazil, Indonesia, Malaysia, Singapore and Thailand, using comparable public market estimates and constant ownership classifications?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Tests successful local competition under the opposite outcome to multinational consolidation."
+        },
+        {
+          "test": "By 2029-12-31, do at least three independently controlled commercial computing operators headquartered outside the United States enter formal insolvency proceedings after each having operated at least 5,000 data-center accelerators during the forecast window?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Captures financial failure beyond temporary covenant waivers and acquisition announcements."
+        },
+        {
+          "test": "By 2028-12-31, does the European Commission formally close an examination under Regulation 2023/2675 concerning U.S. semiconductor or computing-access measures without proposing a Council determination of economic coercion?",
+          "kind": "by",
+          "start": 1,
+          "end": 731,
+          "why": "Measures institutional restraint following formal escalation."
+        },
+        {
+          "test": "By 2029-12-31, does the European Commission publicly adopt a proposal for Union response measures concerning U.S. semiconductor restrictions that the Commission subsequently formally withdraws before any proposed measure becomes applicable?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Separates negotiated withdrawal from legislative inactivity and implemented retaliation."
+        },
+        {
+          "test": "By 2029-12-31, does an EU institution or member-state authority issue a binding enforcement order or monetary penalty against a company for complying with a U.S. semiconductor restriction covered by an operative European blocking instrument?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Tests whether conflicting legal obligations produce actual enforcement."
+        },
+        {
+          "test": "By 2029-12-31, do jointly published U.S. and EU or Dutch instruments establish a semiconductor equipment exemption that becomes legally operative and is used for at least ten completed commercial transactions documented by government or supplier records?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Connects diplomacy and recognition to realized commercial continuity."
+        },
+        {
+          "test": "During 2029, do annual EU imports from the United States in tariff lines newly subjected to EU countermeasures during the forecast window fall at least 25 percent in value relative to 2026 while EU imports of the same lines from other origins rise at least 10 percent, using Eurostat Comext?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Measures realized trade displacement beyond the nominal coverage of retaliation."
+        },
+        {
+          "test": "By 2029-12-31, does the United States bring into force a new tariff, procurement exclusion or export restriction specifically covering EU-origin semiconductor equipment or European computing suppliers following an applicable EU economic measure directed at U.S. goods or operators during the forecast window?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Tests escalation feedback while leaving official attribution unnecessary."
+        },
+        {
+          "test": "During 2029, do aggregate EU exports of semiconductor manufacturing equipment under HS 848620 to mainland China remain at least 90 percent of their 2026 value in constant euros according to Eurostat, despite any intervening regulatory changes?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Tests residual European trade under licensing, substitution and changing demand."
+        },
+        {
+          "test": "By 2029-12-31, does an EU-funded semiconductor fabrication or advanced-packaging facility first approved before 2027 commence commercial production and deliver production components to at least three independently controlled European industrial customers?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Measures new output from inherited industrial investments shared across opening conditions."
+        },
+        {
+          "test": "By 2029-12-31, does a Chinese authority issue a final decision under its integrated-circuit anti-discrimination investigation opened on 2025-09-13 imposing a newly effective commercial remedy against at least one identified foreign semiconductor supplier?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Separates resolution of an inherited investigation from newly opened proceedings."
+        },
+        {
+          "test": "By 2029-12-31, does a Chinese court or administrative authority issue a binding compensation award, fine or prohibition against a commercial supplier for implementing a specified foreign semiconductor or computing-access restriction?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Measures commercial enforcement beyond issuance of a blocking order."
+        },
+        {
+          "test": "During 2027, do Chinese customs data show zero recorded direct civilian exports of both unwrought gallium and unwrought germanium to the United States for at least three consecutive complete months, using consistent national commodity classifications?",
+          "kind": "during",
+          "start": 1,
+          "end": 365,
+          "why": "Tests physical interruption separately from the legal status of materials restrictions."
+        },
+        {
+          "test": "During 2027 or 2028, does the monthly average European spot price of semiconductor-grade gallium or germanium exceed twice its corresponding 2026 annual average for at least three consecutive months according to one consistently defined public price series?",
+          "kind": "during",
+          "start": 1,
+          "end": 731,
+          "why": "Detects international scarcity that direct export quantities can conceal."
+        },
+        {
+          "test": "During 2029, do Chinese customs exports of rare-earth permanent magnets to the United States exceed their corresponding 2026 volumes in each of six consecutive calendar months?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Tests sustained recovery following potential restrictions and negotiated easing."
+        },
+        {
+          "test": "By 2029-12-31, does a government outside mainland China authorize and complete civilian strategic-stockpile releases totaling at least 100 metric tonnes of rare-earth permanent magnets or ten metric tonnes of gallium or germanium, according to official release records?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Tests public inventory buffers before replacement production becomes available."
+        },
+        {
+          "test": "During 2029, do manufacturers outside mainland China collectively document commercial output of at least 25,000 tonnes of rare-earth permanent magnets from facilities first commissioned during the forecast window, counting each facility once?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Measures aggregate replacement supply beyond individual factory milestones."
+        },
+        {
+          "test": "By 2029-12-31, does China bring into force a new nationwide restriction covering commercial imports or civilian deployment of foreign-hosted AI model services or remote accelerator computing, excluding restrictions confined to individual providers?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Tests demand-side restrictions on services as a separate response channel."
+        },
+        {
+          "test": "During 2029, do mainland Chinese public procurement award records covering at least 100,000 identified data-center accelerators show Chinese-designed products accounting for at least 75 percent of awarded physical units, excluding duplicated framework and delivery contracts?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Measures actual purchasing composition beyond announced domestic preferences."
+        },
+        {
+          "test": "During 2029, do mainland Chinese public procurement acceptance records establish operational acceptance of at least 50,000 U.S.-designed data-center accelerators cumulatively across at least three independent civilian purchasers?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Tests continued imported hardware use alongside domestic procurement mandates."
+        },
+        {
+          "test": "By 2029-12-31, does a mainland Chinese commercial fabrication operator publicly document monthly output of at least 20,000 300-millimeter wafers at nominal logic process nodes of seven nanometers or smaller for three consecutive complete months, with production beginning or expanding during the forecast window?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Distinguishes industrial production scale from isolated processor teardowns and aggregate wafer capacity."
+        },
+        {
+          "test": "By 2029-12-31, does a mainland Chinese manufacturer publicly document commercial production yields of at least 60 percent across at least 10,000 accelerator compute dies fabricated at a nominal process node of seven nanometers or smaller during one complete quarter?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Tests economic manufacturability separately from technical demonstration."
+        },
+        {
+          "test": "During 2029, do mainland Chinese manufacturers publicly document aggregate deliveries of at least one million domestically fabricated HBM3E or later memory stacks to independent commercial accelerator manufacturers, counting each delivered stack once?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Measures sustained memory substitution at commercially consequential scale."
+        },
+        {
+          "test": "By 2029-12-31, does a mainland Chinese-headquartered equipment manufacturer complete commercial deliveries of at least ten domestically designed immersion lithography scanners to at least two independently controlled wafer manufacturers, with customer acceptance documented for every counted machine?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Tests repeat adoption beyond first qualification and individual production use."
+        },
+        {
+          "test": "By 2029-12-31, does at least one foreign government newly impose effective restrictions on commercial imports or public procurement of mainland Chinese-designed AI accelerators in a market where those accelerators previously achieved at least 1,000 documented commercial deliveries during the forecast window?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Tests policy feedback from successful international commercialization of substitutes."
+        },
+        {
+          "test": "During 2029, do publicly documented exports of mainland Chinese-designed data-center accelerators exceed 100,000 physical units delivered to independent purchasers outside mainland China, Hong Kong and Macau across at least three countries?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Measures international diffusion beyond cloud catalogs and isolated installations."
+        },
+        {
+          "test": "During 2029, does a single consistent published reconstruction place mainland China's share of worldwide newly installed AI computing capacity below five percent in every complete calendar quarter, using identical dense eight-bit performance conversions and including domestic production?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Tests sustained relative scarcity beyond occasional threshold attainment."
+        },
+        {
+          "test": "During 2029, does a single consistent published reconstruction place the combined share of worldwide newly installed AI computing capacity outside both the United States and mainland China above 30 percent in every complete calendar quarter, using identical dense eight-bit performance conversions?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Tests geographic redistribution toward third countries separately from Chinese outcomes."
+        },
+        {
+          "test": "By 2028-12-31, does an independently evaluated mainland Chinese civilian training installation demonstrate at least 50 percent of the measured large-language-model training throughput per megawatt achieved by a contemporaneous U.S. installation using the same MLPerf Training workload, version, quality target and system-power boundary?",
+          "kind": "by",
+          "start": 1,
+          "end": 731,
+          "why": "Connects accelerator substitution and electricity constraints to usable training productivity."
+        },
+        {
+          "test": "By 2029-12-31, does a developer controlled outside both China and the United States publicly document completing a new general-purpose model training run using at least 100,000 simultaneously participating accelerators at facilities physically outside the United States?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Separates domestic development capability from equipment ownership and geographic installation."
+        },
+        {
+          "test": "By 2029-12-31, does a China-controlled developer publicly document completing a new general-purpose pretraining run using at least 100,000 simultaneous accelerators at facilities outside mainland China, with the developer and hosting countries identified?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Tests geographic substitution through commercial computing access."
+        },
+        {
+          "test": "By 2027-06-30, has a newly released China-controlled model reached 40 percent headline Score on the frozen 54-task FrontierPhysics protocol using the three-run methodology available on 2026-12-30?",
+          "kind": "by",
+          "start": 1,
+          "end": 181,
+          "why": "Adds an early comparable scientific-capability observation for Chinese development."
+        },
+        {
+          "test": "By 2027-06-30, has a newly released model controlled outside both China and the United States reached 40 percent headline Score on the frozen 54-task FrontierPhysics protocol using the three-run methodology available on 2026-12-30?",
+          "kind": "by",
+          "start": 1,
+          "end": 181,
+          "why": "Measures early progress in the remaining non-U.S. developer group."
+        },
+        {
+          "test": "By 2027-06-30, has a newly released U.S.-controlled model reached 40 percent headline Score on the frozen 54-task FrontierPhysics protocol using the three-run methodology available on 2026-12-30?",
+          "kind": "by",
+          "start": 1,
+          "end": 181,
+          "why": "Establishes a simultaneous reference milestone for worldwide capability comparisons."
+        },
+        {
+          "test": "By 2028-06-30, has a newly released China-controlled model reached 40 percent headline Score on the fixed 54-task FrontierPhysics evaluation under the methodology available on 2026-12-30?",
+          "kind": "by",
+          "start": 1,
+          "end": 547,
+          "why": "Narrows interval uncertainty around the central Chinese capability milestone."
+        },
+        {
+          "test": "By 2028-06-30, has a newly released model controlled outside both China and the United States reached 40 percent headline Score on the fixed 54-task FrontierPhysics evaluation under the methodology available on 2026-12-30?",
+          "kind": "by",
+          "start": 1,
+          "end": 547,
+          "why": "Provides a matched intermediate observation for other non-U.S. developers."
+        },
+        {
+          "test": "By 2029-06-30, has a newly released China-controlled model reached 40 percent headline Score on the fixed 54-task FrontierPhysics evaluation under the methodology available on 2026-12-30?",
+          "kind": "by",
+          "start": 1,
+          "end": 912,
+          "why": "Distinguishes late catch-up from continuing non-attainment."
+        },
+        {
+          "test": "By 2029-06-30, has a newly released model controlled outside both China and the United States reached 40 percent headline Score on the fixed 54-task FrontierPhysics evaluation under the methodology available on 2026-12-30?",
+          "kind": "by",
+          "start": 1,
+          "end": 912,
+          "why": "Reduces uncertainty about final-year development timing outside China."
+        },
+        {
+          "test": "By 2029-12-31, has a newly released China-controlled model reached 60 percent headline Score on the frozen 54-task FrontierPhysics evaluation, regardless of whether a U.S.-controlled model reached that threshold earlier?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Measures absolute advanced scientific capability independently of international ranking."
+        },
+        {
+          "test": "By 2029-12-31, has a newly released model controlled outside both China and the United States reached 60 percent headline Score on the frozen 54-task FrontierPhysics evaluation, regardless of achievements elsewhere?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Tests advanced scientific progress beyond the earliest worldwide achievement."
+        },
+        {
+          "test": "By 2029-12-31, has a newly released U.S.-controlled model reached 60 percent headline Score on the frozen 54-task FrontierPhysics evaluation?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Provides a common advanced-capability reference and permits joint non-attainment."
+        },
+        {
+          "test": "By 2029-12-31, do dated release and independent evaluation records establish that the first newly released China-controlled model reaching 40 percent on frozen FrontierPhysics appeared at least 180 days after the first newly released U.S.-controlled model reaching that threshold, with both milestones attained inside the window?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Measures realized relative delay without treating non-attainment as an observed completion."
+        },
+        {
+          "test": "By 2029-12-31, do dated release and independent evaluation records establish that the first newly released model controlled outside both China and the United States reaching 40 percent on frozen FrontierPhysics appeared within 30 calendar days before or after the first qualifying U.S.-controlled model?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Tests near-synchronous progress as an alternative to material delay."
+        },
+        {
+          "test": "By 2029-12-31, has a newly released China-controlled model reached 179 passes across 198 trials on frozen Terminal-Bench 4.1 at least 90 days before the first newly released U.S.-controlled model meeting the same threshold, with both releases occurring during the window?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Captures accelerated Chinese progress under an observable opposite-direction outcome."
+        },
+        {
+          "test": "During 2029, do independent evaluators publish frozen Terminal-Bench 4.1 and FrontierPhysics results for at least five distinct newly released models controlled in each of the United States, China and the remaining non-U.S. group, applying identical protocols across groups?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Measures whether evaluation coverage supports informative regional comparisons."
+        },
+        {
+          "test": "On 2029-12-31, have at least five newly released China-controlled models received independent frozen FrontierPhysics evaluations while none reached 40 percent headline Score?",
+          "kind": "at",
+          "start": 1096,
+          "end": 1096,
+          "why": "Distinguishes observed failure to reach a milestone from missing evaluations."
+        },
+        {
+          "test": "On 2029-12-31, have at least five newly released models controlled outside both China and the United States received independent frozen FrontierPhysics evaluations while none reached 40 percent headline Score?",
+          "kind": "at",
+          "start": 1096,
+          "end": 1096,
+          "why": "Provides comparable evidence of non-attainment outside the two largest developer groups."
+        },
+        {
+          "test": "By 2029-12-31, has a China-controlled developer released a newly pretrained general-purpose model reaching both 159 of 198 frozen Terminal-Bench trials and 40 percent frozen FrontierPhysics headline Score, with a public technical report documenting exclusively mainland Chinese-designed pretraining accelerators?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Tests whether domestic hardware substitution supports multiple demanding capabilities simultaneously."
+        },
+        {
+          "test": "By 2029-12-31, has a developer controlled outside both China and the United States released a newly pretrained general-purpose model reaching both 159 of 198 frozen Terminal-Bench trials and 40 percent frozen FrontierPhysics headline Score, without using an existing pretrained model as its initialization?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Separates independently developed capability from downstream adaptation of existing weights."
+        },
+        {
+          "test": "By 2029-12-31, do independent evaluations establish that a newly released China-controlled model reaches at least 159 of 198 frozen Terminal-Bench trials using no more than half the publicly documented pretraining floating-point operations of an earlier qualifying China-controlled model released during the window?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Measures algorithmic efficiency improvements that can offset constrained hardware access."
+        },
+        {
+          "test": "During 2029, do at least three independently controlled providers outside the United States offer a publicly priced model reaching the frozen 159-of-198 Terminal-Bench threshold at no more than US$1 per million output tokens for ordinary on-demand inference, excluding promotional credits and cached output?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Measures affordable deployment of comparable capability beyond frontier attainment."
+        },
+        {
+          "test": "During 2029, does the median publicly available cost per completed fixed inference workload in mainland China fall at least 20 percent relative to the corresponding Japanese and Singaporean median compared with 2027, using matched model weights, precision, throughput measurement and quarterly exchange rates across at least three provider pairs?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Tests a sustained relative cost advantage from substitution and efficiency improvements."
+        },
+        {
+          "test": "During 2029, do at least three national public computing programs outside the United States and China each document actual annual consumption exceeding 100 million normalized H100-equivalent accelerator-hours by independent civilian researchers, with published utilization and normalization methods?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Measures distributed research use beyond announced installations and nominal allocations."
+        },
+        {
+          "test": "During 2029, does the number of distinct organizations headquartered outside the United States and China publishing new general-purpose model technical reports documenting at least 10 million accelerator-hours of pretraining exceed twice the corresponding 2027 count, using consistent inclusion and ownership rules?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Tests breadth of development independently of the highest-performing model."
+        },
+        {
+          "test": "During 2029, do publicly indexed civilian AI research articles jointly affiliated with mainland Chinese and U.S. institutions account for at least 30 percent less of all mainland Chinese AI research articles than in 2026, using the same bibliographic database and subject classification?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Measures knowledge fragmentation alongside physical computing restrictions."
+        },
+        {
+          "test": "During 2029, do publicly indexed civilian AI research articles jointly affiliated with mainland Chinese institutions and institutions outside both China and the United States increase at least 50 percent in absolute count relative to 2026 under an unchanged bibliographic classification?",
+          "kind": "during",
+          "start": 732,
+          "end": 1096,
+          "why": "Tests redirection of international knowledge partnerships toward third countries."
+        },
+        {
+          "test": "By 2029-12-31, do at least two independently authored public empirical studies using forecast-window observations estimate the effect of semiconductor export restrictions on time to comparable AI capability milestones, reporting separate China and other non-U.S. estimates in calendar days, uncertainty intervals and explicit treatment of non-attainment?",
+          "kind": "by",
+          "start": 1,
+          "end": 1096,
+          "why": "Tests whether empirical evidence supports causal development timing beyond descriptive milestone curves."
+        }
+      ]
+    }
+  ],
+  "disposition": {
+    "gap-0-0": "gap-0-0",
+    "gap-0-1": "gap-0-1",
+    "gap-0-2": "gap-0-2",
+    "gap-0-3": "gap-0-3",
+    "gap-0-4": "gap-0-4",
+    "gap-0-5": "gap-0-5",
+    "gap-0-6": "gap-0-6",
+    "gap-0-7": "gap-0-7",
+    "gap-0-8": "gap-0-8",
+    "gap-0-9": "gap-0-9",
+    "gap-0-10": "gap-0-10",
+    "gap-0-11": "gap-0-11",
+    "gap-0-12": "gap-0-12",
+    "gap-0-13": "gap-0-13",
+    "gap-0-14": "gap-0-14",
+    "gap-0-15": "gap-0-15",
+    "gap-0-16": "gap-0-16",
+    "gap-0-17": "gap-0-17",
+    "gap-0-18": "gap-0-18",
+    "gap-0-19": "gap-0-19",
+    "gap-0-20": "gap-0-20",
+    "gap-0-21": "gap-0-21",
+    "gap-0-22": "gap-0-22",
+    "gap-0-23": "gap-0-23",
+    "gap-0-24": "gap-0-24",
+    "gap-0-25": "gap-0-25",
+    "gap-0-26": "gap-0-26",
+    "gap-0-27": "gap-0-27",
+    "gap-0-28": "gap-0-28",
+    "gap-0-29": "gap-0-29",
+    "gap-0-30": "gap-0-30",
+    "gap-0-31": "gap-0-31",
+    "gap-0-32": "gap-0-32",
+    "gap-0-33": "gap-0-33",
+    "gap-0-34": "gap-0-34",
+    "gap-0-35": "gap-0-35",
+    "gap-0-36": "gap-0-36",
+    "gap-0-37": "gap-0-37",
+    "gap-0-38": "gap-0-38",
+    "gap-0-39": "gap-0-39",
+    "gap-0-40": "gap-0-40",
+    "gap-0-41": "gap-0-41",
+    "gap-0-42": "gap-0-42",
+    "gap-0-43": "gap-0-43",
+    "gap-0-44": "gap-0-44",
+    "gap-0-45": "gap-0-45",
+    "gap-0-46": "gap-0-46",
+    "gap-0-47": "gap-0-47",
+    "gap-0-48": "gap-0-48",
+    "gap-0-49": "gap-0-49",
+    "gap-0-50": "gap-0-50",
+    "gap-0-51": "gap-0-51",
+    "gap-0-52": "gap-0-52",
+    "gap-0-53": "gap-0-53",
+    "gap-0-54": "gap-0-54",
+    "gap-0-55": "gap-0-55",
+    "gap-0-56": "gap-0-56",
+    "gap-0-57": "gap-0-57",
+    "gap-0-58": "gap-0-58",
+    "gap-0-59": "gap-0-59",
+    "gap-0-60": "gap-0-60",
+    "gap-0-61": "gap-0-61",
+    "gap-0-62": "gap-0-62",
+    "gap-0-63": "gap-0-63",
+    "gap-0-64": "gap-0-64",
+    "gap-0-65": "gap-0-65",
+    "gap-0-66": "gap-0-66",
+    "gap-0-67": "gap-0-67",
+    "gap-0-68": "gap-0-68",
+    "gap-0-69": "gap-0-69",
+    "gap-0-70": "gap-0-70",
+    "gap-0-71": "gap-0-71",
+    "gap-0-72": "gap-0-72",
+    "gap-0-73": "gap-0-73",
+    "gap-0-74": "gap-0-74",
+    "gap-0-75": "gap-0-75",
+    "gap-0-76": "gap-0-76",
+    "gap-0-77": "gap-0-77",
+    "gap-0-78": "gap-0-78",
+    "gap-0-79": "gap-0-79",
+    "gap-0-80": "gap-0-80",
+    "gap-0-81": "gap-0-81",
+    "gap-0-82": "gap-0-82",
+    "gap-0-83": "gap-0-83",
+    "gap-0-84": "gap-0-84",
+    "gap-0-85": "gap-0-85",
+    "gap-0-86": "gap-0-86",
+    "gap-1-0": "gap-1-0",
+    "gap-1-1": "gap-1-1",
+    "gap-1-2": "gap-1-2",
+    "gap-1-3": "gap-1-3",
+    "gap-1-4": "gap-1-4",
+    "gap-1-5": "gap-1-5",
+    "gap-1-6": "gap-1-6",
+    "gap-1-7": "gap-1-7",
+    "gap-1-8": "gap-1-8",
+    "gap-1-9": "gap-1-9",
+    "gap-1-10": "gap-1-10",
+    "gap-1-11": "gap-1-11",
+    "gap-1-12": "gap-1-12",
+    "gap-1-13": "gap-1-13",
+    "gap-1-14": "gap-1-14",
+    "gap-1-15": "gap-1-15",
+    "gap-1-16": "gap-1-16",
+    "gap-1-17": "gap-1-17",
+    "gap-1-18": "gap-1-18",
+    "gap-1-19": "gap-1-19",
+    "gap-1-20": "gap-1-20",
+    "gap-1-21": "gap-1-21",
+    "gap-1-22": "gap-1-22",
+    "gap-1-23": "gap-1-23",
+    "gap-1-24": "gap-1-24",
+    "gap-1-25": "gap-1-25",
+    "gap-1-26": "gap-1-26",
+    "gap-1-27": "gap-1-27",
+    "gap-1-28": "gap-1-28",
+    "gap-1-29": "gap-1-29",
+    "gap-1-30": "gap-1-30",
+    "gap-1-31": "gap-1-31",
+    "gap-1-32": "gap-1-32",
+    "gap-1-33": "gap-1-33",
+    "gap-1-34": "gap-1-34",
+    "gap-1-35": "gap-1-35",
+    "gap-1-36": "gap-1-36",
+    "gap-1-37": "gap-1-37",
+    "gap-1-38": "gap-1-38",
+    "gap-1-39": "gap-1-39",
+    "gap-1-40": "gap-1-40",
+    "gap-1-41": "gap-1-41",
+    "gap-1-42": "gap-1-42",
+    "gap-1-43": "gap-1-43",
+    "gap-1-44": "gap-1-44",
+    "gap-1-45": "gap-1-45",
+    "gap-1-46": "gap-1-46",
+    "gap-1-47": "gap-1-47",
+    "gap-1-48": "gap-1-48",
+    "gap-1-49": "gap-1-49",
+    "gap-1-50": "gap-1-50",
+    "gap-1-51": "gap-1-51",
+    "gap-1-52": "gap-1-52",
+    "gap-1-53": "gap-1-53",
+    "gap-1-54": "gap-1-54",
+    "gap-1-55": "gap-1-55",
+    "gap-1-56": "gap-1-56",
+    "gap-1-57": "gap-1-57",
+    "gap-1-58": "gap-1-58",
+    "gap-1-59": "gap-1-59",
+    "gap-1-60": "gap-1-60",
+    "gap-1-61": "gap-1-61",
+    "gap-1-62": "gap-1-62",
+    "gap-1-63": "gap-1-63",
+    "gap-1-64": "gap-1-64",
+    "gap-1-65": "gap-1-65",
+    "gap-1-66": "gap-1-66",
+    "gap-1-67": "gap-1-67",
+    "gap-1-68": "gap-1-68",
+    "gap-1-69": "gap-1-69",
+    "gap-1-70": "gap-1-70",
+    "gap-1-71": "gap-1-71",
+    "gap-1-72": "gap-1-72",
+    "gap-1-73": "gap-1-73",
+    "gap-1-74": "gap-1-74",
+    "gap-1-75": "gap-1-75",
+    "gap-1-76": "gap-1-76",
+    "gap-1-77": "gap-1-77",
+    "gap-1-78": "gap-1-78",
+    "gap-1-79": "gap-1-79",
+    "gap-1-80": "gap-1-80",
+    "gap-1-81": "gap-1-81",
+    "gap-1-82": "gap-1-82",
+    "gap-1-83": "gap-1-83",
+    "gap-1-84": "gap-1-84",
+    "gap-1-85": "gap-1-85",
+    "gap-1-86": "gap-1-86",
+    "gap-1-87": "gap-1-87",
+    "gap-1-88": "gap-1-88",
+    "gap-1-89": "gap-1-89",
+    "gap-1-90": "gap-1-90",
+    "gap-1-91": "gap-1-91",
+    "gap-1-92": "gap-1-92"
+  }
+}

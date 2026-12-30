@@ -1,0 +1,773 @@
+{
+  "t0": {
+    "kind": "by",
+    "start": 1,
+    "end": 90,
+    "test": "At least two unrelated commercial cloud providers publicly document completed interruptions or reductions of at least 25 percent in contracted civilian accelerator capacity lasting at least seven consecutive calendar days for existing customers, with qualifying customers located in at least two distinct countries collectively. Require a dated provider or customer record identifying the affected accelerator service, duration and magnitude. Exclude scheduled maintenance and interruptions already underway before day 1.",
+    "p": 0.0485,
+    "spread": 0.012999999999999998,
+    "providers": [
+      {
+        "yes": 0.042,
+        "base": 0.009,
+        "first": [
+          0,
+          0.001,
+          0.099,
+          0.1,
+          0.8
+        ],
+        "sources": [
+          "f4",
+          "f52",
+          "f98",
+          "f101",
+          "f130",
+          "f185"
+        ],
+        "why": "The 2027-02-17 authorization deadline for specified existing remote-access arrangements creates a concentrated risk of service reductions during the final 45 days of observation. Reporting exceptions, customer eligibility, advance compliance and individual authorizations mitigate disruption. Large sustained reductions affecting existing contracts are less common than delayed expansions or refusal of new customers. Public confirmation of magnitude and duration across two independent providers and two countries is particularly demanding. Removal substantially reduces regulatory interruption risk, while commercial disputes, technical incidents and other policies preserve a small baseline probability. Seven consecutive days are required before any interruption qualifies."
+      },
+      {
+        "yes": 0.055,
+        "base": 0.014,
+        "first": [
+          0,
+          0.002,
+          0.108,
+          0.09,
+          0.8
+        ],
+        "sources": [
+          "f4",
+          "f52",
+          "f98",
+          "f101",
+          "f185"
+        ],
+        "why": "The 2027-02-17 authorization deadline creates a concentrated risk of interruptions among existing covered remote-compute customers. The underlying rule was already effective on 2026-11-19, with customer, aggregate performance and commercial-use qualifications. Providers can obtain authorization, renegotiate contracts or redirect workloads. Public documentation of seven consecutive days, a quantified 25 percent reduction, two unrelated providers and customers across two countries is uncommon even when service disruptions occur. Removal eliminates the immediate regulatory deadline as a driver, leaving ordinary commercial failures and subsequent policy changes. Seven completed days are necessary before the event can resolve."
+      }
+    ],
+    "alternative": 0.0115,
+    "ends": [
+      1,
+      7,
+      30,
+      45,
+      90
+    ],
+    "mass": [
+      0.0,
+      7.6e-05,
+      0.005049,
+      0.004575,
+      0.0388
+    ]
+  },
+  "t1": {
+    "kind": "by",
+    "start": 1,
+    "end": 365,
+    "test": "At least two distinct jurisdictions outside the United States implement new binding export or reexport restrictions on semiconductor manufacturing equipment, associated servicing, high-bandwidth memory or advanced computing integrated circuits that overlap an operative US licensing or prohibition requirement in both product category and at least one destination or customer class. Require independently operative national or customs-union instruments. Count no jurisdiction twice and exclude pre-window controls or purely diplomatic commitments.",
+    "p": 0.61,
+    "spread": 0.040000000000000036,
+    "providers": [
+      {
+        "yes": 0.59,
+        "base": 0.16,
+        "first": [
+          0.005,
+          0.005,
+          0.035,
+          0.115,
+          0.25,
+          0.01,
+          0.58
+        ],
+        "sources": [
+          "f17",
+          "f18",
+          "f31",
+          "f38",
+          "f39",
+          "f119",
+          "f137",
+          "f138",
+          "f183",
+          "f189"
+        ],
+        "why": "Previous Dutch and EU expansions establish a meaningful baseline frequency of independently adopted semiconductor controls. Continued US restrictions create incentives for additional jurisdictions to align equipment, servicing and computing requirements, although European opposition increases negotiation uncertainty. The pending US legislation could accelerate alignment if enacted, but its deadlines remain conditional. Under removal, independent foreign tightening remains plausible, while the requirement for overlapping operative US restrictions substantially reduces qualification. Existing foreign measures cannot count again. Timing favors the second half of 2027 because separate national implementation takes time. These estimates rely exclusively on the supplied cutoff evidence, whose primary-source contents I could not independently verify under the no-tools instruction."
+      },
+      {
+        "yes": 0.63,
+        "base": 0.19,
+        "first": [
+          0.002,
+          0.003,
+          0.015,
+          0.08,
+          0.22,
+          0.01,
+          0.67
+        ],
+        "sources": [
+          "f17",
+          "f18",
+          "f38",
+          "f39",
+          "f130",
+          "f138",
+          "f153",
+          "f184",
+          "f187",
+          "f189"
+        ],
+        "why": "Independent Dutch and EU controls establish a substantial historical propensity for overlapping restrictions. Continued US requirements increase incentives for coordinated equipment, servicing and accelerator controls, although Dutch opposition favors negotiation and potentially narrower implementation. Two independently operative jurisdictions create a meaningful hurdle. Under removal, routine foreign tightening remains plausible, but qualifying overlap requires operative US requirements, potentially arising through subsequent policy changes. The supplied evidence identifies existing November controls and confirmed January designer and attestation transitions. S.6088 remained contingent at cutoff. Fresh independent verification was unavailable under the no-tools instruction, so these estimates rely on the supplied source descriptions."
+      }
+    ],
+    "alternative": 0.175,
+    "ends": [
+      1,
+      7,
+      30,
+      90,
+      180,
+      182,
+      365
+    ],
+    "mass": [
+      0.002105,
+      0.00242,
+      0.015050000000000001,
+      0.059125,
+      0.14305,
+      0.0060999999999999995,
+      0.38215
+    ]
+  },
+  "t2": {
+    "kind": "by",
+    "start": 1,
+    "end": 365,
+    "test": "At least two civilian data-center projects in Brazil, Indonesia, Malaysia, Singapore or Thailand, located in different countries and each originally specified at 50 megawatts or more of IT load, experience a formally announced cancellation, relocation to another country or commissioning postponement of at least 180 calendar days against a publicly documented earlier schedule. Require a project owner, planning authority or securities filing to establish both the original commitment and subsequent change. Count each physical project once.",
+    "p": 0.44,
+    "spread": 0.09999999999999998,
+    "providers": [
+      {
+        "yes": 0.39,
+        "base": 0.27,
+        "first": [
+          0.001,
+          0.004,
+          0.03,
+          0.125,
+          0.28,
+          0.01,
+          0.55
+        ],
+        "sources": [
+          "f3",
+          "f4",
+          "f8",
+          "f99",
+          "f130",
+          "f197",
+          "f204",
+          "f206"
+        ],
+        "why": "Large data-center projects routinely face electrical connection, financing, construction and customer-commitment delays. Those risks persist after removal. The effective 2026-11-19 destination controls add procurement and customer-screening uncertainty across all five specified countries, with conditional exclusions limiting exposure. Malaysia's existing compute inflows demonstrate meaningful regional investment, but the supplied evidence lacks a comprehensive inventory of projects with documented IT-load commitments and commissioning dates. Requiring two countries and formal evidence of a substantial schedule change reduces the probability considerably. Most qualifying announcements should emerge as procurement and construction milestones approach later in 2027."
+      },
+      {
+        "yes": 0.49,
+        "base": 0.39,
+        "first": [
+          0.001,
+          0.004,
+          0.035,
+          0.15,
+          0.26,
+          0.005,
+          0.545
+        ],
+        "sources": [
+          "f3",
+          "f4",
+          "f8",
+          "f99",
+          "f197",
+          "f204",
+          "f206"
+        ],
+        "why": "Large data-center projects already face substantial scheduling risk from grid connections, financing, construction and equipment availability. Malaysia's estimated installed compute and Singapore's research ecosystem indicate meaningful regional exposure. The effective 2026-11-19 destination controls and the 2027-02-17 deadline for qualifying existing remote-access arrangements increase uncertainty for some customers and developers. Exemptions and successful licensing reduce disruption. Two different countries, documented original IT loads and formal changes of sufficient magnitude narrow the qualifying population. Removal leaves ordinary project delays intact. The absence of a verified project inventory limits confidence in both estimates."
+      }
+    ],
+    "alternative": 0.33,
+    "ends": [
+      1,
+      7,
+      30,
+      90,
+      180,
+      182,
+      365
+    ],
+    "mass": [
+      0.00044,
+      0.00176,
+      0.014425,
+      0.061125,
+      0.11830000000000002,
+      0.003175,
+      0.24077500000000002
+    ]
+  },
+  "t3": {
+    "kind": "by",
+    "start": 1,
+    "end": 547,
+    "test": "At least two unrelated accelerator suppliers publicly quantify authorized and completed deliveries of advanced data-center accelerators to the same destination or destination group, with each supplier delivering no more than 50 percent of explicitly licensed units or licensed contract value over two consecutive completed fiscal quarters wholly within the window. Require at least 10,000 licensed units or USD 500 million licensed value per supplier across the two quarters. Match products, destinations, licensing cohorts and delivery periods, exclude expired duplicate permissions and use only authorizations permitting delivery during those quarters.",
+    "p": 0.019,
+    "spread": 0.012000000000000002,
+    "providers": [
+      {
+        "yes": 0.013,
+        "base": 0.0015,
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.18,
+          0.35,
+          0.47
+        ],
+        "sources": [
+          "f6",
+          "f13",
+          "f48",
+          "f76",
+          "f109",
+          "f193"
+        ],
+        "why": "NVIDIA's disclosed underutilization of H200 permissions establishes a credible commercial mechanism. It supplies neither the complete matched licensing denominator nor a second qualifying supplier. Simultaneous large authorizations, weak deliveries across consecutive quarters and sufficiently granular public reporting form an unusually restrictive conjunction. Mandatory refusals could actually reduce eligible authorization volumes if the pending legislation takes effect. Removal eliminates most relevant licensing cohorts, although subsequent controls or independent foreign licensing could produce qualifying cases. Chinese purchasing restrictions persist initially in both scenarios. Two completed fiscal quarters and subsequent disclosures make early resolution infeasible."
+      },
+      {
+        "yes": 0.025,
+        "base": 0.005,
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.19,
+          0.32,
+          0.49
+        ],
+        "sources": [
+          "f6",
+          "f48",
+          "f76",
+          "f104",
+          "f148"
+        ],
+        "why": "NVIDIA provides a strong precedent for substantial underutilization of authorized shipments because Chinese purchasing restrictions can independently suppress deliveries. The exact test is considerably rarer because two unrelated suppliers must disclose matching authorization cohorts, actual deliveries, qualifying volumes and consecutive completed fiscal quarters for the same destination. Public financial disclosures frequently omit those denominators. Continued licensing creates more opportunities for qualifying discrepancies. Removal substantially reduces opportunities to establish qualifying licensed cohorts, although subsequent restrictions or independent licensing requirements remain possible. Two complete fiscal quarters and disclosure delays concentrate probability later in the window."
+      }
+    ],
+    "alternative": 0.0032500000000000003,
+    "ends": [
+      1,
+      7,
+      30,
+      90,
+      180,
+      273,
+      365,
+      547
+    ],
+    "mass": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0035450000000000004,
+      0.006274999999999999,
+      0.00918
+    ]
+  },
+  "t4": {
+    "kind": "by",
+    "start": 1,
+    "end": 731,
+    "test": "For two consecutive calendar quarters ending within the observation window, Semiconductor Manufacturing International Corporation reports overall fabrication capacity utilization at least 15 percentage points below its own average for calendar 2026, and the change from that baseline is at least 10 percentage points worse than the corresponding change in United Microelectronics Corporation's reported fabrication utilization. Use each company's four quarterly 2026 utilization observations with equal weights and consistent reported capacity definitions. Require both companies to publish comparable observations for both qualifying quarters.",
+    "p": 0.185,
+    "spread": 0.010000000000000009,
+    "providers": [
+      {
+        "yes": 0.19,
+        "base": 0.115,
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.285,
+          0.714,
+          0.001
+        ],
+        "sources": [
+          "f45",
+          "f47",
+          "f77",
+          "f117",
+          "f140",
+          "f169",
+          "f170",
+          "f176"
+        ],
+        "why": "A sustained 15-percentage-point utilization decline combined with a 10-point relative deterioration requires a substantial SMIC-specific shock. Equipment availability, servicing constraints and rapid capacity expansion could depress utilization under continued restrictions. Domestic substitution demand and rising Chinese circuit output provide countervailing support. Removal improves access to some inputs while increasing competition from foreign suppliers. Independent Dutch restrictions remain initially applicable. Ordinary industry downturns often affect both manufacturers, reducing the likelihood of the required divergence. Neither company's complete 2026 quarterly baseline is supplied. Timing reflects publication of two qualifying quarterly observations, with the earliest plausible confirmation following the second quarter of 2027."
+      },
+      {
+        "yes": 0.18,
+        "base": 0.14,
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.27,
+          0.729,
+          0.001
+        ],
+        "sources": [
+          "f14",
+          "f77",
+          "f119",
+          "f145",
+          "f169",
+          "f170"
+        ],
+        "why": "Foundry utilization can fall sharply during inventory corrections or rapid capacity expansion. The simultaneous absolute and relative thresholds require a sustained SMIC-specific deterioration beyond a common foundry downturn. Equipment, software and servicing restrictions could impair production or customer qualification, while domestic procurement and substitution could support utilization despite technical constraints. Removal improves equipment access but also increases competition from foreign suppliers. Independent Dutch requirements persist initially. Neither company's four comparable 2026 quarterly utilization readings are supplied, creating substantial baseline uncertainty. Timing reflects the need for two completed calendar quarters and comparable published observations."
+      }
+    ],
+    "alternative": 0.1275,
+    "ends": [
+      1,
+      7,
+      30,
+      90,
+      180,
+      365,
+      730,
+      731
+    ],
+    "mass": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.051375000000000004,
+      0.13344,
+      0.000185
+    ]
+  },
+  "t5": {
+    "kind": "by",
+    "start": 1,
+    "end": 731,
+    "test": "At least two unrelated civilian customers headquartered in mainland China each newly deploy at least 10,000 data-center AI accelerators designed by mainland Chinese suppliers during the window and document production use for at least six consecutive months by the endpoint. Require customer confirmation of installed quantities and named production workloads, together with independent procurement, operator, regulatory or technical evidence confirming operational deployment. Exclude pre-window installations, unfulfilled orders, demonstration systems and deployments by the accelerator designer's own corporate group.",
+    "p": 0.545,
+    "spread": 0.030000000000000027,
+    "providers": [
+      {
+        "yes": 0.53,
+        "base": 0.41,
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.26,
+          0.737,
+          0.003
+        ],
+        "sources": [
+          "f64",
+          "f68",
+          "f74",
+          "f81",
+          "f94",
+          "f171",
+          "f194",
+          "f195",
+          "f198"
+        ],
+        "why": "Existing domestic accelerator deployments, commercial cloud use and model training establish a strong starting capability in both scenarios. Continued restrictions increase incentives for unrelated Chinese customers to adopt domestic hardware at scale, although manufacturing constraints and software maturity limit deployment. Removal improves access to competing foreign products while inherited procurement preferences and domestic investments sustain meaningful adoption. Existing installations and suppliers' internal deployments cannot qualify. Customer-confirmed quantities, named workloads, independent corroboration and six months of sustained production use materially reduce the probability relative to aggregate deployment forecasts. No qualifying new deployment can complete six calendar months by day 180."
+      },
+      {
+        "yes": 0.56,
+        "base": 0.43,
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.16,
+          0.839,
+          0.001
+        ],
+        "sources": [
+          "f64",
+          "f68",
+          "f74",
+          "f81",
+          "f94",
+          "f171",
+          "f194",
+          "f195"
+        ],
+        "why": "Existing domestic accelerator deployments, public computing clusters and demonstrated model-training workloads establish substantial starting capability in both scenarios. Continued restrictions strengthen incentives for independent customers to purchase domestic equipment, although manufacturing constraints and software performance could delay large installations. Removal restores additional foreign competition while leaving domestic procurement preferences, technical investments and existing supplier relationships intact. The principal uncertainty is whether two unrelated external customers disclose sufficiently detailed new installation counts, named production workloads and six months of independently corroborated use. Existing vendor installations and affiliated deployments do not qualify. The six-month requirement rules out resolution through day 180."
+      }
+    ],
+    "alternative": 0.42,
+    "ends": [
+      1,
+      7,
+      30,
+      90,
+      180,
+      365,
+      730,
+      731
+    ],
+    "mass": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.11370000000000001,
+      0.430225,
+      0.001075
+    ]
+  },
+  "t6": {
+    "kind": "by",
+    "start": 1,
+    "end": 912,
+    "test": "At least five distinct civilian manufacturing plants in at least three countries across at least two continents each experience a newly begun production-line stoppage lasting at least five scheduled production days within a common 60-day period. Require plant operators, labor representatives or public authorities to identify unavailable semiconductors, semiconductor manufacturing inputs or rare-earth permanent magnets as the immediate production bottleneck. Include at least two of automotive manufacturing, telecommunications equipment, medical equipment, industrial machinery and consumer electronics. Exclude planned shutdowns and ordinary maintenance.",
+    "p": 0.2575,
+    "spread": 0.125,
+    "providers": [
+      {
+        "yes": 0.195,
+        "base": 0.105,
+        "first": [
+          0,
+          0.001,
+          0.009,
+          0.05,
+          0.099,
+          0.23,
+          0.105,
+          0.306,
+          0.2
+        ],
+        "sources": [
+          "f61",
+          "f66",
+          "f71",
+          "f72",
+          "f75",
+          "f80",
+          "f144",
+          "f157",
+          "f161",
+          "f174",
+          "f175"
+        ],
+        "why": "The previous rare-earth licensing shock produced documented European manufacturing stoppages and a sharp temporary decline in magnet exports. Continued US semiconductor restrictions increase the possibility of renewed Chinese countermeasures and simultaneous shortages across civilian industries. Negotiated suspensions, exemptions, inventory accumulation and alternative suppliers reduce that risk. Removal leaves independent mineral controls, unrelated trade disputes and ordinary semiconductor supply disruptions possible. The requirement for five plants, three countries, two continents, two industries and five scheduled production days within a common period is considerably stricter than the available historical evidence. The timing allows for both early licensing shocks and subsequent escalation, with substantial uncertainty about geographic propagation."
+      },
+      {
+        "yes": 0.32,
+        "base": 0.21,
+        "first": [
+          0,
+          0.001,
+          0.014,
+          0.065,
+          0.1,
+          0.23,
+          0.11,
+          0.29,
+          0.19
+        ],
+        "sources": [
+          "f61",
+          "f66",
+          "f71",
+          "f75",
+          "f80",
+          "f157",
+          "f174",
+          "f175"
+        ],
+        "why": "The 2025 rare-earth licensing disruption demonstrates that material shortages can produce civilian factory shutdowns across supply chains. Continued semiconductor restrictions increase the probability of retaliatory licensing delays and correlated component shortages. Existing Chinese licensing, independent trade disputes and ordinary semiconductor supply shocks preserve meaningful baseline risk under removal. Negotiated suspensions, civilian exemptions, inventories and alternative production reduce the likelihood of prolonged synchronized stoppages. Five documented plants across three countries, two continents and two industries within 60 days constitute a demanding threshold. The available precedent lacks comprehensive plant-level duration data, limiting calibration."
+      }
+    ],
+    "alternative": 0.1575,
+    "ends": [
+      1,
+      7,
+      30,
+      90,
+      180,
+      365,
+      456,
+      730,
+      912
+    ],
+    "mass": [
+      0.0,
+      0.0002575,
+      0.0031175,
+      0.015275000000000002,
+      0.0256525,
+      0.059225,
+      0.0278375,
+      0.076235,
+      0.0499
+    ]
+  },
+  "t7": {
+    "kind": "by",
+    "start": 1,
+    "end": 1096,
+    "test": "At least three countries outside the United States and mainland China each commission a new civilian computing installation containing at least 20,000 installed AI accelerators, with each installation providing documented computing access to at least five unrelated universities, research institutes or civilian businesses by the endpoint. At least one qualifying country must be in Africa, Latin America or South Asia. Require operator or government commissioning records, installed hardware counts and dated evidence of actual external use. Exclude announced capacity, allocations without delivered service and installations operational before day 1.",
+    "p": 0.5349999999999999,
+    "spread": 0.10999999999999999,
+    "providers": [
+      {
+        "yes": 0.48,
+        "base": 0.54,
+        "first": [
+          0,
+          0,
+          0.001,
+          0.004,
+          0.025,
+          0.12,
+          0.17,
+          0.22,
+          0.46
+        ],
+        "sources": [
+          "f91",
+          "f92",
+          "f99",
+          "f110",
+          "f181",
+          "f183",
+          "f197",
+          "f203",
+          "f205",
+          "f206"
+        ],
+        "why": "European computing initiatives, Indian public accelerator allocations and established research ecosystems support a substantial baseline probability of large shared installations. India provides a particularly plausible route to satisfying the geographic requirement. Continued controls create licensing friction in selected emerging markets and complicate some international customer arrangements, while favorable treatment for approved recipients and redirected investment could benefit other hosts. Removal modestly increases procurement flexibility. Existing capacity and allocations cannot establish qualifying new installations. Three independently documented national commissioning events, installed hardware counts and actual use by five unrelated organizations per installation remain demanding. Construction, equipment delivery and external-user onboarding concentrate the probability toward 2028 and 2029."
+      },
+      {
+        "yes": 0.59,
+        "base": 0.63,
+        "first": [
+          0,
+          0,
+          0,
+          0.005,
+          0.025,
+          0.12,
+          0.17,
+          0.22,
+          0.46
+        ],
+        "sources": [
+          "f91",
+          "f92",
+          "f99",
+          "f110",
+          "f181",
+          "f197",
+          "f203",
+          "f205",
+          "f206"
+        ],
+        "why": "European computing initiatives, Indian shared infrastructure and Gulf computing investment support a substantial probability of geographically distributed installations. India's existing allocation program makes South Asia a particularly plausible qualifying region, although allocated hours do not establish a single installation containing 20,000 accelerators. Continued US controls can delay selected international projects while encouraging investment in approved jurisdictions and sovereign infrastructure. Removal modestly improves overall hardware accessibility, with financing, power availability and commissioning schedules remaining significant constraints. Three countries must each demonstrate actual external use by five unrelated organizations. Those documentation and implementation requirements shift most conditional probability toward the final eighteen months."
+      }
+    ],
+    "alternative": 0.585,
+    "ends": [
+      1,
+      7,
+      30,
+      90,
+      180,
+      365,
+      548,
+      730,
+      1096
+    ],
+    "mass": [
+      0.0,
+      0.0,
+      0.00024,
+      0.002435,
+      0.013375,
+      0.0642,
+      0.09095,
+      0.1177,
+      0.24609999999999999
+    ]
+  },
+  "t8": {
+    "kind": "by",
+    "start": 1,
+    "end": 1096,
+    "test": "US authorities first implement a material new restriction or liberalization satisfying the defining policy tests and subsequently implement an opposite-direction change for at least one overlapping semiconductor product category and destination or customer class. Require the second change to enter operation at least 90 calendar days after the first and to reverse at least one original prohibition, mandatory refusal, licensing obligation, general authorization or compulsory market-access condition. Exclude the automatic expiration of a sunset provision fixed when the first measure was adopted, unchanged renewals and nonbinding guidance.",
+    "p": 0.6100000000000001,
+    "spread": 0.09999999999999998,
+    "providers": [
+      {
+        "yes": 0.56,
+        "base": 0.63,
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0.08,
+          0.23,
+          0.2,
+          0.18,
+          0.31
+        ],
+        "sources": [
+          "f20",
+          "f22",
+          "f23",
+          "f28",
+          "f31",
+          "f43",
+          "f109",
+          "f149",
+          "f184",
+          "f187",
+          "f189",
+          "f190"
+        ],
+        "why": "Recent conditional licensing liberalization, subsequent tightening and negotiated suspensions demonstrate substantial policy reversibility. The confirmed 2027-01-01 designer and attestation transitions have limited scope. The pending legislation remains contingent and could constrain later reversals if enacted. I count the alternative's implemented removal on 2027-01-01 as its initial material liberalization, making a later qualifying restoration sufficient after 90 days. Strong congressional support makes that pathway credible. Under continuation, qualifying new changes and subsequent reversals both remain plausible through 2029. Automatic expirations and unchanged extensions cannot qualify. The earliest permitted reversal falls on day 91, and legislative rigidity, commercial pressure and diplomatic bargaining create substantial uncertainty thereafter."
+      },
+      {
+        "yes": 0.66,
+        "base": 0.56,
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0.08,
+          0.22,
+          0.2,
+          0.18,
+          0.32
+        ],
+        "sources": [
+          "f20",
+          "f22",
+          "f23",
+          "f31",
+          "f43",
+          "f55",
+          "f109",
+          "f184",
+          "f189"
+        ],
+        "why": "Recent changes in accelerator licensing, affiliate suspensions and rescission of AI Diffusion demonstrate substantial policy reversibility. Continued restrictions create repeated opportunities for tightening followed by negotiated relief or liberalization followed by renewed restrictions. The confirmed 2027-01-01 designer transition and limited foundry attestation provisions do not establish a general embargo or an interpolated 2028 threshold. Pending legislation could constrain some reversals if enacted. In the alternative, an operational withdrawal that satisfies the material-liberalization test can supply the first change, with later reimposition remaining plausible. The exact overlap and minimum 90-day separation exclude many routine amendments and eliminate the first four timing intervals."
+      }
+    ],
+    "alternative": 0.595,
+    "ends": [
+      1,
+      7,
+      30,
+      90,
+      180,
+      365,
+      548,
+      730,
+      1096
+    ],
+    "mass": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.04880000000000001,
+      0.137,
+      0.12200000000000001,
+      0.10980000000000001,
+      0.19240000000000002
+    ]
+  },
+  "t9": {
+    "kind": "during",
+    "start": 1,
+    "end": 1096,
+    "test": "The sum of worldwide semiconductor silicon wafer area shipped during calendar years 2027, 2028 and 2029, as reported by SEMI Silicon Manufacturers Group in its annual worldwide silicon wafer shipment series, is at least 10 percent below three times the comparable calendar 2026 shipment area. Use physical wafer area in millions of square inches, consistent product coverage and the latest comparable annual figures published within the resolution allowance. Exclude revenues, proposed capacity and solar-only wafer shipments.",
+    "p": 0.0965,
+    "spread": 0.017,
+    "providers": [
+      {
+        "yes": 0.088,
+        "base": 0.073,
+        "first": null,
+        "sources": [
+          "f7",
+          "f14",
+          "f15",
+          "f77",
+          "f78",
+          "f96",
+          "f126",
+          "f170"
+        ],
+        "why": "The threshold requires average annual physical shipments across three years to fall at least 10 percent below 2026. Semiconductor cycles permit substantial annual contractions, but persistent worldwide weakness of this magnitude is less common. Strong equipment demand outside China, growing Chinese circuit production and existing memory commitments provide resilience in both scenarios. Continued restrictions increase disruption, duplication costs and retaliation risks, while localized manufacturing investment can partially offset those effects. Broad economic recession and inventory correction dominate the downside. The supplied evidence lacks the completed 2026 SEMI wafer-area baseline and comparable historical shipment series, making the tail estimate particularly uncertain."
+      },
+      {
+        "yes": 0.105,
+        "base": 0.09,
+        "first": null,
+        "sources": [
+          "f7",
+          "f15",
+          "f78",
+          "f96",
+          "f126",
+          "f170"
+        ],
+        "why": "A three-year average shipment area at least 10 percent below the 2026 baseline requires a sustained industry contraction or an unusually elevated starting year. Semiconductor inventory cycles make individual annual declines plausible, while expanding computing demand, existing production commitments and growing Chinese circuit output favor recovery over multiple years. Continued restrictions introduce fragmentation, equipment constraints and retaliation risks, partly offset by geographically duplicated investment and substitution. Physical wafer area includes extensive mature-node production with limited direct exposure. The supplied evidence lacks comparable historical SEMI shipment observations and the final 2026 denominator, making the estimated downside probability particularly uncertain."
+      }
+    ],
+    "alternative": 0.08149999999999999,
+    "ends": [
+      1096
+    ],
+    "mass": [
+      0.0965
+    ]
+  }
+}

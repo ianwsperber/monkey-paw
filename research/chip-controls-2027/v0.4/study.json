@@ -1,0 +1,25 @@
+{
+  "protocol": "full-0.4",
+  "id": "a9a83bdc599543a186732335bb22e15c",
+  "team": [
+    [
+      "codex",
+      "gpt-6.3-astra"
+    ],
+    [
+      "codex",
+      "gpt-6.3-astra"
+    ]
+  ],
+  "effort": "high",
+  "event": "Worldwide consequences of the combined regime of U.S. semiconductor export restrictions already in force and those confirmed to enter force on January 1, 2027. Verify the actual scope, status and effective dates from fresh primary sources available at the evidence cutoff. Distinguish measures in force, confirmed upcoming measures and proposals. Do not assume a new measure takes effect without support. Give no particular law, enactment date or change priority. Preserve worldwide unsteered discovery. Leave subsequent policy, compliance, responses and consequences open. Assess prospective effects of the combined regime over the full inclusive forecast window, not just the marginal effect of any January 1 changes.",
+  "alternative": "Hold the initial world and all pre-window history fixed, including capabilities and investments already in place. From January 1, 2027, the U.S. chip export restrictions in scope are no longer applied and scheduled ones do not take effect. Other policies and starting conditions are the same at the outset. Allow subsequent responses and policies to evolve in both scenarios. This comparison measures prospective effects of the combined regime.",
+  "focus": [
+    "How does the European Union respond, including whether there are retaliatory measures?",
+    "How does China respond, including whether there are retaliatory measures?",
+    "What is the magnitude and timing of any effect on AI development outside the United States, including China specifically, versus the matched alternative? Quantify how much faster, slower or unchanged progress might be, with uncertainty, comparable milestones and non-attainment where relevant."
+  ],
+  "start": "2027-01-01",
+  "end": "2029-12-31",
+  "as_of": "2026-12-30T09:09:45Z"
+}

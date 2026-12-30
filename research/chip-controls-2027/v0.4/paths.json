@@ -1,0 +1,490 @@
+{
+  "day": 30,
+  "states": [
+    "Since day 1, at least two independently controlled supplier groups have each implemented a qualifying broad withdrawal affecting the same customer country and the same supply channel.",
+    "Since day 1, at least one qualifying broad withdrawal has occurred, but the narrow threshold has not been reached.",
+    "Since day 1, no qualifying broad withdrawal has occurred, and at least one government has implemented a qualifying class-wide liberalization of semiconductor or advanced-computing access.",
+    "Since day 1, neither a qualifying broad withdrawal nor a qualifying class-wide liberalization has occurred, including continued restraint, unchanged access and adjustments below the specified thresholds."
+  ],
+  "resolution": "Use only the supplied evidence for the opening assessment at 2026-12-30T09:09:45Z. Independent fresh-source retrieval was unavailable under the no-tools instruction. The supplied BIS regulatory observations dated 2026-12-29 for EAR parts 742, 744, 748 and 774 support continuing advanced-computing, equipment, memory, foreign direct product, end-user, fabrication and remote-access restrictions, with transaction-specific conditions and exceptions. The supplied rule published 2024-12-05 took effect 2024-12-02 with specified compliance obligations from 2024-12-31. Conditional China and Macau processor review took effect 2026-01-15 and remains distinct from approval, shipment and customer acceptance. The rule effective 2026-11-19 added targeted requirements involving Brazil, Indonesia, Malaysia, Singapore and Thailand, revised worldwide data-center and fabrication requirements and rescinded the AI Diffusion framework. Separate technology restrictions took effect 2026-12-15 and additional Entity List restrictions took effect 2026-12-18. The supplied operative text establishes post-2026 designer application conditions and a qualifying below-35-billion-transistor non-HBM attestation alternative for transactions completed in 2027. The BIS guidance dated 2026-12-23 describes temporary eligibility for timely applicants for 180 days from 2026-12-31, whereas the supplied regulatory text calculates expiration from submission. Preserve that discrepancy and resolve individual legal coverage using controlling operative authority. Do not interpolate the unspecified 2028 threshold from the supplied 2027 and 2029 provisions. The limited existing remote-access transition ends 2027-02-17 under the supplied guidance dated 2026-12-01. The affiliates expansion is suspended through 2027-01-10 under the supplied rule dated 2026-11-09. The bilateral announcement dated 2026-12-24 does not independently establish domestic implementation. S.6088 remained contingent following presentment on 2026-12-21, documented by the congressional calendar dated 2026-12-28. Neither the enrolled text dated 2026-12-22 nor reported presidential intentions establish unconditional commencement on 2027-01-01. Treat proposed legislation, proposed regulations and announced diplomatic arrangements as prospective until their respective legal conditions are satisfied. Preserve independent foreign controls and existing commercial conditions as opening facts. Evaluate all subsequent outcomes without requiring causal attribution to any particular restriction. Day 1 is 2027-01-01 and day 1096 is 2029-12-31 inclusive. Recalculate the four mutually exclusive states using events from day 1 through each of days 7, 30, 90, 180, 365, 730 and 1096, in the listed priority order. Record withdrawals on actual implementation dates. Require either an explicit dated statement from an affected supplier, customer, regulator or court documenting implementation, or two independent reputable reporting organizations citing identifiable firsthand evidence of implemented withdrawal. Establish previous commercial supply through dated records or explicit retrospective confirmation. Assign the customer country by the affected operating establishment receiving physical supply or using remote services. Count independently controlled ultimate corporate parents, consolidating subsidiaries, distributors acting solely for the same principal, renamings and duplicate reports. For narrow classification, use the six channels enumerated in the broad test and require different supplier groups within one channel and customer country. Simultaneous withdrawals are unnecessary. A qualifying liberalization requires an effective binding measure removing a semiconductor-specific license requirement, categorical prohibition or mandatory or presumptive denial policy for an objectively defined product and customer class in at least one destination, or establishing a general authorization for that class. Exclude individual approvals, unchanged renewals, nonbinding guidance and mere postponement of a restriction that never operated. Use enacted law, official gazettes, operative regulations and binding judicial or administrative orders for legal effects, taking account of suspensions, transition periods and superseding instruments. A scheduled transition counts as a commercial event only upon independent evidence of actual implementation. For cumulative events, later restoration, repeal or reversal does not erase a previously satisfied event. Correct demonstrable factual errors and exclude measures invalidated before taking effect. For interval tests require the specified observations within the inclusive interval. For point tests require the specified state on that exact day. Existing projects may supply baselines, but only new commitments, changes, commercial deployments or measured forecast-period observations qualify. Exclude actions occurring between the evidence cutoff and day 1 from new-event counts. Use contemporaneous dated public records for the early signals, with no publication grace period. For states allow 45 calendar days after each observation date for retrospective confirmation. For targets allow 120 calendar days after their observation endpoints, extended to 180 days for annual or quarterly statistical series and audited financial statements. Publication grace never extends the underlying observation window. Prefer primary official records, audited disclosures, original transaction and commissioning records, and original statistical releases over derivative accounts. Use the latest corrections available within the applicable grace period. Require comparable definitions across periods, consolidate duplicate observations and exclude unsupported estimates, announcements of capacity without operation and allegations without confirmation. When evidence conflicts, controlling legal authority governs legal status and direct transaction or operational evidence governs implementation. An affirmative result requires sufficient public evidence by the applicable publication deadline. Insufficient evidence resolves negative for these public-confirmation tests without establishing that private events did not occur. Keep all measurements available on identical calendar dates regardless of the opening policy configuration.",
+  "weights": [
+    [
+      0.057,
+      0.203,
+      0.045,
+      0.695
+    ],
+    [
+      0.047,
+      0.163,
+      0.073,
+      0.717
+    ]
+  ],
+  "shares": [
+    0.052000000000000005,
+    0.183,
+    0.059,
+    0.706
+  ],
+  "models": [
+    {
+      "days": {
+        "7": [
+          0.012,
+          0.073,
+          0.015,
+          0.9
+        ],
+        "30": [
+          0.057,
+          0.203,
+          0.045,
+          0.695
+        ],
+        "90": [
+          0.169,
+          0.319,
+          0.077,
+          0.435
+        ],
+        "180": [
+          0.285,
+          0.345,
+          0.102,
+          0.268
+        ],
+        "365": [
+          0.447,
+          0.318,
+          0.121,
+          0.114
+        ],
+        "730": [
+          0.612,
+          0.258,
+          0.097,
+          0.033
+        ],
+        "1096": [
+          0.719,
+          0.209,
+          0.059,
+          0.013
+        ]
+      },
+      "base_days": {
+        "7": [
+          0.002,
+          0.019,
+          0.979,
+          0
+        ],
+        "30": [
+          0.009,
+          0.063,
+          0.928,
+          0
+        ],
+        "90": [
+          0.033,
+          0.142,
+          0.825,
+          0
+        ],
+        "180": [
+          0.074,
+          0.219,
+          0.707,
+          0
+        ],
+        "365": [
+          0.158,
+          0.306,
+          0.536,
+          0
+        ],
+        "730": [
+          0.319,
+          0.357,
+          0.324,
+          0
+        ],
+        "1096": [
+          0.446,
+          0.354,
+          0.2,
+          0
+        ]
+      },
+      "given": {
+        "t0": [
+          0.985,
+          0.974,
+          0.899,
+          0.952
+        ],
+        "t1": [
+          0.702,
+          0.621,
+          0.424,
+          0.532
+        ],
+        "t2": [
+          0.546,
+          0.463,
+          0.293,
+          0.361
+        ],
+        "t3": [
+          0.061,
+          0.096,
+          0.278,
+          0.154
+        ],
+        "t4": [
+          0.453,
+          0.367,
+          0.187,
+          0.261
+        ],
+        "t5": [
+          0.264,
+          0.211,
+          0.108,
+          0.153
+        ],
+        "t6": [
+          0.811,
+          0.786,
+          0.674,
+          0.741
+        ],
+        "t7": [
+          0.361,
+          0.398,
+          0.509,
+          0.449
+        ],
+        "t8": [
+          0.429,
+          0.361,
+          0.194,
+          0.273
+        ],
+        "t9": [
+          0.544,
+          0.594,
+          0.693,
+          0.648
+        ]
+      },
+      "why": "The opening assessment uses only supplied evidence available by 2026-12-30T09:09:45Z. Independent fresh-source verification was unavailable under the no-tools instruction. Supplied BIS observations dated 2026-12-29 support continuing advanced-computing, manufacturing equipment, high-bandwidth memory, foreign direct product, end-user, fabrication and remote-access controls. Conditional China and Macau licensing remains available under the rule effective 2026-01-15. Targeted destination and data-center requirements effective 2026-11-19 coexist with rescission of the AI Diffusion framework. Additional technology and Entity List restrictions became effective 2026-12-15 and 2026-12-18 respectively. Existing rules establish 2027 designer application conditions and specified non-HBM transistor attestations. Guidance dated 2026-12-23 and regulatory text differ on the temporary authorization calculation. Limited remote-access transitions expire 2027-02-17. The affiliates expansion remains suspended through 2027-01-10 under the published stay, with subsequent diplomatic extension requiring implementation. Congressional records dated 2026-12-28 support presentment of S.6088 on 2026-12-21. Enactment remained contingent at cutoff, although passage margins, presidential intentions and the congressional schedule make subsequent additional restrictions highly probable. No unconditional new enactment on 2027-01-01 is assumed. I interpret the alternative's stipulated removal of operative U.S. restrictions as effective class-wide liberalization on day 1, making its fourth state impossible. Cancellation of previously inoperative measures alone would not qualify. The supplied resolution refers to an omitted broad-withdrawal definition. I use implemented cessation of previously supplied commercial access within the six channels enumerated in t0, subject to the specified public evidence, country and corporate-independence requirements. Existing withdrawals receive no new-event credit. The opening distribution reflects overlapping supplier exposure, delayed compliance decisions, licensing uncertainty, overseas cloud restrictions and possible foreign responses. Early silence remains compatible with substantial later action. Independent foreign controls, commercial disputes and subsequent policy changes sustain withdrawal risk under removal. Restoration does not erase qualifying historical withdrawals. Conditional endpoint probabilities follow the four day-30 states in their supplied order and represent association. Early clustered withdrawals indicate greater likelihood of additional restrictions, allied alignment, input shortages, production delays and investment relocation. Effective liberalization increases prospects for documented accelerator deliveries and geographically distributed shared computing. Chinese procurement preferences, existing domestic investment and mixed-hardware deployment support continued domestic substitution across states. Strict independent-customer, quantity, duration and disclosure requirements materially reduce observable success rates. Existing global investment momentum supports real worldwide sales and equipment growth despite regional displacement, although unusually strong 2026 baselines, demand cycles, equipment substitution, energy availability and potential retaliation create substantial uncertainty. All forecasts preserve the inclusive observation windows and public-confirmation requirements."
+    },
+    {
+      "days": {
+        "7": [
+          0.012,
+          0.063,
+          0.024,
+          0.901
+        ],
+        "30": [
+          0.047,
+          0.163,
+          0.073,
+          0.717
+        ],
+        "90": [
+          0.151,
+          0.279,
+          0.112,
+          0.458
+        ],
+        "180": [
+          0.263,
+          0.307,
+          0.126,
+          0.304
+        ],
+        "365": [
+          0.386,
+          0.324,
+          0.117,
+          0.173
+        ],
+        "730": [
+          0.537,
+          0.283,
+          0.093,
+          0.087
+        ],
+        "1096": [
+          0.634,
+          0.242,
+          0.076,
+          0.048
+        ]
+      },
+      "base_days": {
+        "7": [
+          0.004,
+          0.026,
+          0.97,
+          0.0
+        ],
+        "30": [
+          0.015,
+          0.067,
+          0.918,
+          0.0
+        ],
+        "90": [
+          0.043,
+          0.139,
+          0.818,
+          0.0
+        ],
+        "180": [
+          0.085,
+          0.203,
+          0.712,
+          0.0
+        ],
+        "365": [
+          0.158,
+          0.266,
+          0.576,
+          0.0
+        ],
+        "730": [
+          0.278,
+          0.304,
+          0.418,
+          0.0
+        ],
+        "1096": [
+          0.374,
+          0.309,
+          0.317,
+          0.0
+        ]
+      },
+      "given": {
+        "t0": [
+          0.992,
+          0.982,
+          0.906,
+          0.947
+        ],
+        "t1": [
+          0.769,
+          0.697,
+          0.498,
+          0.592
+        ],
+        "t2": [
+          0.674,
+          0.569,
+          0.383,
+          0.448
+        ],
+        "t3": [
+          0.052,
+          0.087,
+          0.246,
+          0.137
+        ],
+        "t4": [
+          0.489,
+          0.388,
+          0.215,
+          0.281
+        ],
+        "t5": [
+          0.317,
+          0.245,
+          0.121,
+          0.167
+        ],
+        "t6": [
+          0.817,
+          0.789,
+          0.684,
+          0.748
+        ],
+        "t7": [
+          0.362,
+          0.405,
+          0.538,
+          0.457
+        ],
+        "t8": [
+          0.541,
+          0.454,
+          0.259,
+          0.343
+        ],
+        "t9": [
+          0.492,
+          0.551,
+          0.673,
+          0.614
+        ]
+      },
+      "why": "These subjective forecasts use only the supplied evidence through 2026-12-30T09:09:45Z. Independent verification was unavailable under the no-tools constraint. The supplied BIS observations dated 2026-12-29 support continuing advanced-computing, equipment, memory, foreign direct product, fabrication, end-user and remote-access controls. Conditional China and Macau licensing remains possible. The targeted rules effective 2026-11-19, technology controls effective 2026-12-15 and entity restrictions effective 2026-12-18 contribute to the opening regime. Existing regulations establish limited designer eligibility and transistor-count changes for 2027. The discrepancy between the temporary authorization guidance dated 2026-12-23 and the regulatory text introduces implementation uncertainty. The affiliates suspension through 2027-01-10 and limited remote-access transition through 2027-02-17 create separate decision points. The bilateral announcement dated 2026-12-24 requires domestic implementation. Congressional presentment on 2026-12-21 and reported presidential intentions make subsequent legislation highly probable, while enactment on 2027-01-01 remained conditional at the cutoff. The forecasts incorporate the entire continuing regime and possible subsequent changes. Because the supplied resolution references a broad withdrawal test without reproducing its standalone definition, I interpret qualifying withdrawals as documented implemented cessation of previously supplied commercial access within the six channels identified in t0. The alternative assumes binding class-wide removal of existing U.S. restrictions on day 1, which immediately satisfies liberalization and rules out the fourth state. Independent foreign controls, commercial purchasing restrictions, installed capacity and subsequent policy changes remain possible in both worlds. Early withdrawals face substantial implementation and public-confirmation hurdles. Existing shipment cessation cannot qualify again without renewed supply and another withdrawal. Over time, licensing decisions, changing customer eligibility, equipment servicing constraints and coordinated supplier responses increase the probability of multiple withdrawals within one country and channel. Negotiated exemptions, commercial incentives and policy reversals preserve meaningful liberalization probabilities. Later restoration cannot erase cumulative withdrawals. The conditional endpoint probabilities describe associations with the four day-30 states in their supplied order and incorporate qualifying events already completed by then. For t0, legislative momentum and continuing regulatory activity make additional binding restrictions highly probable even after a quiet opening. For t1, shared technology-security objectives favor independent foreign restrictions, although European opposition to extraterritorial pressure and differing commercial interests limit coordination. For t2, historical materials disruptions demonstrate plausible production interruptions, while inventory buffers, substitution and stringent duration and disclosure requirements reduce confirmation probability. For t3, Chinese purchasing restrictions, supplier concentration and demanding quarterly delivery evidence make qualifying shipments relatively unlikely. For t4 and t5, equipment constraints and geographic investment incentives support delays and relocation, but the required documented baselines, financial thresholds and explicit project transfers substantially reduce qualifying outcomes. For t6, existing Chinese accelerator investment and mixed-hardware training support sustained domestic deployment, subject to production constraints and independent customer verification. For t7, sovereign computing programs and expanding global investment support wider access, with financing, electricity, procurement and allocation documentation limiting qualifying deployments. For t8, restrictions and investment outside China favor a declining Chinese equipment share, counterbalanced by domestic expansion, mature-node investment and quarterly volatility. For t9, strong worldwide computing demand supports continued real growth, although exceptional 2026 sales and equipment billings create demanding comparisons susceptible to investment cycles, pricing corrections and broader economic shocks. Early concentrated withdrawals generally signal greater subsequent disruption and substitution, while early liberalization signals greater commercial continuity. Quiet opening periods retain substantial probabilities of delayed escalation, negotiated changes and recurrent disruption throughout the inclusive horizon."
+    }
+  ],
+  "comparisons": {
+    "t0": {
+      "priors": [
+        0.9559619999999999,
+        0.951827
+      ],
+      "conditional": [
+        0.9881634615384615,
+        0.9775628415300547,
+        0.9033305084745763,
+        0.9494610481586402
+      ],
+      "implied": 0.9538944999999999,
+      "direct": 0.95,
+      "gap_pp": 0.3894499999999912
+    },
+    "t1": {
+      "priors": [
+        0.554897,
+        0.6105719999999999
+      ],
+      "conditional": [
+        0.7322788461538461,
+        0.6548469945355191,
+        0.4697796610169492,
+        0.5624674220963173
+      ],
+      "implied": 0.5827344999999999,
+      "direct": 0.66,
+      "gap_pp": -7.72655000000001
+    },
+    "t2": {
+      "priors": [
+        0.389191,
+        0.4736
+      ],
+      "conditional": [
+        0.6038461538461539,
+        0.5102076502732241,
+        0.34867796610169494,
+        0.4051777620396601
+      ],
+      "implied": 0.43139550000000004,
+      "direct": 0.565,
+      "gap_pp": -13.36044999999999
+    },
+    "t3": {
+      "priors": [
+        0.142505,
+        0.13281199999999999
+      ],
+      "conditional": [
+        0.0569326923076923,
+        0.09199180327868854,
+        0.2582033898305085,
+        0.14536756373937676
+      ],
+      "implied": 0.1376585,
+      "direct": 0.16999999999999998,
+      "gap_pp": -3.2341499999999996
+    },
+    "t4": {
+      "priors": [
+        0.290132,
+        0.30339900000000003
+      ],
+      "conditional": [
+        0.4692692307692307,
+        0.37635245901639347,
+        0.20432203389830506,
+        0.2711558073654391
+      ],
+      "implied": 0.2967655,
+      "direct": 0.425,
+      "gap_pp": -12.823449999999998
+    },
+    "t5": {
+      "priors": [
+        0.16907599999999998,
+        0.18340599999999999
+      ],
+      "conditional": [
+        0.2879519230769231,
+        0.22614207650273227,
+        0.11604237288135592,
+        0.16010906515580736
+      ],
+      "implied": 0.17624099999999998,
+      "direct": 0.225,
+      "gap_pp": -4.875900000000002
+    },
+    "t6": {
+      "priors": [
+        0.7511099999999999,
+        0.753254
+      ],
+      "conditional": [
+        0.8137115384615384,
+        0.7873360655737706,
+        0.6801864406779662,
+        0.7445545325779038
+      ],
+      "implied": 0.7521819999999999,
+      "direct": 0.75,
+      "gap_pp": 0.21819999999999062
+    },
+    "t7": {
+      "priors": [
+        0.43633099999999997,
+        0.449972
+      ],
+      "conditional": [
+        0.36145192307692303,
+        0.4011174863387979,
+        0.5269406779661017,
+        0.45306232294617566
+      ],
+      "implied": 0.4431515,
+      "direct": 0.505,
+      "gap_pp": -6.184850000000003
+    },
+    "t8": {
+      "priors": [
+        0.296201,
+        0.364267
+      ],
+      "conditional": [
+        0.47961538461538455,
+        0.40241803278688526,
+        0.23421186440677969,
+        0.3085453257790368
+      ],
+      "implied": 0.330234,
+      "direct": 0.39,
+      "gap_pp": -5.976599999999999
+    },
+    "t9": {
+      "priors": [
+        0.633135,
+        0.602304
+      ],
+      "conditional": [
+        0.5205,
+        0.5748497267759562,
+        0.6806271186440678,
+        0.6307351274787536
+      ],
+      "implied": 0.6177195,
+      "direct": 0.655,
+      "gap_pp": -3.728050000000005
+    }
+  }
+}

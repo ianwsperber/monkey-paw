@@ -1,0 +1,402 @@
+{
+  "day": 30,
+  "states": [
+    "Two-way escalation. By the checkpoint, two distinct customs jurisdictions have each implemented at least one qualifying restriction under the broad test specifically targeting the other. At least one restriction directly covers semiconductors, semiconductor manufacturing or advanced computing. Both directions must independently qualify within the forecast window.",
+    "Other tightening. By the checkpoint, at least one qualifying restriction under the broad test has taken effect anywhere worldwide, but no pair of jurisdictions satisfies the two-way escalation test.",
+    "Effective liberalization. By the checkpoint, neither restrictive state applies and at least one jurisdiction has implemented a qualifying removal, suspension or narrowing of an existing semiconductor-related market-access restriction.",
+    "Remaining outcomes. By the checkpoint, neither restrictive state nor the liberalization state applies. This includes continued administration of existing restrictions, restraint, unsuccessful negotiations, proposals without implementation and commercial adjustment without qualifying policy changes."
+  ],
+  "resolution": "The evidence cutoff is 2026-12-30T09:09:45Z. This design uses only the supplied evidence. Fresh independent primary-source verification was unavailable under the prohibition on tools and web access. The supplied Federal Register records dated 2024-12-05, 2026-01-15, 2026-11-19 and 2026-12-15 describe an operative regime covering specified advanced computing, equipment, high-bandwidth memory, software, technology, foreign-produced items, end uses, end users and associated activities, with differentiated licensing and exceptions. The 2026-11-19 rule added specified destination controls covering Brazil, Indonesia, Malaysia, Singapore and Thailand, covered worldwide data-center arrangements exceeding 12 million aggregate total processing performance units for qualifying customers, revised foundry presumptions and rescinded AI Diffusion. The 2026-12-15 rule added specified worldwide technology controls. The confirmed 2027-01-01 transitions concern temporary authorization eligibility for new approved-designer applicants and qualifying no-high-bandwidth-memory attestations below 35 billion transistors. The published text specifies below 40 billion from 2029 without an express corresponding 2028 threshold. Do not interpolate one. BIS guidance dated 2026-12-23 describes 180 days from 2026-12-31 for eligible timely applicants, differing from the submission-based wording in the November rule. Preserve this distinction and defer to controlling legal text and subsequent authoritative resolution. The shipment transition through 2027-01-14 and specified existing remote-access authorization deadline of 2027-02-17 are separate. The enrolled bill dated 2026-12-22 and congressional calendar dated 2026-12-28 establish conditional provisions and presentment of S.6088. Presidential intentions reported on 2026-12-27 do not establish enactment. Neither the bill nor its subsequent implementation deadlines are assumed operative. The bilateral announcement dated 2026-12-24 does not independently amend domestic law. Existing foreign restrictions remain baseline conditions. Count only qualifying new events from 2027-01-01 through 2029-12-31 inclusive, except explicitly designated point-in-time states and historical comparison measurements. Exclude mechanical operation of the confirmed opening designer and attestation transitions and unchanged compliance deadlines from new defining policy events. Count independently effective subsequent changes, including actual reinstatements following suspensions. The liberalization test uses the same products, jurisdictional scope and class requirements as the broad test, with a prohibition or compulsory condition removed, a licensing requirement eliminated, mandatory refusal replaced by discretionary review, or a new general authorization established. A suspension must legally permit previously restricted transactions. Extending an already operative suspension without increasing access does not qualify. Evaluate the four states in listed precedence at days 7, 30, 90, 180, 365, 730 and 1096, corresponding to 2027-01-07, 2027-01-30, 2027-03-31, 2027-06-29, 2027-12-31, 2028-12-30 and 2029-12-31. The narrow and broad events accumulate independently from day 1. A qualifying effective measure remains counted after subsequent repeal, expiration or prospective judicial suspension. A determination that it never legally operated invalidates it. Once both directions have occurred, their simultaneous continuation is unnecessary. One customs union and its members implementing the same common measure constitute one jurisdiction for that measure. Independent national measures count separately. The day of legal effectiveness governs policy events, with local statutory dates controlling. Use the reported local occurrence date for operational events and the reference period for statistics. Require enacted legislation with applicable commencement provisions, official gazettes, binding administrative instruments, controlling judgments or authoritative government records for legal events. Require public regulatory filings, audited accounts, official statistics, operator records, procurement records, institutional reports or independently documented measurements for operational outcomes. Company claims about third parties require independent corroboration. Count distinct ultimate corporate groups once wherever supplier or customer independence is required. Deduplicate identical projects, facilities, instruments and transactions across sources. Public confirmation may follow the observation cutoff by up to 60 calendar days for defining states and 180 calendar days for endpoint tests. Early signals require publication by their stated observation day. Later publications may establish earlier events or measurements but cannot supply subsequent qualifying activity. For cumulative states, retain an earlier qualifying event at every later checkpoint once confirmed within its applicable publication allowance. For sustained outcomes require every specified consecutive period, with no interpolation over missing periods. Use comparable restated series available within the publication allowance and preserve historical product and geographic definitions where feasible. Resolve conflicts using controlling operative texts, then official corrected statistics or audited filings, then independently corroborated operational records. Unsupported allegations, estimates without disclosed methodology, announcements without implementation and unresolved threshold crossings fail public confirmation. An endpoint without sufficient confirmation resolves negative for the public-event test, without implying that an undisclosed underlying event was impossible. No test requires causal attribution to US restrictions. Historical comparisons measure observable divergence and do not establish counterfactual losses. Apply the same calendar, thresholds and source rules irrespective of whether any particular opening or subsequent measure takes effect. Targets and signals use zero-based array positions for their requested identifiers.",
+  "weights": [
+    [
+      0.245,
+      0.65,
+      0.022,
+      0.083
+    ],
+    [
+      0.335,
+      0.607,
+      0.014,
+      0.044
+    ]
+  ],
+  "shares": [
+    0.29000000000000004,
+    0.6285000000000001,
+    0.018,
+    0.0635
+  ],
+  "models": [
+    {
+      "days": {
+        "7": [
+          0.085,
+          0.765,
+          0.012,
+          0.138
+        ],
+        "30": [
+          0.245,
+          0.65,
+          0.022,
+          0.083
+        ],
+        "90": [
+          0.365,
+          0.577,
+          0.018,
+          0.04
+        ],
+        "180": [
+          0.495,
+          0.476,
+          0.012,
+          0.017
+        ],
+        "365": [
+          0.635,
+          0.355,
+          0.006,
+          0.004
+        ],
+        "730": [
+          0.755,
+          0.243,
+          0.0013,
+          0.0007
+        ],
+        "1096": [
+          0.825,
+          0.1744,
+          0.0004,
+          0.0002
+        ]
+      },
+      "given": {
+        "t0": [
+          0.064,
+          0.033,
+          0.014,
+          0.021
+        ],
+        "t1": [
+          0.67,
+          0.57,
+          0.35,
+          0.39
+        ],
+        "t2": [
+          0.46,
+          0.38,
+          0.29,
+          0.32
+        ],
+        "t3": [
+          0.026,
+          0.032,
+          0.024,
+          0.019
+        ],
+        "t4": [
+          0.18,
+          0.12,
+          0.075,
+          0.09
+        ],
+        "t5": [
+          0.63,
+          0.57,
+          0.45,
+          0.49
+        ],
+        "t6": [
+          0.32,
+          0.19,
+          0.125,
+          0.15
+        ],
+        "t7": [
+          0.51,
+          0.56,
+          0.61,
+          0.55
+        ],
+        "t8": [
+          0.59,
+          0.54,
+          0.49,
+          0.42
+        ],
+        "t9": [
+          0.075,
+          0.045,
+          0.03,
+          0.036
+        ]
+      },
+      "why": "These forecasts use only supplied evidence available by 2026-12-30. Independent primary-source verification was unavailable under the prohibition on tools and web access. Because the resolution references a broad restriction test without reproducing its complete definition, I interpret it as a materially binding market-access restriction covering the specified semiconductor categories or related reciprocal trade restrictions, subject to the supplied jurisdictional and public-confirmation requirements. The operative regime already encompasses advanced computing, manufacturing equipment, memory, software, technology, specified foreign-produced items, end users and covered activities. The rules dated 2026-11-19 and 2026-12-15 expand destination, worldwide computing and technology coverage with meaningful exceptions. The confirmed 2027-01-01 designer and attestation transitions do not themselves count as new defining events. The guidance dated 2026-12-23 differs from the published temporary-authorization wording, and no missing 2028 attestation threshold is inferred. The separate 2027-02-17 access deadline increases near-term operational exposure. Congressional presentment and reported presidential intentions make early additional tightening likely, although enactment and implementation remain uncertain. Chinese countermeasure warnings, existing suspension expiries and regulatory precedents support reciprocal escalation, while negotiated extensions, commercial dependence and exemptions favor delayed or limited responses. Further worldwide restrictions can accumulate after quiet periods. Subsequent cessation or liberalization preserves previously qualifying events under the cumulative rules. Early reciprocal escalation is associated with greater allied alignment pressure, project delays, domestic substitution, utilization divergence and cross-industry supply interruptions. Cloud disruption and matched licensed-delivery disclosures face particularly demanding public-evidence requirements. Existing Chinese accelerator deployment supports further independent adoption, although sustained customer-level verification remains difficult. International computing investment supports geographic expansion, with commissioning and documented external use limiting qualification. Changing commercial incentives and diplomatic settlements make later US reversals plausible across all four opening states. Worldwide wafer demand, capacity substitution and continued investment make sustained aggregate contraction comparatively unlikely. Conditional probabilities include qualifying activity already completed within the opening thirty days where the endpoint permits it. These associations incorporate subsequent policy changes, recurrence, adaptation and reporting uncertainty without requiring causal attribution."
+    },
+    {
+      "days": {
+        "7": [
+          0.115,
+          0.775,
+          0.012,
+          0.098
+        ],
+        "30": [
+          0.335,
+          0.607,
+          0.014,
+          0.044
+        ],
+        "90": [
+          0.475,
+          0.496,
+          0.011,
+          0.018
+        ],
+        "180": [
+          0.591,
+          0.395,
+          0.006,
+          0.008
+        ],
+        "365": [
+          0.704,
+          0.291,
+          0.002,
+          0.003
+        ],
+        "730": [
+          0.804,
+          0.194,
+          0.001,
+          0.001
+        ],
+        "1096": [
+          0.858,
+          0.141,
+          0.0004,
+          0.0006
+        ]
+      },
+      "given": {
+        "t0": [
+          0.041,
+          0.022,
+          0.011,
+          0.014
+        ],
+        "t1": [
+          0.72,
+          0.63,
+          0.41,
+          0.46
+        ],
+        "t2": [
+          0.34,
+          0.28,
+          0.19,
+          0.22
+        ],
+        "t3": [
+          0.029,
+          0.037,
+          0.018,
+          0.023
+        ],
+        "t4": [
+          0.21,
+          0.15,
+          0.105,
+          0.12
+        ],
+        "t5": [
+          0.69,
+          0.62,
+          0.48,
+          0.54
+        ],
+        "t6": [
+          0.235,
+          0.105,
+          0.058,
+          0.076
+        ],
+        "t7": [
+          0.54,
+          0.61,
+          0.69,
+          0.65
+        ],
+        "t8": [
+          0.61,
+          0.55,
+          0.49,
+          0.38
+        ],
+        "t9": [
+          0.105,
+          0.062,
+          0.038,
+          0.048
+        ]
+      },
+      "why": "I used only the supplied cutoff evidence. Independent primary-source verification was unavailable under the prohibition on tools and web access. The supplied records establish differentiated existing controls, including the effective 2026-11-19 destination and worldwide computing provisions and 2026-12-15 technology restrictions. The confirmed 2027-01-01 designer and attestation transitions are baseline changes. The 2026-12-23 guidance differs from the November rule on temporary authorization timing, and no 2028 attestation threshold is inferred. The separate 2027-02-17 deadline concerns qualifying existing remote access. S.6088 remains contingent despite strong evidence supporting enactment. I interpret the incompletely specified broad test as requiring binding, materially restrictive market-access changes consistent with the supplied resolution rules. High early tightening probabilities reflect the legislative timetable, possible reinstatements and independent worldwide regulatory activity. Chinese warnings and existing countermeasure authorities increase reciprocal escalation risk, while negotiated suspensions, commercial interdependence and selective licensing favor restraint or delay. Reciprocal escalation accumulates even when restrictions subsequently cease. Quiet initial outcomes retain substantial later escalation risk. Conditional endpoint probabilities follow the four day-30 states in listed order and measure association. Strict public documentation requirements substantially reduce expected confirmation of cloud interruptions and matched licensed-delivery shortfalls. Allied equipment alignment is plausible despite European opposition. Data-center delays also face independent financing and infrastructure risks. Chinese domestic accelerator deployments benefit from existing capabilities and substitution incentives, while fabrication utilization remains sensitive to demand and capacity expansion. Concentrated magnet supply creates disproportionate cross-industry disruption risk during reciprocal escalation. International computing investment supports new shared installations despite licensing friction. Commercial pressure and changing policy incentives make later US reversals plausible. Persistent worldwide wafer contraction remains comparatively unlikely because geographic substitution, mature-node demand and expanding computing investment can offset regional losses."
+    }
+  ],
+  "comparisons": {
+    "t0": {
+      "priors": [
+        0.039181,
+        0.027859000000000002
+      ],
+      "conditional": [
+        0.05071551724137931,
+        0.027688146380270486,
+        0.012833333333333334,
+        0.0185748031496063
+      ],
+      "implied": 0.03352,
+      "direct": 0.0485,
+      "gap_pp": -1.498
+    },
+    "t1": {
+      "priors": [
+        0.57472,
+        0.64959
+      ],
+      "conditional": [
+        0.6988793103448275,
+        0.5989737470167064,
+        0.37333333333333335,
+        0.41425196850393703
+      ],
+      "implied": 0.612155,
+      "direct": 0.61,
+      "gap_pp": 0.2155000000000018
+    },
+    "t2": {
+      "priors": [
+        0.39264000000000004,
+        0.2962
+      ],
+      "conditional": [
+        0.3906896551724138,
+        0.3317104216388226,
+        0.2511111111111111,
+        0.2853543307086614
+      ],
+      "implied": 0.34442000000000006,
+      "direct": 0.44,
+      "gap_pp": -9.557999999999995
+    },
+    "t3": {
+      "priors": [
+        0.029275000000000002,
+        0.033438
+      ],
+      "conditional": [
+        0.027732758620689656,
+        0.03441447891805887,
+        0.021666666666666664,
+        0.020385826771653546
+      ],
+      "implied": 0.0313565,
+      "direct": 0.019,
+      "gap_pp": 1.2356500000000004
+    },
+    "t4": {
+      "priors": [
+        0.13122,
+        0.16815
+      ],
+      "conditional": [
+        0.19732758620689653,
+        0.1344868735083532,
+        0.08666666666666666,
+        0.10039370078740156
+      ],
+      "implied": 0.149685,
+      "direct": 0.185,
+      "gap_pp": -3.5314999999999985
+    },
+    "t5": {
+      "priors": [
+        0.57542,
+        0.63797
+      ],
+      "conditional": [
+        0.6646551724137929,
+        0.5941447891805887,
+        0.46166666666666667,
+        0.5073228346456693
+      ],
+      "implied": 0.606695,
+      "direct": 0.545,
+      "gap_pp": 6.169499999999994
+    },
+    "t6": {
+      "priors": [
+        0.21710000000000002,
+        0.146616
+      ],
+      "conditional": [
+        0.2709051724137931,
+        0.1489538583929992,
+        0.09894444444444446,
+        0.12436220472440947
+      ],
+      "implied": 0.18185800000000002,
+      "direct": 0.2575,
+      "gap_pp": -7.564199999999999
+    },
+    "t7": {
+      "priors": [
+        0.5480200000000001,
+        0.58943
+      ],
+      "conditional": [
+        0.5273275862068966,
+        0.5841447891805887,
+        0.6411111111111112,
+        0.5846456692913387
+      ],
+      "implied": 0.568725,
+      "direct": 0.5349999999999999,
+      "gap_pp": 3.3725000000000116
+    },
+    "t8": {
+      "priors": [
+        0.5411900000000001,
+        0.5617800000000001
+      ],
+      "conditional": [
+        0.6015517241379309,
+        0.5448289578361177,
+        0.49000000000000005,
+        0.40614173228346456
+      ],
+      "implied": 0.551485,
+      "direct": 0.6100000000000001,
+      "gap_pp": -5.8515000000000095
+    },
+    "t9": {
+      "priors": [
+        0.051273,
+        0.07545299999999999
+      ],
+      "conditional": [
+        0.09232758620689654,
+        0.053209228321400154,
+        0.03311111111111111,
+        0.04015748031496062
+      ],
+      "implied": 0.063363,
+      "direct": 0.0965,
+      "gap_pp": -3.3137
+    }
+  }
+}
