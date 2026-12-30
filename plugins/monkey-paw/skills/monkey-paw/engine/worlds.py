@@ -7,7 +7,7 @@ from graphlib import TopologicalSorter
 from hashlib import sha256
 
 import numpy as np
-from paw import read, require
+from core import require
 
 NEVER = 32767
 N = 100000
@@ -150,6 +150,14 @@ def set_curve(q, v):
 
 def project(qs, book):
     result = deepcopy(qs)
+    # Published reconciliation scales BOTH complete curves before any projection.
+    for a, b in book["requires"]:
+        x, y = result[a], result[b]
+        if x["p"] > y["p"]:
+            midpoint = (x["p"] + y["p"]) / 2
+            for q in (x, y):
+                require(q["p"] > 0, "Impossible prerequisite needs review")
+                set_curve(q, cdf(q) * midpoint / q["p"])
     for a, b in book["same"]:
         x, y = result[a], result[b]
         require(x["ends"] == y["ends"], "Unaligned equality")
@@ -163,11 +171,7 @@ def project(qs, book):
     for a, b in book["requires"]:
         x, y = result[a], result[b]
         hi = cdf(y)
-        if x["p"] > y["p"]:
-            # Reviewed nested endpoints pool at the midpoint. Raw prices stay visible.
-            pooled = (x["p"] + y["p"]) / 2
-            set_curve(x, np.minimum(cdf(x), pooled))
-            hi[-1] = pooled
+        require(x["p"] <= y["p"] + 1e-10, "Incompatible nested endpoints")
         # A broad event must have resolved by the narrow checkpoint.
         for t, p in zip(x["ends"], cdf(x)):
             if not p:
@@ -205,65 +209,67 @@ def violations(hits, book):
             checks.append((tag, a, b, int(mask.sum())))
     for i, d in book["earliest"].items():
         checks.append(("earliest", i, d, int((hits[i] < d).sum())))
+    for b, parts in book.get("totals", {}).items():
+        for a in parts:
+            checks.append(
+                ("requires", a, b, int(((hits[a] < NEVER) & (hits[b] == NEVER)).sum()))
+            )
     return checks
 
 
-def run(root, prices, links, book, live):
-    """Reproduce strict temporal constraints and retain the raw simulation."""
-    from team import freeze
+def couple(qs, hits, book, stats):
+    """An unconnected terminal aggregate can subsume earlier events without happening early."""
+    active = {r[k] for r in stats if r["uses"] for k in ("source", "target")}
+    index = {k: i for i, k in enumerate(qs)}
+    for b, parts in book.get("totals", {}).items():
+        require(
+            parts and b not in active and len(qs[b]["ends"]) == 1,
+            "Total must be an isolated terminal measure",
+        )
+        must = hits[parts[0]] < NEVER
+        add = must & (hits[b] == NEVER)
+        spare = np.flatnonzero(~must & (hits[b] != NEVER))
+        require(len(spare) >= int(add.sum()), "Incompatible total")
+        hits[b][
+            np.random.default_rng(SEED + index[b]).choice(
+                spare, size=add.sum(), replace=False
+            )
+        ] = NEVER
+        hits[b][add] = qs[b]["end"]
+        for a in parts[1:]:
+            require(a not in active, "Additional subsets must be isolated")
+            move = (hits[a] < NEVER) & (hits[b] == NEVER)
+            pool = np.flatnonzero((hits[a] == NEVER) & (hits[b] < NEVER))
+            require(len(pool) >= int(move.sum()), "Incompatible total")
+            hits[a][
+                np.random.default_rng(SEED + index[a]).choice(
+                    pool, size=move.sum(), replace=False
+                )
+            ] = hits[a][move]
+            hits[a][move] = NEVER
 
-    for tag in ["requires", "excludes", "same"]:
-        require(
-            all(a in prices and b in prices and a != b for a, b in book[tag]),
-            "Invalid constraint",
-        )
-    require(
-        all(
-            i in prices and type(d) is int and d >= 1
-            for i, d in book["earliest"].items()
-        ),
-        "Invalid onset",
-    )
-    if (root / "audit.json").exists():
-        require(
-            read(root / "audit.json")["rules"] == book,
-            "Frozen simulation rules changed",
-        )
-    edges = [e for e in links if e["keep"]]
+
+def calculate(prices, edges, book):
+    raw, initial, _ = simulate(prices, edges, "strict", {})
     revised, edits = project(prices, book)
-    audit = dict(n=N, seed=SEED, edits=edits, rules=book)
-    for mode in ("raw", "reviewed"):
-        target = root / (mode + ".npz")
-        if live and (not target.exists() or not (root / "audit.json").exists()):
-            hits, stats, _ = simulate(
-                prices if mode == "raw" else revised,
-                edges,
-                "strict",
-                {},
-                book=None if mode == "raw" else book,
-            )
-            np.savez_compressed(target, **hits)
-        else:
-            with np.load(target, allow_pickle=False) as data:
-                hits = dict(data)
-            stats = None
-        require(
-            set(hits) == set(prices) and all(x.shape == (N,) for x in hits.values()),
-            "Incomplete simulation",
-        )
-        audit[mode] = dict(
-            checks=violations(hits, book),
-            sha256=sha256(target.read_bytes()).hexdigest(),
-        )
-        if mode == "reviewed":
-            require(
-                not any(row[-1] for row in audit[mode]["checks"]),
-                "Inconsistent reviewed histories",
-            )
-            audit["edges"] = (
-                stats if stats is not None else read(root / "audit.json")["edges"]
-            )
-            require(
-                all(not x["premature"] for x in audit["edges"]), "Premature influence"
-            )
-    return freeze(root / "audit.json", audit)
+    hits, stats, _ = simulate(revised, edges, "strict", {}, book=book)
+    couple(revised, hits, book, stats)
+    for clocks, rows in ((prices, raw), (revised, hits)):
+        for key, q in clocks.items():
+            for day, p in zip(q["ends"], cdf(q)):
+                require(
+                    abs((rows[key] <= day).mean() - p) < 0.5001 / N,
+                    "Clock drift after projection " + key,
+                )
+    audit = dict(
+        n=N,
+        seed=SEED,
+        edits=edits,
+        rules=book,
+        before=violations(raw, book),
+        after=violations(hits, book),
+        edges=stats,
+    )
+    require(not any(x[-1] for x in audit["after"]), "Unresolved consistency violation")
+    require(not any(x["premature"] for x in initial + stats), "Premature influence")
+    return raw, hits, audit

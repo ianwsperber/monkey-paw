@@ -1,0 +1,42 @@
+/* Ian Walker-Sperber's design system, version 1.0.0. Made by scripts/build.mjs: do not edit. */
+:root {
+  --yellow: #ffd60a;
+  --red: #ff4326;
+  --pink: #ff86c8;
+  --green: #1fc866;
+  --sky: #5fd4f5;
+  --blue: #2f7bff;
+  --ink: #0b0b0b;
+  --white: #ffffff;
+  --ground: var(--white);
+  --line: var(--ink);
+  --picked: var(--yellow);
+  --up: var(--green);
+  --down: var(--pink);
+  --focus: var(--blue);
+  --gap-line: 1px;
+  --rule: 7px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-28: 28px;
+  --space-40: 40px;
+  --space-48: 48px;
+  --target: 48px;
+  --nav-column: 200px;
+  --sheet: 1400px;
+  --cell: 44px;
+  --cell-phone: 34px;
+  --square: 0;
+  --round: 50%;
+  --width-condensed: 72%;
+  --width-normal: 100%;
+  --width-wide: 125%;
+  --stroke-drawing: 1.25px;
+  --stroke-picture: 2.5px;
+  --stroke-focus: 3px;
+  --font-sans: Archivo, "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Source Serif 4", Georgia, serif;
+}

@@ -1,193 +1,25 @@
-import argparse
-import csv
-import io
 import json
-import os
 import sys
 import unittest
-from contextlib import redirect_stdout
-from datetime import date
 from pathlib import Path
-from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(
     0,
     str(
         Path(__file__).resolve().parents[1]
-        / "plugins/monkey-paw/skills/monkey-paw/scripts"
+        / "plugins/monkey-paw/skills/monkey-paw/engine"
     ),
 )
-import paw
-import team
+import core as team
 
 
-def fake(provider, model, effort, web, prompt):
-    instruction, raw = prompt.split("\n", 1)
-    data = json.loads(raw)
-    q = dict(test="binary test", kind="by", start=1, end=12, why="driver")
-    f = dict(date="2024-01-01", url="https://example.org", fact="fact", caveat="limit")
-    if "Generate " in instruction:
-        n = int(instruction.split("Generate ")[1].split()[0])
-        r = dict(questions=[q] * n)
-    elif "Verify eight" in instruction:
-        r = dict(facts=[f] * 8)
-    elif "Investigate this direction" in instruction:
-        r = dict(facts=[f], analysis="finding", questions=[q])
-    elif "nominate" in instruction:
-        r = dict(pivots=["test"])
-    elif "mechanism and endpoint" in instruction:
-        r = dict(pairs=[dict(cause="a", effect="b", mechanism="c", falsifier="d")])
-    elif "Blind review" in instruction:
-        r = dict(reviews={k: "reason" for k in data["candidates"]})
-    elif "direct influences" in instruction:
-        r = dict(
-            edges=[]
-            if "missing causal" in instruction
-            else [["new-0", "new-1", 1, 2, "mechanism"]]
-        )
-    elif "Audit nesting" in instruction:
-        r = dict(findings=[], limits="limits")
-    elif "checkpoint states" in instruction:
-        r = dict(weights={"yes": 0.5, "no": 0.5}, why="why")
-    elif "rate every" in instruction:
-        r = dict(ratings=dict.fromkeys(data, "usable"))
-    elif "estimate every ID" in instruction:
-        r = dict(
-            answers={
-                k: dict(yes=0.35, base=0.15, first=None, why="why")
-                for k in data["tests"]
-            }
-        )
-    elif "EACH checkpoint" in instruction:
-        r = dict(given={k: [0.4, 0.2] for k in data["tests"]})
-    elif "each signal" in instruction:
-        r = dict(signals={"new-0": {"new-1": dict(ratio=2, why="why")}})
-    elif "judge each" in instruction:
-        r = dict(votes=dict.fromkeys(data["pairs"], "+"))
-    elif "challenge completeness" in instruction:
-        r = dict(gaps=["gap"], assessment="test")
-    else:
-        raise AssertionError(instruction)
-    return dict(models=[model], reportedEffort=effort, reply=r)
-
-
-class Panel(unittest.TestCase):
-    def setUp(self):
-        temp = TemporaryDirectory()
-        self.addCleanup(temp.cleanup)
-        wd = os.getcwd()
-        os.chdir(temp.name)
-        self.addCleanup(os.chdir, wd)
-        self.args = dict(
-            event="premise",
-            as_of=date(2024, 1, 1),
-            start=date(2024, 1, 2),
-            end=None,
-            months=1,
-            focus=["secret focus"],
-            alternative="secret contrast",
-            provider="codex",
-            model="host",
-            effort="high",
-            collaborator=None,
-            collaborator_model=None,
-        )
-
-    def create(self):
-        output = io.StringIO()
-        with redirect_stdout(output):
-            paw.new(argparse.Namespace(**self.args))
-        return Path(output.getvalue().strip())
-
-    def test_default(self):
-        p = self.create()
-        s = paw.read(p / "study.json")
-        self.assertEqual(s["team"], [["codex", "host"]] * 2)
-        self.args.update(provider="claude", model="m", effort="medium")
-        s = paw.read(self.create() / "study.json")
-        self.assertEqual(s["team"], [["claude", "m"]] * 2)
-        self.assertEqual(s["effort"], "medium")
-        self.args.update(collaborator="codex", collaborator_model="c")
-        self.assertEqual(
-            paw.read(self.create() / "study.json")["team"],
-            [["claude", "m"], ["codex", "c"]],
-        )
-
-    @patch("team.shutil.which", return_value=True)
-    @patch("workers.invoke", side_effect=fake)
-    def test_full(self, invoke, _):
-        p = self.create()
-        t = team.Team(p, True)
-        t.run("discover")
-        self.assertEqual(len(t.inventory), 78)
-        for name in ("open", "audit", "free", "soft", "surprise", "pivots"):
-            for seat in team.SEATS:
-                spec = paw.read(p / "calls" / f"{name}-{seat}.json")["spec"]
-                self.assertNotIn("secret", spec["prompt"])
-                self.assertEqual((spec["provider"], spec["effort"]), ("codex", "high"))
-        paw.write(p / "plan.json", dict(day=2, states=["yes", "no"]))
-        t.run("branches")
-        q = dict(test="signal", kind="at", start=1, end=1, why="why")
-        paw.write(
-            p / "contract.json",
-            dict(
-                screen=dict.fromkeys(t.pairs, "rationale"),
-                added=[q, dict(q, test="target", start=20, end=20)],
-                signals=["new-0"],
-                targets=["new-1"],
-            ),
-        )
-        paw.write(
-            p / "rules.json", dict(requires=[], excludes=[], same=[], earliest={})
-        )
-        t.run("review")
-        count = invoke.call_count
-        ledger = paw.read(p / "draft.json")
-        ledger.update(
-            passes=dict.fromkeys(ledger["passes"], "summary"), limitations="limitations"
-        )
-        for row in ledger["outcomes"]:
-            row["sources"] = ["f0"]
-        (p / "ledger.json").write_text(json.dumps(ledger))
-        (p / "report.md").write_text("test")
-        paw.write(
-            p / "resolution.json",
-            dict(
-                a=["addressed"],
-                b=["addressed"],
-                recursion="a",
-                signals="b",
-                disagreements="c",
-                open_gain="d",
-                focused_gain="e",
-                limitations="f",
-            ),
-        )
-        paw.check(p)
-        self.assertEqual(invoke.call_count, count)
-        with (p / "probabilities.csv").open() as f:
-            rows = list(csv.DictReader(f))
-        self.assertEqual(len(rows), 80)
-        self.assertEqual(
-            float(next(r for r in rows if r["test"] == "target")["gap_pp"]), -5
-        )
-        self.assertGreater(paw.read(p / "audit.json")["edges"][0]["uses"], 0)
-        (p / "calls/open-b.json").write_bytes((p / "calls/open-a.json").read_bytes())
-        with self.assertRaisesRegex(ValueError, "Invalid record"):
-            paw.check(p)
-
-    @patch("team.shutil.which", return_value=None)
-    @patch("workers.invoke")
-    def test_no_silent_fallback(self, invoke, _):
-        with self.assertRaisesRegex(ValueError, "Need codex"):
-            team.Team(self.create(), True)
-        invoke.assert_not_called()
-
-    @patch("team.shutil.which", return_value=True)
+class Isolation(unittest.TestCase):
+    @patch("workers.shutil.which", return_value=True)
     @patch("workers.subprocess.run")
     def test_isolated_worker_processes(self, runner, _):
         from subprocess import CompletedProcess
+
         import workers
 
         seen = []

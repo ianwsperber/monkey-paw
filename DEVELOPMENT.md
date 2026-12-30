@@ -1,13 +1,13 @@
 # Developing Monkey Paw
 
-The portable workflow lives in [SKILL.md](plugins/monkey-paw/skills/monkey-paw/SKILL.md). Edit it once. The repository entry points and both plugin manifests use that directory. Research prompts should stay case independent. Run the Python commands from the repository root with Python 3.9 or later. Install NumPy in your Python environment for simulation and the end-to-end test. Live research also needs the selected provider CLI and credentials. Tests use synthetic responses and spend no provider usage.
+The executable protocol lives in [engine](plugins/monkey-paw/skills/monkey-paw/engine). Keep [SKILL.md](plugins/monkey-paw/skills/monkey-paw/SKILL.md) a thin launcher. The repository entry points and both plugin manifests use that directory. Research prompts should stay case independent. Run the Python commands from the repository root with Python 3.9 or later. Install NumPy in your Python environment for simulation and the end-to-end test. Live research also needs the selected provider CLI and credentials. Tests use frozen numerical snapshots and synthetic worker responses and spend no provider usage.
 
 ## Run a local study
 
-Ask your assistant to launch the full team with the skill. To test workspace creation yourself, substitute your active model ID and provider in the command below. This example uses a hypothetical event. Adjust the cutoff to a date for which evidence is available.
+Ask your assistant to launch the full team with the skill. To launch a live study yourself, substitute your active model ID and provider in the command below. This example uses a hypothetical event. Adjust the cutoff to a date for which evidence is available.
 
 ```sh
-python3 plugins/monkey-paw/skills/monkey-paw/scripts/paw.py new \
+python3 plugins/monkey-paw/skills/monkey-paw/engine/paw.py run --live \
   --provider codex --model MODEL_ID \
   --event "A major shipping route closes for 30 days" \
   --as-of 2026-12-30 --start 2027-01-01 --months 12 \
@@ -15,15 +15,20 @@ python3 plugins/monkey-paw/skills/monkey-paw/scripts/paw.py new \
   --alternative "The route stays open under otherwise identical conditions"
 ```
 
-Each invocation prints a unique path under `studies/`. A second invocation starts over. To resume a particular run, give your assistant its exact path and say to resume. Keep the original study definition intact. Workspace creation alone does no research. The lead runs all four stages with team.py in the skill scripts directory. Only --live dispatches missing calls. The default panel consists of two isolated sessions per task on the current provider at high effort. The sessions can share model biases. Record a second provider only with explicit permission. No solo execution path exists.
+The command makes real provider calls. Read [the runner guide](plugins/monkey-paw/skills/monkey-paw/RUNNER.md) for recovery, offline replay, outputs and opt-in matched comparisons. An existing 0.2 study needs the 0.2 runner.
 
-Follow the launch, handoff, review and delivery instructions in the [format guide](plugins/monkey-paw/skills/monkey-paw/FORMAT.md). Substitute the actual directory for RUN below.
+## Changing the method
 
-```sh
-python3 plugins/monkey-paw/skills/monkey-paw/scripts/paw.py check studies/RUN
-```
+1. `discovery.py` runs two independent open, systematic, unrestricted and milestone searches per study, preserving 2 × (10 + 12 + 10 + 6) tests. Each requested focus gets two additional investigations. Blind nominations and unrestricted surprises only receive the core evidence. A separate verifier records a decision on every source. The panel planner replaces the original manual choice of event definitions and ten comparison endpoints.
+2. `core.py` separates logarithmic discovery reminders from mandatory decision checks and first-occurrence intervals. One year uses days 7, 30, 90, 180 and 365. Later annual checkpoints double until the horizon. The two cumulative paths must be nested and monotone. The four-state branch condition is day 30 or earlier for a short study.
+3. `forecast.py` elicits both independent panels, ten endpoints across all four states, direct estimates, five signals against twelve targets and conditional estimates for later exploratory tests. Pool joint probability mass before conditioning.
+4. `review.py` anonymizes tests, calculates quality and duplicate groups, reviews directed proposals and repeats the search on disconnected nodes. Every proposed logical constraint gets a recorded decision. `worlds.py` applies strict lag rules, proportional curve reconciliation and explicit terminal implications in 100,000 raw and reviewed histories.
+5. `paw.py` schedules the challenge and reruns affected pricing, reviews and simulations for new tests. One challenge round cannot certify completeness. `deliver.py` writes the register, coverage, report, explorer and manifest. The explorer includes design system 1.0.0 CSS from the tagged distribution in `engine/view/`.
+6. `team.py` shares validation across live collection, recovery and replay. Change the protocol version when breaking compatibility. Keep the release available to replay existing studies. Tests exercise malformed packets, missing work, changed records, blinded prompts, a matched arm and an end-to-end synthetic study.
 
-Review every gap between the independently estimated probability and the one implied by the worlds. Check whether the branch event is actually earlier, whether the conditional estimates describe the same endpoint and whether the most consequential risks were covered. The report should account for remaining discrepancies.
+## Numerical regression
+
+`tests/test_cuba.py` checks the original, matched and fresh runs using the numerical fixture in `tests/cuba.json`. Each expected digest comes from an archived outcome array. It compares all 76 reviewed arrays per study, link uses, conditional cells and signal updates. This tests the computations given frozen inputs. New model judgments can differ. The optional maintainer tool `tools/cuba_fixture.py` needs the original local archives. Running the tests needs no private material. Never derive expected hashes from the current simulator.
 
 ## Benchmark locally
 
@@ -36,7 +41,7 @@ python3 benchmarks/score.py --predictions local/candidate.json
 python3 benchmarks/score.py --bank local/my-panel --predictions local/my-panel/candidate.json
 ```
 
-The first command compares a candidate on the published bank. The second evaluates a custom set of historical studies. For a study created by the helper, map the direct forecasts in the ledger to the exact registered tests before resolution. Only use matching definitions and dates. Local folders and generated studies are ignored by Git. Ignore rules do not provide encryption or restrict access by tools. Keep sensitive data outside any shared checkout.
+The first command compares a candidate on the published bank. The second evaluates a custom set of historical studies. For a new study, map the direct forecasts in forecasts.csv to the exact registered tests before resolution. Only use matching definitions and dates. Local folders and generated studies are ignored by Git. Ignore rules do not provide encryption or restrict access by tools. Keep sensitive data outside any shared checkout.
 
 ## Verify and package
 

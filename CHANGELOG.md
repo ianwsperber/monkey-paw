@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.0 · Executable research protocol · 2026-12-30
+
+- Bundle the entire workflow behind one live command, with recovery, offline replay and a separate matched comparison command. Finish older studies with their original version.
+- Restore a separate panel of defining decisions, nested cumulative checkpoints, ten endpoints, five signals and branch forecasts. Add intermediate dates and remaining risk after quiet intervals.
+- Enforce blinded structured reviews, nomination dispositions, a targeted second search for missing links and explicit logical constraints. Price and simulate additions from the final challenge.
+- Restore proportional adjustments and terminal coupling. Regression tests compare the reviewed worlds with all three archived Cuba runs.
+- Generate a local interactive explorer, report, individual estimates, dated resolution register, coverage audit and file manifest.
+
 ## 0.2.0 · Full research team · 2026-12-30
 
 - Require the full research team. Both independent panels default to the current provider at high effort. Additional providers are opt-in.

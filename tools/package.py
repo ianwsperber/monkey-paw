@@ -10,13 +10,22 @@ PLUGIN = ROOT / "plugins/monkey-paw"
 SKILL = PLUGIN / "skills/monkey-paw"
 FILES = [
     "SKILL.md",
-    "FORMAT.md",
+    "RUNNER.md",
     "agents/openai.yaml",
-    "scripts/paw.py",
-    "scripts/team.py",
-    "scripts/worlds.py",
-    "scripts/workers.py",
-    "scripts/domains.json",
+    "engine/paw.py",
+    "engine/team.py",
+    "engine/forecast.py",
+    "engine/review.py",
+    "engine/discovery.py",
+    "engine/core.py",
+    "engine/deliver.py",
+    "engine/view/index.html",
+    "engine/view/view.js",
+    "engine/view/tokens.css",
+    "engine/view/components.css",
+    "engine/worlds.py",
+    "engine/workers.py",
+    "engine/domains.json",
 ]
 
 

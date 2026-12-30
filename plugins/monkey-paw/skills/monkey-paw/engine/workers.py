@@ -8,7 +8,7 @@ import tempfile
 import time
 from pathlib import Path
 
-from paw import require
+from core import require
 
 
 def invoke(provider, model, effort, web, prompt):

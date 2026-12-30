@@ -8,7 +8,7 @@ Give your AI assistant an event and a time horizon. Monkey Paw launches a team o
 
 ## Start a study without cloning
 
-Use a host that can run isolated sessions through the authenticated Codex or Claude CLI, with web access for evidence, Python 3.9+ and NumPy. **A full study uses many model calls.** Both panels use the current provider and model at high effort by default. Ask for another effort level if desired. A second provider requires your explicit request or approval. The researcher must stop and explain if it cannot launch the whole team.
+Use a host that can run isolated sessions through the authenticated Codex or Claude CLI, with web access for evidence, Python 3.9+ and NumPy on macOS or Linux. **A full study uses many model calls.** Both panels use the current provider and model at high effort by default. Ask for another effort level if desired. A second provider requires your explicit request or approval. The researcher must stop and explain if it cannot launch the whole team.
 
 **Claude Code.** Install from this repository's marketplace.
 
@@ -36,7 +36,9 @@ If you already have a checkout, open it in Codex or Claude Code and ask for a st
 
 Each request starts fresh by default, even if someone previously studied the topic. Ask explicitly to review, extend or compare an existing report. A longer horizon alone never selects a previous run.
 
-The assistant leads the investigation. The launcher runs independent web evidence, open discovery, domain, focused, gap, milestone and pivotal nomination tasks. It sends each worker its own packet through the chosen provider. Two independent panels estimate the direct and conditional forecasts. The lead evaluates disagreements, quality and timing, inspects 100,000 simulated worlds and resolves fresh challenges. The final check replays the required worker records locally.
+One command runs the full study. The engine preserves 76 exploratory questions before adding focus, branch and challenge findings. A separate panel tracks defining decisions and outcomes at widening intervals. For a year it checks days 7, 30, 90, 180 and 365. See what remains likely after a quiet month, compare the two forecasters, and filter 100,000 simulated histories by event and date.
+
+Open the generated **index.html** locally. The accompanying report, dated resolution register, estimates, reviews and timing checks stay together. The same engine can [resume a study and verify it offline](plugins/monkey-paw/skills/monkey-paw/RUNNER.md) using recorded calls. Completing missing calls requires provider access.
 
 Study contents and prompts are sent to the selected provider. Evidence workers can search the web. Local results include prompts, replies and estimates. Your provider's usage limits, costs and privacy terms apply. The package does not publish results.
 

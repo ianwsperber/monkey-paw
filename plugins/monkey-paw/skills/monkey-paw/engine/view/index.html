@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Monkey Paw · Forecast</title>
+<style>
+/*STYLE*/
+body{margin:0}button,select,input{min-height:48px;font:inherit;background:white;color:var(--ink);border:1px solid var(--ink);border-radius:0;padding:10px;max-width:100%}button,select{cursor:pointer}
+.iws-page [hidden]{display:none}select,input[type=search]{flex:1;min-width:130px}.controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.iws-page .iws-tile{gap:16px;overflow-wrap:anywhere}.iws-table :is(td,th):first-child{width:47%;padding-right:24px}.iws-table button{text-align:left;padding:8px 4px;border:none}
+.chart{display:flex;flex-direction:column;gap:14px}.chart div{display:grid;grid-template-columns:76px 1fr 65px;align-items:center;gap:10px;font-weight:700;font-variant-numeric:tabular-nums}
+.chart span{height:26px;border:1px solid;background:white}.chart i{display:block;background:var(--green);height:100%;border-right:1px solid}
+#states button{border:0;min-width:0;display:flex;gap:10px;text-align:left;flex-direction:column}
+#states button[aria-pressed=true]{background:var(--picked)}
+#states b{font-size:36px}.iws-page details summary{cursor:pointer;line-height:1.5;padding:12px 0;font-weight:bold}#detail{white-space:pre-line;max-width:85ch;line-height:1.45}
+</style>
+<body class="iws-page" data-main="yellow" data-width="normal">
+<main class="iws-sheet" id="top">
+<nav class="iws-bar" aria-label="Forecast"><a class="iws-project" href="#top">Monkey Paw</a><a href="#paths">Decisions</a><a href="#signals">Early signals</a><a href="#worlds">Simulated worlds</a></nav>
+<header class="iws-row"><div class="iws-tile iws-hero"><h1>How might the next decision change the outcome?</h1><p class="iws-lede" id="event"></p></div>
+<div class="iws-tile iws-main"><h2>By each checkpoint</h2><p class="iws-body" id="broad"></p><div class="chart" id="chart"></div><span>Green shows the cumulative chance by each day.</span></div></header>
+<section id="paths" class="iws-row iws-new"><div class="iws-tile"><h2 class="iws-section">Defining decisions</h2></div><div class="iws-tile"><p class="iws-lede" id="resolution"></p><label>Inspect probabilities through <select id="when"></select></label></div></section>
+<div class="iws-row"><div class="iws-tile"><div id="history"></div><p class="iws-body" id="later"></p></div></div>
+<div class="iws-row"><div class="iws-tile"><h2 id="anchor"></h2><p class="iws-body">Choose a state to compare its consequences with the full forecast. Each observation selects the first applicable state.</p></div></div>
+<div class="iws-four" id="states"></div>
+<div class="iws-row"><div class="iws-tile" id="outcomes"></div></div>
+<section class="iws-row iws-new" id="signals"><div class="iws-tile"><h2 class="iws-section">Early signals</h2><select id="signal" aria-label="Signal"></select><p class="iws-lede" id="signalname"></p><div id="updates"></div></div></section>
+<section class="iws-row iws-new" id="worlds"><div class="iws-tile"><h2 class="iws-section">Simulated worlds</h2><p class="iws-lede">Select a result below to inspect its timing and links. Filter by any combination of observations. These are associations within the simulation. The panel above estimates probabilities separately.</p><p id="comparison"></p>
+<div class="controls"><select id="mode" aria-label="Simulation"><option value="1">Reviewed</option><option value="0">Raw</option></select><input type="search" id="search" placeholder="Find a forecast" aria-label="Find a forecast"><label><input type="checkbox" id="pivots"> Pivotal only</label><button id="clear">Clear all filters</button></div>
+<div id="filters" class="controls"></div><strong id="count" role="status">Reading worlds…</strong>
+<div id="selection" hidden><p id="detail"></p><div class="controls"><select id="deadline" aria-label="Observation date"></select><button id="yes">Keep yes</button><button id="no">Keep no</button></div></div>
+<div id="results"></div></div></section></main>
+<script>const D=/*DATA*/;
+/*CODE*/</script></body></html>
