@@ -68,8 +68,8 @@ class Audit(unittest.TestCase):
 
     def test_frozen(self):
         with TemporaryDirectory() as tmp:
-            from contextlib import redirect_stdout
             import io
+            from contextlib import redirect_stdout
 
             with redirect_stdout(io.StringIO()):
                 ev.run(Path(tmp))
@@ -81,3 +81,118 @@ class Audit(unittest.TestCase):
                     )
                 else:
                     self.assertEqual(p.read_text(), (Path(tmp) / p.name).read_text())
+
+
+class Register(unittest.TestCase):
+    def example(self):
+        return dict(
+            test="Will a milestone occur?",
+            kind="by",
+            start=1,
+            end=30,
+            group="outcome",
+            p=0.3,
+            alternative=0.5,
+            change_pp=-20,
+            shared_pp=-12,
+            prior=0.1,
+            revision_pp=20,
+            revision_bits=0.15,
+            usable=True,
+            pivotal=False,
+            comparison="comparable",
+            opposite=False,
+            lists=36,
+            either=0,
+            family="test",
+            timing=dict(days=2, low=-4, high=6),
+        )
+
+    def test_measures_are_separate(self):
+        import register as reg
+
+        r = self.example()
+        card = reg.card(r)
+        self.assertEqual(card["effect"]["change"], -20)
+        self.assertEqual(card["research_revision_pp"], 20)
+        self.assertEqual(card["overlooked_on_all_lists"], 36)
+        self.assertIn("timing_direction_unresolved", card["warnings"])
+        self.assertNotIn("effect", reg.card(dict(r, comparison="definition")))
+        self.assertNotIn("waiting", reg.card(dict(r, usable=False)))
+        m = dict(
+            scenario=11,
+            alternative=8,
+            change=3,
+            unit="years",
+            estimates=[
+                dict(scenario=[15], alternative=[7]),
+                dict(scenario=[7], alternative=[9]),
+            ],
+        )
+        self.assertEqual(reg.quantity(m, True)["status"], "opposite_effects")
+        self.assertNotIn("change", reg.quantity(m, False))
+        self.assertEqual(
+            reg.cohorts({"a": r, "b": dict(r, either=1, revision_pp=25)})["revision"],
+            ["b"],
+        )
+
+    def test_prospective(self):
+        from datetime import date
+
+        import register as reg
+
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            dest = root / "register"
+            ev.write(
+                root / "effects.json",
+                {
+                    "x": self.example(),
+                    "z": dict(
+                        self.example(), prior=0.3, revision_pp=0, revision_bits=0
+                    ),
+                },
+            )
+            ev.write(root / "magnitudes.json", {"focus": {}, "measures": {}})
+            ev.write(
+                root / "study.json",
+                dict(
+                    id="abc",
+                    protocol="full-0.4",
+                    start="2027-01-01",
+                    event="Scenario",
+                    alternative="Alternative",
+                ),
+            )
+            ev.write(
+                root / "complete.json",
+                dict(
+                    study="abc",
+                    files={p.name: reg.digest(p) for p in root.glob("*.json")},
+                ),
+            )
+            reg.freeze(root, dest)
+            with self.assertRaises(ValueError):
+                reg.freeze(root, dest)
+            blind = dest / "blind.csv"
+            filled = root / "rulings.csv"
+            rows = reg.read_csv(blind)
+            self.assertNotIn("prior", rows[0])
+            report = reg.score(root, dest, blind, date(2027, 1, 31))
+            self.assertIsNone(report["all"]["hit_rate"])
+            for row in rows:
+                row.update(outcome="1", reason="Observed", source="A")
+            ev.table(filled, rows)
+            with self.assertRaises(ValueError):
+                reg.score(root, dest, filled, date(2027, 1, 29))
+            report = reg.score(root, dest, filled, date(2027, 1, 30))
+            self.assertEqual(report["all"]["hit_rate"], 1)
+            self.assertEqual(report["all"]["unchanged"], 1)
+            self.assertAlmostEqual(report["all"]["informed_brier"], 0.49)
+            rows[0]["test"] += " changed"
+            ev.table(filled, rows)
+            with self.assertRaises(ValueError):
+                reg.score(root, dest, filled, date(2027, 1, 30))
+            (root / "effects.json").write_text("{}")
+            with self.assertRaises(ValueError):
+                reg.score(root, dest, blind, date(2027, 1, 30))

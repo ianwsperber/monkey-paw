@@ -159,10 +159,14 @@ def outcomes(rows):
         low_prior_yes=sum(r["y"] for r in positive if r["direct"] < 0.5),
         up_prior=avg(r["direct"] for r in positive),
         up_informed=avg(r["informed"] for r in positive),
-        hit_rate=(yes + no) / len(known) if known else None,
+        hit_rate=(yes + no) / (len(positive) + len(negative))
+        if positive or negative
+        else None,
     )
     for arm in ["direct", "informed"]:
-        res[arm + "_direction"] = avg(orient(r[arm], r["revision"]) for r in known)
+        res[arm + "_direction"] = avg(
+            orient(r[arm], r["revision"]) for r in known if r["revision"]
+        )
         for i, loss in enumerate(["brier", "log"]):
             res[arm + "_" + loss] = avg(score(r[arm], r["y"])[i] for r in known)
     return res

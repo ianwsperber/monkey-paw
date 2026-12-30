@@ -48,3 +48,22 @@ This tests **revisions** and **recall**. No single observed history supplies the
 ## Reproduce
 
 Run `python3 -B benchmarks/surprise/evaluate.py` from the repository root. It uses the public fixtures only. The [builder](../../tools/historical_inputs.py) is for maintainers with the original local archive and frozen coding records. Log loss clips at .001 and .999. Ties to 12 decimal places use test ID. Family weighting divides an event equally over groups and a group equally over resolved members. Sensitivity bounds keep the fitted weights fixed. Null outcomes remain in the selections.
+
+## Freeze an actual v0.4 forecast
+
+After the engine's offline check, run the first command below. Publish the register in version control before resolving any questions. Retain the exact effects.json alongside it. A separate adjudicator gets the premise, observation dates and a copy of blind.csv with no prices or ranks. They should preserve the questions and fill only outcome (0, 1 or blank), source and reason. Leave unresolved items blank and document the limitation. Use the second command with the last **fully elapsed** day. The scorer requires dated windows to have closed even for apparent early successes.
+
+```sh
+python3 benchmarks/surprise/register.py STUDY local/register
+python3 benchmarks/surprise/register.py STUDY local/register --rulings local/filled.csv --through YYYY-MM-DD
+```
+
+The register covers the exploratory tests in both versions' forecasts.csv. It excludes the separate decision panel, signals and branch-implied endpoint forecasts. Each ranking in lock.json covers the full eligible list with one test per engine family. Top three and top ten are fixed views, never quotas on discovery. Engine families can miss duplicates across batches. The revision ranking uses absolute percentage points with ties broken by ID. Divergence is a sensitivity check. The overlooked-effect ranking requires both reviewers to miss all lists and both seats to agree on the effect direction. Order those by the smaller absolute shift. The effect ranking takes absolute differences regardless of agreement. Rulings score the opening probabilities against the prompted priors. Direction always refers to the revision, even in effect-selected subsets. Ties contribute to proper scores but have no direction.
+
+For downstream readers, summary.json separates three ideas.
+
+- **Effect** shows the alternative, the scenario and one signed difference in percentage points or the original measurement unit. Unsupported comparisons have no headline difference. An opposite-sign warning preserves disagreement.
+- **Waiting** shows the difference in expected time through the deadline, including failures to arrive. The range allows all dates within each time bin. It measures date ambiguity only. A positive value means longer under the scenario. If the range crosses zero, avoid directional claims.
+- **Why inspect this** shows whether neither reviewer saw the lead on any unaided list, and how far research moved the prompted prior in percentage points. Neither increases the forecast automatically.
+
+The full study retains distributions, citations, panel disagreement, attainment, timing among successes, decomposition, bounds and sensitivity rankings. The compact export changes no probability or user interface.

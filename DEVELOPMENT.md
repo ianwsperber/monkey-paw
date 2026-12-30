@@ -60,3 +60,16 @@ python3 benchmarks/preview_effects.py
 The build creates two small ZIP files in `dist/` from an explicit allowlist. Inspect the files before sharing. The skill ZIP has a single `monkey-paw/` folder. The [portable plugin](https://developers.openai.com/plugins/build/plugins) ZIP contains a root manifest and the same skill under `skills/`. Both include the MIT license. The repository also has a [Claude Code marketplace](https://code.claude.com/docs/en/plugin-marketplaces) and a Codex marketplace. Neither needs a hosted server. With Claude Code installed, run `claude plugin validate . --strict` and `claude plugin validate plugins/monkey-paw --strict`.
 
 When releasing, update both manifest versions together, rebuild from a clean checkout, check the filenames and attach both ZIPs and the illustrative HTML preview to the GitHub release. Publishing to a third-party directory is a separate step. Never include local studies, tool sessions or provider credentials in a release. Keep examples opt-in and separate from the research instructions.
+
+### Score surprises and compare versions
+
+See [the retrospective tests and prospective register](benchmarks/surprise/README.md). After checking a full 0.4 run with its own engine, `python3 benchmarks/surprise/register.py STUDY local/register` exports a compact summary, blind ruling template and frozen rankings. The software can score a copy of the register after deadlines pass. Hold the evidence cutoff fixed when comparing procedures.
+
+For an independent 0.3 vs 0.4 comparison, first check each completed study with its pinned engine. Then run the following commands. The first sends anonymized wording and dates to the same provider team, including the opening and cutoff. The second replays the matching records offline.
+
+```sh
+python3 tools/compare_studies.py EARLIER LATER local/review local/comparison --live
+python3 tools/compare_studies.py EARLIER LATER local/review local/comparison
+```
+
+The tool checks the premise, focus, dates, alternative, effort and model. It compares exploratory tests with the same clock, including the exact start, end and kind. It first accepts unique literal matches after case, whitespace and terminal punctuation normalization. For the remainder two isolated reviewers see every candidate with a compatible clock, in opposite orders. Keep a pair only if both return that single match and neither suggests the target for any other query. Check the wording and preserve the rejected votes. Report any differences in study scope separately from probability differences on comparable items. This procedure cannot isolate the effect of a code change from sampling variation.
