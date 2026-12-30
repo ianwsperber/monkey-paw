@@ -28,11 +28,32 @@ def price_test(r, tests, facts):
             and set(v["sources"]) <= facts.keys(),
             "Supply actual evidence IDs",
         )
-        if v["first"] is not None:
+        require(
+            v["comparison"] in ("comparable", "definition", "check"),
+            "Classify the comparison",
+        )
+        require(
+            v.get("timing_limit") is None or isinstance(v["timing_limit"], str),
+            "Use text or null for timing_limit",
+        )
+        for field, prob in (("first", "yes"), ("base_first", "base")):
+            weights = v[field]
+            if isinstance(weights, dict):
+                # A sparse map is easier to transcribe correctly on long horizons.
+                allowed = {str(day) for day in tests[i]["ends"]}
+                require(weights.keys() <= allowed, "Unknown interval end for " + i)
+                weights = [weights.get(str(day), 0) for day in tests[i]["ends"]]
+            if weights is None:
+                if tests[i]["ends"] and v[prob] > 0:
+                    words(v["timing_limit"])
+                continue
             require(
-                len(v["first"]) == len(tests[i]["ends"])
-                and math.isclose(sum(map(probability, v["first"])), 1, abs_tol=1e-6),
-                "First occurrence weights must sum to one",
+                isinstance(weights, list)
+                and len(weights) == len(tests[i]["ends"])
+                and all(type(x) in (int, float) and 0 <= x <= 1e9 for x in weights)
+                and sum(weights) > 0
+                and v[prob] > 0,
+                f"Expected {len(tests[i]['ends'])} nonnegative weights with positive sum for {i} {field}, or null for inapplicable timing",
             )
 
 
@@ -49,7 +70,7 @@ def direct(t, items, bg, prefix, partition=None):
             )
             for i, k in b.items()
         }
-        task = 'Estimate every exact binary test under the opening (yes) and alternative (base) on identical dates. Use fractions in [0,1]. Compare literally without forcing movement. Discuss base rates, drivers, evidence limitations and uncertainty. Include at least one relevant fact ID per test. For observable by-tests, first is a list of fractions summing to one over successive intervals ending at ends, conditional on eventual yes. Zero before feasible dates. Use null when timing is unclear, only known at deadline, zero yes, or ends empty. Return {"answers":{"x0":{"yes":0.5,"base":0.4,"first":null,"sources":["f0"],"why":"specific reasoning"}}}.'
+        task = 'Estimate every exact binary test under the opening (yes) and alternative (base) on identical dates. Use fractions in [0,1]. Compare literally without forcing movement. Discuss base rates, drivers, evidence limitations and uncertainty. Include at least one relevant fact ID per test. Classify comparison as comparable for the identical observable, definition if either premise itself logically settles it, check if wording or scope prevents fair comparison. For cumulative by-tests give first for the opening AND base_first for the alternative. For each supply nonnegative weights on successive intervals ending at ends, CONDITIONAL on yes. Prefer an object keyed by interval end day (omit zero entries), or give an array in exact ends order. The engine normalizes them. Zero before feasible dates. Use null for an empty grid or zero probability. When actual timing cannot be estimated give null and explain in timing_limit. Preserve possible acceleration and reversal. Return {"answers":{"x0":{"yes":0.5,"base":0.4,"first":{"1":2,"7":4},"base_first":{"7":6},"timing_limit":null,"comparison":"comparable","sources":["f0"],"why":"specific reasoning"}}}.'
         for seat in range(2):
             jobs.append(
                 (
@@ -68,7 +89,7 @@ def direct(t, items, bg, prefix, partition=None):
             def check(r):
                 exact(r["given"], future)
                 for v in r["given"].values():
-                    require(len(v) == 4, "Need all four states")
+                    require(isinstance(v, list) and len(v) == 4, "Need all four states")
                     for x in v:
                         probability(x)
 
@@ -98,7 +119,16 @@ def direct(t, items, bg, prefix, partition=None):
         if partition and any(items[k]["end"] > t.day for k in b.values()):
             panels = [next(answers)["given"] for _ in range(2)]
         for i, k in b.items():
-            result = combine([r[i] for r in rows], items[k])
+            normalized = []
+            for r in rows:
+                v = dict(r[i])
+                for field in ("first", "base_first"):
+                    if isinstance(v[field], dict):
+                        v[field] = [
+                            v[field].get(str(day), 0) for day in cuts(items[k]["end"])
+                        ]
+                normalized.append(v)
+            result = combine(normalized, items[k])
             if partition and items[k]["end"] > t.day:
                 result["given_by_seat"] = [p[i] for p in panels]
                 _, result["given"] = pool_paths(
@@ -118,14 +148,19 @@ def path_check(r, days, target_ids):
     for day in days:
         v = r["days"][str(day)]
         require(
-            len(v) == 4 and math.isclose(sum(map(probability, v)), 1, abs_tol=1e-8),
+            isinstance(v, list)
+            and len(v) == 4
+            and math.isclose(sum(map(probability, v)), 1, abs_tol=1e-8)
+            and sum(v[:2]) <= 1,
             "Four probabilities must sum to one",
         )
         require(
-            v[0] + 1e-10 >= narrow and sum(v[:2]) + 1e-10 >= broad,
+            v[0] + 1e-12 >= narrow and sum(v[:2]) + 1e-12 >= broad,
             "Cumulative probabilities cannot decrease",
         )
         narrow, broad = v[0], sum(v[:2])
+    if target_ids:
+        path_check(dict(days=r["base_days"], given={}, why=r["why"]), days, [])
     exact(r["given"], target_ids)
     for v in r["given"].values():
         require(len(v) == 4, "Incomplete conditional table")
@@ -138,14 +173,15 @@ def panel(t, p, bg):
     targets = {f"t{i}": v for i, v in enumerate(p["targets"])}
     signals = {f"s{i}": v for i, v in enumerate(p["signals"])}
     task = (
-        f"""Forecast a four-state distribution at every supplied day. Use the first applicable state, applying identical public resolution rules each time. The first and the first two combined are cumulative and MUST never decrease. Use fractions summing to 1. Also forecast every endpoint under EACH state at day {t.day} only, in order. Include events already observed when the test covers them. Consider delayed action after a quiet period, cessation, recurrence, incentives and uncertainty. This is association. """
-        + 'Return {"days":{"DAY":[0.1,0.2,0.3,0.4]},"given":{"t0":[0.1,0.2,0.3,0.4]},"why":"drivers and uncertainty"}.'
+        f"""Forecast a four-state distribution at every supplied day for both the opening (days) and the matched alternative (base_days). Allow logical zeros, including when the alternative rules out a state. Apply monotonicity separately. Use the first applicable state, applying identical public resolution rules each time. The first and the first two combined are cumulative and MUST never decrease. Use fractions summing to 1. Also forecast every endpoint under the opening only, under EACH state at day {t.day} only, in order. Include events already observed when the test covers them. Consider delayed action after a quiet period, cessation, recurrence, incentives and uncertainty. This is association. """
+        + 'Return {"days":{"DAY":[0.1,0.2,0.3,0.4]},"base_days":{"DAY":[0.1,0.2,0.3,0.4]},"given":{"t0":[0.1,0.2,0.3,0.4]},"why":"drivers and uncertainty"}.'
     )
     paths = t.pair(
         "paths",
         task,
         dict(
             days=t.days,
+            alternative=t.s["alternative"],
             states=p["states"],
             resolution=p["resolution"],
             targets={k: describe(q) for k, q in targets.items()},

@@ -15,7 +15,7 @@ python3 plugins/monkey-paw/skills/monkey-paw/engine/paw.py run --live \
   --alternative "The route stays open under otherwise identical conditions"
 ```
 
-The command makes real provider calls. Read [the runner guide](plugins/monkey-paw/skills/monkey-paw/RUNNER.md) for recovery, offline replay, outputs and opt-in matched comparisons. An existing 0.2 study needs the 0.2 runner.
+The command makes real provider calls. Read [the runner guide](plugins/monkey-paw/skills/monkey-paw/RUNNER.md) for recovery, offline replay, outputs and opt-in matched comparisons. Use the exact release that created an existing study. Never upgrade an active runner in place.
 
 ## Changing the method
 
@@ -25,6 +25,12 @@ The command makes real provider calls. Read [the runner guide](plugins/monkey-pa
 4. `review.py` anonymizes tests, calculates quality and duplicate groups, reviews directed proposals and repeats the search on disconnected nodes. Every proposed logical constraint gets a recorded decision. `worlds.py` applies strict lag rules, proportional curve reconciliation and explicit terminal implications in 100,000 raw and reviewed histories.
 5. `paw.py` schedules the challenge and reruns affected pricing, reviews and simulations for new tests. One challenge round cannot certify completeness. `deliver.py` writes the register, coverage, report, explorer and manifest. The explorer includes design system 1.0.0 CSS from the tagged distribution in `engine/view/`.
 6. `team.py` shares validation across live collection, recovery and replay. Change the protocol version when breaking compatibility. Keep the release available to replay existing studies. Tests exercise malformed packets, missing work, changed records, blinded prompts, a matched arm and an end-to-end synthetic study.
+
+## Effects and discovery
+
+`effects.py` freezes recall lists and blinded estimates separately. The coding jobs only see anonymous tests and twelve numbered lists per packet. Initial tests and challenge additions both receive priors. `magnitude.py` freezes measurement definitions for the two forecasting seats. `comparisons.py` builds tables and the report from the resulting data. The fine first-occurrence grid retains the original landmarks and adds intervals of max(30, ceil(horizon / 36)) days. The two decision curves use the original widening checkpoint schedule.
+
+Run `python3 benchmarks/compare_effects.py` to [compare the alternatives](benchmarks/EFFECTS.md). These archived and synthetic measurements test the implementation and methodological tradeoffs. They cannot validate a live model's causal claims.
 
 ## Numerical regression
 
@@ -48,8 +54,9 @@ The first command compares a candidate on the published bank. The second evaluat
 ```sh
 python3 -B -m unittest discover -s tests
 python3 tools/package.py
+python3 benchmarks/preview_effects.py
 ```
 
 The build creates two small ZIP files in `dist/` from an explicit allowlist. Inspect the files before sharing. The skill ZIP has a single `monkey-paw/` folder. The [portable plugin](https://developers.openai.com/plugins/build/plugins) ZIP contains a root manifest and the same skill under `skills/`. Both include the MIT license. The repository also has a [Claude Code marketplace](https://code.claude.com/docs/en/plugin-marketplaces) and a Codex marketplace. Neither needs a hosted server. With Claude Code installed, run `claude plugin validate . --strict` and `claude plugin validate plugins/monkey-paw --strict`.
 
-When releasing, update both manifest versions together, rebuild from a clean checkout, check the filenames and attach both ZIPs to the GitHub release. Publishing to a third-party directory is a separate step. Never include local studies, tool sessions or provider credentials in a release. Keep examples opt-in and separate from the research instructions.
+When releasing, update both manifest versions together, rebuild from a clean checkout, check the filenames and attach both ZIPs and the illustrative HTML preview to the GitHub release. Publishing to a third-party directory is a separate step. Never include local studies, tool sessions or provider credentials in a release. Keep examples opt-in and separate from the research instructions.

@@ -34,6 +34,12 @@ If you already have a checkout, open it in Codex or Claude Code and ask for a st
 - Open research, a systematic review across domains and a separate investigation of each requested focus.
 - For impact questions, a comparison against an explicitly defined alternative on the same dates.
 
+[Try the interactive preview with illustrative data](https://github.com/ianwsperber/monkey-paw/releases/download/v0.4.0/monkey-paw-effects.html). Open the downloaded HTML file locally.
+
+In the **Effects** view you can rank outcomes by their change in probability, relative shift, days gained or lost, or how rarely an unaided researcher thought of them. Compare both timing curves, the chance of missing a deadline and estimates in the requested units. An overlooked outcome can be likely once someone thinks to ask about it.
+
+The full protocol includes 36 separate unaided lists, two independent reviews of each list against the questions, and blind probability estimates before informed pricing. This increases model usage. [Read the experiment results](benchmarks/EFFECTS.md) and [interpret the measures](plugins/monkey-paw/skills/monkey-paw/RUNNER.md#counterfactual-comparisons-in-04).
+
 Each request starts fresh by default, even if someone previously studied the topic. Ask explicitly to review, extend or compare an existing report. A longer horizon alone never selects a previous run.
 
 One command runs the full study. The engine preserves 76 exploratory questions before adding focus, branch and challenge findings. A separate panel tracks defining decisions and outcomes at widening intervals. For a year it checks days 7, 30, 90, 180 and 365. See what remains likely after a quiet month, compare the two forecasters, and filter 100,000 simulated histories by event and date.

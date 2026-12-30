@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.4.0 · Counterfactual effects and discovery · 2026-12-30
+
+- Compare probability differences, ratios and forecaster disagreement for exploratory outcomes, early signals, endpoints and decision checkpoints.
+- Estimate both first-occurrence curves, time gained or lost through the deadline, and changes among successes. Show non-attainment and bounds when the two histories cannot be paired.
+- Link requested directions to measurable quantities with common units and individual uncertainty estimates.
+- Separate unaided discovery from probability revisions. Freeze a blind recall sample and prompted priors. Surface overlooked changes without discarding low-probability tests.
+- Add the Effects explorer, CSV exports and reproducible ranking, recall and interval experiments. Finish existing studies with their original release.
+
 ## 0.3.0 · Executable research protocol · 2026-12-30
 
 - Bundle the entire workflow behind one live command, with recovery, offline replay and a separate matched comparison command. Finish older studies with their original version.

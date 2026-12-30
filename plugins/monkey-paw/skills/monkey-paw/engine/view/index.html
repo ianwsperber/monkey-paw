@@ -4,17 +4,49 @@
 <style>
 /*STYLE*/
 body{margin:0}button,select,input{min-height:48px;font:inherit;background:white;color:var(--ink);border:1px solid var(--ink);border-radius:0;padding:10px;max-width:100%}button,select{cursor:pointer}
-.iws-page [hidden]{display:none}select,input[type=search]{flex:1;min-width:130px}.controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.iws-page [hidden]{display:none!important}select,input[type=search]{flex:1;min-width:130px}.controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .iws-page .iws-tile{gap:16px;overflow-wrap:anywhere}.iws-table :is(td,th):first-child{width:47%;padding-right:24px}.iws-table button{text-align:left;padding:8px 4px;border:none}
 .chart{display:flex;flex-direction:column;gap:14px}.chart div{display:grid;grid-template-columns:76px 1fr 65px;align-items:center;gap:10px;font-weight:700;font-variant-numeric:tabular-nums}
 .chart span{height:26px;border:1px solid;background:white}.chart i{display:block;background:var(--green);height:100%;border-right:1px solid}
 #states button{border:0;min-width:0;display:flex;gap:10px;text-align:left;flex-direction:column}
 #states button[aria-pressed=true]{background:var(--picked)}
 #states b{font-size:36px}.iws-page details summary{cursor:pointer;line-height:1.5;padding:12px 0;font-weight:bold}#detail{white-space:pre-line;max-width:85ch;line-height:1.45}
+
+#effects .iws-table :is(td,th){font-variant-numeric:tabular-nums;font-size:16px;line-height:1.35;padding:12px 6px}
+#effects .iws-table tr>*:first-child{width:39%;padding-left:0}
+#effects .iws-table td:not(:first-child){white-space:nowrap}
+#effects .iws-table button{width:100%;font-weight:600}
+#effects button[aria-pressed=true]{background:var(--picked)}
+#effects{display:grid;gap:1px;min-width:0;grid-template-columns:minmax(0,1fr)}
+#effects .controls label{display:grid;gap:6px;min-width:0;font-weight:700;flex:1 1 220px}
+#effects .controls{align-items:end}
+#effects label :is(select,input){width:100%;font-weight:400}
+#effectRows{max-height:520px;overflow:auto}
+#effects .iws-figure{font-size:clamp(32px,3.6vw,54px);line-height:1.12}
+#effects .iws-tile{gap:12px}
+#curve svg{max-height:240px}
+#effectName{font-size:23px;line-height:1.25}
+#effects .iws-table table{min-width:650px}
+#effects details p{margin-bottom:12px}
+#effects .meter{display:grid;gap:7px}
+#effects .meter b{display:flex;justify-content:space-between;gap:12px}
+.track{border:1px solid var(--ink);height:22px;background:white}
+.track span{display:block;height:100%;background:var(--ink)}
+#effects .meter:first-child span{background:var(--green)}
+#effects .meter:last-child span{background:var(--pink)}
+#bars{display:grid;gap:16px}
+@media(max-width:760px){
+#effects #effectRows table{min-width:0}
+#effectRows tr:first-child{display:none}
+#effectRows tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-bottom:1px solid}
+#effects #effectRows td{border:0;width:100%;text-align:left;padding:6px 0}
+#effectRows td:first-child{grid-column:span 2}
+#effectRows td:not(:first-child):before{content:attr(data-head);display:block;font-weight:600}
+}
 </style>
 <body class="iws-page" data-main="yellow" data-width="normal">
 <main class="iws-sheet" id="top">
-<nav class="iws-bar" aria-label="Forecast"><a class="iws-project" href="#top">Monkey Paw</a><a href="#paths">Decisions</a><a href="#signals">Early signals</a><a href="#worlds">Simulated worlds</a></nav>
+<nav class="iws-bar" aria-label="Forecast"><a class="iws-project" href="#top">Monkey Paw</a><a href="#paths">Decisions</a><a href="#effects">Effects</a><a href="#signals">Early signals</a><a href="#worlds">Simulated worlds</a></nav>
 <header class="iws-row"><div class="iws-tile iws-hero"><h1>How might the next decision change the outcome?</h1><p class="iws-lede" id="event"></p></div>
 <div class="iws-tile iws-main"><h2>By each checkpoint</h2><p class="iws-body" id="broad"></p><div class="chart" id="chart"></div><span>Green shows the cumulative chance by each day.</span></div></header>
 <section id="paths" class="iws-row iws-new"><div class="iws-tile"><h2 class="iws-section">Defining decisions</h2></div><div class="iws-tile"><p class="iws-lede" id="resolution"></p><label>Inspect probabilities through <select id="when"></select></label></div></section>
@@ -22,6 +54,27 @@ body{margin:0}button,select,input{min-height:48px;font:inherit;background:white;
 <div class="iws-row"><div class="iws-tile"><h2 id="anchor"></h2><p class="iws-body">Choose a state to compare its consequences with the full forecast. Each observation selects the first applicable state.</p></div></div>
 <div class="iws-four" id="states"></div>
 <div class="iws-row"><div class="iws-tile" id="outcomes"></div></div>
+<section class="iws-new" id="effects">
+<div class="iws-row"><div class="iws-tile"><h2 class="iws-section">What changes?</h2><p class="iws-lede">Compare the opening with the same dates under a different premise. Change is the opening minus the alternative. Select any outcome to inspect the estimates.</p></div>
+<div class="iws-tile"><h3>Alternative</h3><p id="alt"></p></div></div>
+<div class="iws-row"><div class="iws-tile"><div class="controls">
+<label>Rank by<select id="rank"><option value="abs">Largest point change</option><option value="rel">Largest relative shift</option><option value="multiple">Largest multiple</option><option value="up">Largest increase</option><option value="down">Largest decrease</option><option value="time">Largest time shift</option><option value="revision">Largest research revision</option><option value="recall">Least often recalled</option></select></label>
+<label>Show<select id="collection"><option value="all">All forecasts</option><option value="largest">Reviewed effects by family</option><option value="overlooked">Overlooked effects</option><option value="pivotal">Pivotal decisions and outcomes</option><option value="opposite">Opposite estimates</option><option value="timing">Timing available by family</option><option value="outcome">Exploratory outcomes</option><option value="decision">Decision checkpoints</option><option value="signal">Early signals</option><option value="endpoint">Panel endpoints</option></select></label>
+<label>Find an outcome<input type="search" id="effectSearch" placeholder="Search forecasts"></label></div>
+<strong id="effectCount" role="status"></strong>
+<details><summary>How the rankings work</summary><p>Change uses percentage points. The multiple divides the opening probability by the alternative. Relative shift ranks increases and decreases by the size of their log ratio. Undefined ratios sort last.</p><p>Recall counts unaided lists where both reviewers found a lead. Research revision compares the researched estimate with the unaided estimate after naming the question. The ranking uses Jensen–Shannon divergence in bits.</p><p>Overlooked effects passed review, were missed by both reviewers across all lists and moved in the same direction for both forecasters. Highlights use one test per family. All forecasts remain available.</p></details>
+<div id="effectRows"></div></div></div>
+<div id="effectDetail" style="display:grid;gap:1px;grid-template-columns:minmax(0,1fr)">
+<div class="iws-row"><div class="iws-tile"><strong id="effectCode"></strong><h3 id="effectName"></h3><p id="effectFlag"></p></div>
+<div class="iws-tile"><div id="bars"></div></div></div>
+<div class="iws-three"><div class="iws-tile iws-main"><h3>Probability change</h3><b class="iws-figure" id="effectP"></b><p id="bySeat"></p></div>
+<div class="iws-tile"><h3>Unaided recall</h3><b class="iws-figure" id="recallCount"></b><p id="recallNote"></p></div>
+<div class="iws-tile"><h3>Research revision</h3><b class="iws-figure" id="researchP"></b><p id="researchNote"></p></div></div>
+<div class="iws-row"><div class="iws-tile"><h3>Time to the milestone</h3><div id="timingSummary"></div></div>
+<div class="iws-tile" id="curveBox"><h3>Chance by each date</h3><div id="curve"></div><details><summary>See checkpoint estimates</summary><div id="cdfTable"></div></details></div></div>
+</div>
+<div class="iws-row" id="quantityBox"><div class="iws-tile"><h3>Measured quantities</h3><p>Each row uses the same population, units and dates in both worlds. Expand a measure to see each forecaster’s uncertainty.</p><div id="measures"></div></div></div>
+</section>
 <section class="iws-row iws-new" id="signals"><div class="iws-tile"><h2 class="iws-section">Early signals</h2><select id="signal" aria-label="Signal"></select><p class="iws-lede" id="signalname"></p><div id="updates"></div></div></section>
 <section class="iws-row iws-new" id="worlds"><div class="iws-tile"><h2 class="iws-section">Simulated worlds</h2><p class="iws-lede">Select a result below to inspect its timing and links. Filter by any combination of observations. These are associations within the simulation. The panel above estimates probabilities separately.</p><p id="comparison"></p>
 <div class="controls"><select id="mode" aria-label="Simulation"><option value="1">Reviewed</option><option value="0">Raw</option></select><input type="search" id="search" placeholder="Find a forecast" aria-label="Find a forecast"><label><input type="checkbox" id="pivots"> Pivotal only</label><button id="clear">Clear all filters</button></div>

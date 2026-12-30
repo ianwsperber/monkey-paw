@@ -66,7 +66,12 @@ def dump(x):
 
 
 def cuts(n):
-    return sorted({x for x in [1, 7, 30, 90, 180, 365, 730, n // 2, n] if 0 < x <= n})
+    # Keep the historical landmarks and refine long intervals for paired timing.
+    step = max(30, math.ceil(n / 36))
+    return sorted(
+        {x for x in [1, 7, 30, 90, 180, 365, 730, n // 2, n] if 0 < x <= n}
+        | set(range(step, n, step))
+    )
 
 
 def batches(items, size=10):
@@ -227,12 +232,19 @@ def combine(rows, q):
         alternative=sum(probability(v["base"]) for v in rows) / 2,
     )
     result.update(ends=[q["end"]], mass=[result["p"]])
-    if q["kind"] == "by" and result["p"] and all(v["first"] is not None for v in rows):
+    if (
+        q["kind"] == "by"
+        and result["p"]
+        and all(v["first"] is not None or v["yes"] == 0 for v in rows)
+    ):
         ends = cuts(q["end"])
         result.update(
             ends=ends,
             mass=[
-                sum(v["yes"] * v["first"][j] / sum(v["first"]) for v in rows) / 2
+                sum(
+                    v["yes"] * v["first"][j] / sum(v["first"]) for v in rows if v["yes"]
+                )
+                / 2
                 for j in range(len(ends))
             ],
         )

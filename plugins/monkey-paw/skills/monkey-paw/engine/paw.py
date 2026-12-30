@@ -9,7 +9,9 @@ from pathlib import Path
 
 import deliver
 import discovery
+import effects
 import forecast
+import magnitude
 import numpy as np
 import review
 import worlds
@@ -71,7 +73,7 @@ def create(args, details):
     root = Path("studies") / key
     root.mkdir(parents=True, exist_ok=False)
     s = dict(
-        protocol="full-0.3",
+        protocol="full-0.4",
         id=key,
         team=[
             seat,
@@ -165,15 +167,20 @@ def pipeline(t):
         t.files.update(["reference.json", "frozen.json"])
         frozen = read(t.root / "frozen.json")
         require(digest(dump(frozen)) == t.s["matched"], "Changed matched inputs")
+        lists = frozen["recall"]
+        measures = frozen["measures"]
         d, p, items, ratings, links, book = [
             frozen[k]
             for k in ("discovery", "panel", "items", "quality", "network", "rules")
         ]
     else:
+        lists = effects.sample(t)
         d = discovery.discover(t)
         p = discovery.plan(t, d)
         items = discovery.explore(t, d, p)
     bg = d["background"]
+    initial = {k: q for k, q in items.items() if not k.startswith("gap-")}
+    effects.cold(t, {**initial, **effects.panel_questions(t, p)}, "initial-")
     paths = forecast.panel(t, p, bg)
     if "matched" not in t.s:
         ratings = review.quality(t, items, "initial-")
@@ -184,13 +191,45 @@ def pipeline(t):
         if extra:
             items.update(extra)
             ratings.update(review.quality(t, extra, "extension-"))
+            effects.cold(t, extra, "extension-")
             prices.update(forecast.direct(t, extra, bg, "extension-", paths))
             links, book = review.graph(t, items, prices, "extended-")
             arrays, audit = simulate(t, prices, links, book, "extended-")
+        measures = magnitude.design(t, items, bg)
+    else:
+        prices = forecast.direct(
+            t,
+            initial,
+            bg,
+            "initial-",
+            paths,
+        )
+        extra = {k: q for k, q in items.items() if k.startswith("gap-")}
+        if extra:
+            effects.cold(t, extra, "extension-")
+            prices.update(forecast.direct(t, extra, bg, "extension-", paths))
+        arrays, audit = simulate(t, prices, links, book, "matched-")
+    t.save("prices", prices)
+    t.save("audit", audit)
+    t.save("quality", ratings)
+    t.save("network", links)
+    effects.compare(
+        t,
+        p,
+        paths,
+        prices,
+        ratings,
+        lists,
+        frozen["recall_matches"] if "matched" in t.s else None,
+    )
+    if "matched" not in t.s:
         t.save(
             "frozen",
             dict(
                 discovery=d,
+                recall=lists,
+                measures=measures,
+                recall_matches=read(t.root / "recall-matches.json"),
                 panel=p,
                 items=items,
                 quality=ratings,
@@ -198,22 +237,7 @@ def pipeline(t):
                 rules=book,
             ),
         )
-    else:
-        prices = forecast.direct(
-            t,
-            {k: q for k, q in items.items() if not k.startswith("gap-")},
-            bg,
-            "initial-",
-            paths,
-        )
-        extra = {k: q for k, q in items.items() if k.startswith("gap-")}
-        if extra:
-            prices.update(forecast.direct(t, extra, bg, "extension-", paths))
-        arrays, audit = simulate(t, prices, links, book, "matched-")
-    t.save("prices", prices)
-    t.save("audit", audit)
-    t.save("quality", ratings)
-    t.save("network", links)
+    magnitude.estimate(t, measures, items, bg)
     deliver.build(t, d, p, paths, prices, ratings, links, arrays, audit)
     print(
         f"Verified {len(t.log)} calls and {len(prices)} exploratory tests in {t.root}",

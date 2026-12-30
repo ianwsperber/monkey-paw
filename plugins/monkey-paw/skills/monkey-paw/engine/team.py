@@ -23,7 +23,7 @@ class Team:
         self.h = (date.fromisoformat(s["end"]) - self.start).days + 1
         self.days, self.day = clocks(self.h)
         require(
-            s["protocol"] == "full-0.3"
+            s["protocol"] == "full-0.4"
             and s["id"] == root.resolve().name
             and len(s["team"]) == 2,
             "Wrong study, panel or version",

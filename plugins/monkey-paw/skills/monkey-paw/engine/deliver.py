@@ -9,6 +9,7 @@ from datetime import timedelta
 from hashlib import sha256
 from pathlib import Path
 
+import comparisons
 import numpy as np
 from core import exact, output, read, require, words
 
@@ -223,6 +224,7 @@ def synthesis(t, d, p, paths, prices, ratings, timeline):
             ]
             for k, x in prices.items()
         },
+        counterfactual=comparisons.packet(t),
         sections=topics,
     )
     if "matched" not in t.s:
@@ -230,7 +232,7 @@ def synthesis(t, d, p, paths, prices, ratings, timeline):
     result = t.call(
         "synthesis",
         0,
-        'Write a substantive, distinct paragraph for each supplied section. Cite matching fact and exploratory test IDs for each. Test tuple is wording, end day, direct, alternative, panel spread, pivotal, implied minus direct in percentage points. Separate facts, scenarios and model judgments. Address contrary evidence, both paths, timing, feedback, important tails, falsifiers and unaddressed gaps. Give each focus a matched effect in its natural units, uncertainty and non-attainment. Explain any unavailable comparison. Do not claim causal identification or saturation. Return {"sections":{"opening":{"text":"at least 15 words","sources":["f0"],"tests":["ID"]}}}.',
+        'Write a substantive, distinct paragraph for each supplied section. Cite matching fact and exploratory test IDs for each. Test tuple is wording, end day, direct, alternative, panel spread, pivotal, implied minus direct in percentage points. Separate facts, scenarios and model judgments. Address contrary evidence, both paths, timing, feedback, important tails, falsifiers and unaddressed gaps. Give each focus a matched effect in its natural units, uncertainty and non-attainment. Explain any unavailable comparison. Use supplied measured quantities and waiting time estimates. Positive wait_days means later under the opening, including non-attainment capped at the horizon. The range reflects date intervals only. Separate uplift versus the alternative, revision from an unaided prompted probability and recall on independent idea lists. Do not infer causal effects from selection. Flag opposite signs and comparisons settled by definition. Do not claim causal identification or saturation. Return {"sections":{"opening":{"text":"at least 15 words","sources":["f0"],"tests":["ID"]}}}.',
         findings,
         validate,
     )
@@ -295,6 +297,7 @@ def synthesis(t, d, p, paths, prices, ratings, timeline):
                     + " |"
                 ]
             lines += [""]
+    lines += comparisons.paragraphs(t)
     audit = read(t.root / "audit.json")
     lines += [
         "## Simulation assumptions",
@@ -334,6 +337,10 @@ def explorer(t, p, paths, prices, ratings, arrays, timeline, links):
         prices=prices,
         ratings=ratings,
         links=links,
+        effects=read(t.root / "effects.json"),
+        quantities=read(t.root / "magnitudes.json"),
+        highlights=read(t.root / "highlights.json"),
+        focus=t.s["focus"],
         simulations=[encode(hits) for hits in arrays],
         count=len(next(iter(arrays[0].values()))),
     )
@@ -362,6 +369,7 @@ def build(t, d, p, paths, prices, ratings, links, arrays, audit):
         "Degenerate catalogue",
     )
     timeline = registry(t, p, paths, prices, ratings)
+    comparisons.exports(t, table)
     synthesis(t, d, p, paths, prices, ratings, timeline)
     explorer(t, p, paths, prices, ratings, arrays, timeline, links)
     table(t, "calls.csv", [t.log[k] for k in sorted(t.log)])

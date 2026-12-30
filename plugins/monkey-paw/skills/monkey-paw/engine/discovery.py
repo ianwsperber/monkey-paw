@@ -112,7 +112,7 @@ def discover(t):
                 (
                     f"focus-{i}",
                     seat,
-                    "Research this direction and counterevidence. Estimate matched effects in the requested natural units, including timing, uncertainty and non-attainment. For questions use these rules. "
+                    "Research this direction and counterevidence. Estimate matched effects in the requested natural units, including timing, uncertainty and non-attainment. Include stable, observable milestones defined the same way in both worlds. For speed questions include cumulative by-tests for each relevant group through the horizon, even if the milestone might never be reached. For questions use these rules. "
                     + RULES
                     + ' Return {"analysis":"quantitative findings","facts":['
                     + FACT

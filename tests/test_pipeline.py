@@ -42,7 +42,38 @@ def fixture(provider, model, effort, web, prompt):
         fact="Initial reference observation",
         caveat="Illustrative example only",
     )
-    if "Generate exactly" in task:
+    if "Unaided recall." in task:
+        r = dict(ideas=[f"Unprompted idea number {i}" for i in range(24)])
+    elif "Give your unaided" in task:
+        r = dict(prior=dict.fromkeys(data, 0.15))
+    elif "Match each anonymous" in task:
+        r = dict(hits={k: {next(iter(data["lists"])): 1} for k in data["tests"]})
+    elif "Identify comparable quantities" in task:
+        key = next(iter(data["tests"]))
+        r = dict(
+            measures=[
+                dict(id=key, unit="ships", quantity="Number of ships transiting")
+            ],
+            focus={
+                k: dict(
+                    mode="quantity", tests=[key], reason="Annual movement is measured"
+                )
+                for k in data["focus"]
+            },
+        )
+    elif "Estimate levels" in task:
+        r = dict(
+            levels={
+                k: dict(
+                    scenario=[22, 10, 20, 33],
+                    alternative=[12, 5, 11, 18],
+                    why="Monthly traffic estimates",
+                    sources=["f0"],
+                )
+                for k in data["measures"]
+            }
+        )
+    elif "Generate exactly" in task:
         n = int(task.split("Generate exactly ")[1].split()[0])
         offset = 100 if data is None else len(data) * 100
         r = dict(questions=[q(offset + i) for i in range(n)])
@@ -118,6 +149,7 @@ def fixture(provider, model, effort, web, prompt):
     elif "Forecast a four-state" in task:
         r = dict(
             days={str(d): [0.1, 0.2, 0.3, 0.4] for d in data["days"]},
+            base_days={str(d): [0.05, 0.15, 0.3, 0.5] for d in data["days"]},
             given={k: [0.7, 0.5, 0.2, 0.1] for k in data["targets"]},
             why="Materially different response rates",
         )
@@ -127,11 +159,13 @@ def fixture(provider, model, effort, web, prompt):
                 k: dict(
                     yes=0.3,
                     base=0.2,
-                    first=None,
+                    first=[0] * (len(q["ends"]) - 1) + [1] if q["ends"] else None,
+                    base_first={"1": 1} if q["ends"] else None,
+                    comparison="comparable",
                     sources=["f0"],
                     why="Observed baseline rate",
                 )
-                for k in data["tests"]
+                for k, q in data["tests"].items()
             }
         )
     elif "Evaluate each signal" in task:
@@ -301,11 +335,50 @@ class Full(unittest.TestCase):
             self.assertEqual(len((p / "benchmark.csv").read_text().splitlines()), 110)
             self.assertEqual(len(core.read(p / "signals.json")["s0"]), 12)
             self.assertTrue((p / "index.html").is_file())
+            effects = core.read(p / "effects.json")
+            self.assertEqual(len(effects), 114)
+            self.assertAlmostEqual(effects["broad-365"]["change_pp"], 10)
+            self.assertEqual(effects["t0"]["hits"], 3)
+            self.assertEqual(effects["s0"]["lists"], 36)
+            self.assertAlmostEqual(effects["t0"]["revision_pp"], 15)
+            self.assertEqual(effects["gap-0-0"]["group"], "outcome")
+            self.assertEqual(
+                core.read(p / "magnitudes.json")["measures"]["m0"]["change"], 10
+            )
+            self.assertIn("Measured quantities", (p / "report.md").read_text())
+            self.assertEqual(len(list((p / "calls").glob("recall-*.json"))), 36)
+            for name in (
+                "effects.csv",
+                "magnitudes.csv",
+                "timing.csv",
+                "highlights.json",
+            ):
+                self.assertIn(name, core.read(p / "complete.json")["files"])
+            for name in ("recall-0-a", "initial-prior-0-b", "code-recall-0-0-a"):
+                spec = core.read(p / "calls" / (name + ".json"))["spec"]
+                self.assertFalse(spec["web"])
+                for forbidden in [
+                    "example.org",
+                    "sensitive alternative",
+                    "sensitive focus",
+                    "a-open-",
+                    "Observed baseline rate",
+                ]:
+                    self.assertNotIn(forbidden, spec["prompt"])
+            self.assertNotIn(
+                "Unprompted idea",
+                core.read(p / "calls/initial-price-0-a.json")["spec"]["prompt"],
+            )
             a.source = p
             m = paw.match(a)
             paw.execute(m, True, 3)
             self.assertTrue((m / "changes.csv").is_file())
             self.assertFalse((m / "calls/open-a.json").exists())
+            self.assertFalse((m / "calls/recall-0-a.json").exists())
+            self.assertEqual(
+                core.read(m / "recall-matches.json"),
+                core.read(p / "recall-matches.json"),
+            )
             self.assertEqual(
                 core.read(m / "calls/initial-price-0-a.json")["spec"]["prompt"],
                 core.read(p / "calls/initial-price-0-a.json")["spec"]["prompt"],

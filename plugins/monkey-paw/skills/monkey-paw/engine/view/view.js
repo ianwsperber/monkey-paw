@@ -104,3 +104,105 @@ for(const side of ['yes','no'])el(side).onclick=()=>{filters.push({i:selected,k:
 el('clear').onclick=()=>{filters=[];el('search').value='';el('pivots').checked=false;el('selection').hidden=true;render()}
 el('search').oninput=render;el('pivots').onchange=render
 el('mode').onchange=()=>load().catch(e=>put('count',String(e)));el('mode').onchange()
+
+function showEffects(){
+ const effects=D.effects, entries=Object.entries(effects)
+ const signed=(n,d=2)=>n==null?'—':(n<0?'−':n>0?'+':'')+Math.abs(n).toFixed(d)
+ const pp=x=>signed(x)+' pp'
+ const multiple=x=>x==null?'—':Number(x.toPrecision(3))+'×'
+ const precise=x=>Number((100*x).toPrecision(4))+'%'
+ const num=x=>x==null?'—':Number(x.toPrecision(5)).toLocaleString('en-US',{maximumSignificantDigits:5})
+ const extent=a=>a.map(precise).join(' to ')
+ put('alt',D.alternative)
+ const measures=Object.values(D.quantities.measures)
+ el('quantityBox').hidden=!measures.length
+ for(const m of measures){
+   const info=node('details','')
+   info.append(node('summary',m.quantity+' · '+(m.change==null?'No pooled estimate':num(m.alternative)+' → '+num(m.scenario)+' '+m.unit+' ('+(m.change>0?'+':'')+num(m.change)+')')),node('p',label(effects[m.id])))
+   for(const [i,row] of m.estimates.entries()){
+     info.append(node('strong','Seat '+(i?'B':'A')))
+     for(const key of ['alternative','scenario']){
+       const v=row[key]
+       if(v)info.append(node('p',(key==='scenario'?'Opening':'Alternative')+' mean '+num(v[0])+' '+m.unit+'. P10 / P50 / P90 are '+v.slice(1).map(num).join(' / ')+'.'))
+     }
+     info.append(node('p',row.why))
+   }
+   el('measures').append(info)
+ }
+ D.focus.forEach((title,i)=>el('collection').add(new Option('Focus · '+title,'f'+i)))
+ function detail(k){
+   const v=effects[k],t=v.timing
+   for(const b of el('effectRows').querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.dataset.id===k))
+   put('effectCode',v.group.toUpperCase()+' · '+k+(v.pivotal?' · Pivotal':''))
+   put('effectName',label(v))
+   const notes=[]
+   if(v.comparison==='definition')notes.push('A premise fixes the answer by definition.')
+   if(v.comparison==='check')notes.push('Check whether the two premises allow a fair comparison.')
+   if(!v.usable)notes.push('This outcome did not pass both quality reviews.')
+   if(v.opposite)notes.push('The two forecasters disagree on the direction.')
+   if(v.multiple==null)notes.push('A zero baseline has no finite multiple.')
+   put('effectFlag',notes.join(' '))
+   el('bars').replaceChildren()
+   for(const [name,x] of [['Opening',v.p],['Alternative',v.alternative]]){
+     const meter=node('div',''),track=node('div',''),ink=node('span',''),b=node('b',name)
+     meter.className='meter';track.className='track';ink.style.width=100*x+'%'
+     track.append(ink);b.append(node('strong',precise(x)));meter.append(b,track);el('bars').append(meter)
+   }
+   put('effectP',pp(v.change_pp));put('bySeat','Seat A '+pp(v.seat_pp[0])+'. Seat B '+pp(v.seat_pp[1])+'.')
+   put('recallCount',v.hits+' of '+v.lists)
+   put('recallNote',v.either+' lists matched by at least one reviewer. Smoothed discovery surprise is '+v.discovery_bits.toFixed(2)+' bits.')
+   put('researchP',pp(v.revision_pp));put('researchNote','Unaided '+precise(v.prior)+', researched '+precise(v.p)+'. The distributions differ by '+v.revision_bits.toFixed(4)+' bits.')
+   el('curveBox').hidden=!t
+   const holder=el('timingSummary')
+   holder.replaceChildren()
+   if(!t){
+     holder.append(node('p',v.kind==='by'?'No paired timing estimate. '+v.missing_timing.join(' '):'This measures a state or an interval. It has no first-occurrence estimate.'))
+     return
+   }
+   holder.append(node('b',signed(t.days,1)+' days of expected waiting time through day '+v.end),
+     node('p','Positive means later. Allowing any date inside each interval gives '+signed(t.low,1)+' to '+signed(t.high,1)+' days.'),
+     node('p','Chance of missing the deadline is '+precise(t.scenario.miss)+' in the opening and '+precise(t.alternative.miss)+' in the alternative.'),
+     node('p',t.conditional_days==null?'One world has no hits to compare.':'Among those reaching the milestone in each world, the mean date shifts by '+signed(t.conditional_days,1)+' days. The groups may differ.'),
+     node('p','Possible chance of a later result is '+extent(t.later)+'. Earlier is '+extent(t.earlier)+'. The forecasts do not determine how individual histories pair up.'))
+   if(t.speed_days!=null)holder.append(node('p','Of the total shift, '+signed(t.speed_days,1)+' days come from timing among successes and '+signed(t.incidence_days,1)+' from the chance of missing the deadline.'))
+   const svg=document.createElementNS('http://www.w3.org/2000/svg','svg')
+   svg.setAttribute('viewBox','0 0 500 205');svg.setAttribute('aria-hidden','true')
+   function mark(tag,attrs,text){
+     const x=document.createElementNS(svg.namespaceURI,tag)
+     for(const [key,val] of Object.entries(attrs))x.setAttribute(key,val)
+     if(text)x.textContent=text
+     svg.append(x)
+   }
+   for(const y of [0,50,100]){
+     mark('text',{x:0,y:174-y*1.55,'font-size':16},y+'%')
+     mark('line',{x1:50,x2:490,y1:169-y*1.55,y2:169-y*1.55,stroke:'black'})
+   }
+   for(const [key,color] of [['scenario','var(--green)'],['alternative','var(--pink)']]){
+     const points=t.ends.map((day,j)=>(50+440*day/v.end)+','+(169-155*t[key].cdf[j]))
+     mark('polyline',{points:'50,169 '+points.join(' '),fill:'none',stroke:color,'stroke-width':5,'stroke-dasharray':key==='scenario'?'none':'8 5'})
+   }
+   mark('text',{x:50,y:198},'Start');mark('text',{x:490,y:198,'text-anchor':'end'},'Day '+v.end)
+   el('curve').replaceChildren(svg,node('span','Solid green shows the opening. Dashed pink shows the alternative. Lines join interval ends.'))
+   table('cdfTable',['Day','Opening','Alternative','Change'],t.ends.map((day,j)=>[day,precise(t.scenario.cdf[j]),precise(t.alternative.cdf[j]),pp(100*(t.scenario.cdf[j]-t.alternative.cdf[j]))]))
+ }
+ function draw(){
+   const scope=el('collection').value,sort=el('rank').value,query=el('effectSearch').value.trim().toLowerCase()
+   const subset=D.highlights[scope]||D.quantities.focus[scope]?.tests
+   const score=v=>({abs:Math.abs(v.change_pp),rel:v.multiple?Math.abs(Math.log2(v.multiple)):-1,multiple:v.multiple??-1,up:v.change_pp,down:-v.change_pp,time:v.timing?Math.abs(v.timing.days):-1,revision:v.revision_bits,recall:v.discovery_bits})[sort]
+   const selected=entries.filter(([k,v])=>(subset?subset.includes(k):scope==='all'||scope===v.group||v[scope]===true)&&(k+' '+v.test).toLowerCase().includes(query))
+     .sort(([,a],[,b])=>score(b)-score(a)||Math.abs(b.change_pp)-Math.abs(a.change_pp))
+   put('effectCount',selected.length+' of '+entries.length+' forecasts. Select a row for details below.')
+   const headers=['Outcome','Opening','Alternative','Change','Multiple','Wait (days)','Recall','Revision']
+   table('effectRows',headers,selected.map(([k,v])=>{
+     const button=node('button',(v.comparison==='definition'?'By definition · ':v.opposite?'Disagreement · ':'')+label(v))
+     button.dataset.id=k;button.onclick=()=>{detail(k);el('effectDetail').scrollIntoView({block:'nearest'})}
+     return [button,precise(v.p),precise(v.alternative),pp(v.change_pp),multiple(v.multiple),signed(v.timing?.days,1),v.hits+'/'+v.lists,pp(v.revision_pp)]
+   }))
+   for(const cell of el('effectRows').querySelectorAll('td'))cell.dataset.head=headers[cell.cellIndex]
+   el('effectDetail').hidden=!selected.length
+   if(selected.length)detail(selected[0][0])
+ }
+ for(const id of ['rank','collection','effectSearch'])el(id).oninput=draw
+ draw()
+}
+showEffects()

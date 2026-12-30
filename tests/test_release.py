@@ -20,7 +20,15 @@ class Release(unittest.TestCase):
             for p in Path(tmp).glob("*.zip"):
                 with ZipFile(p) as z:
                     self.assertIsNone(z.testzip())
-                    for f in ("workers.py", "worlds.py", "team.py"):
+                    for f in (
+                        "workers.py",
+                        "worlds.py",
+                        "team.py",
+                        "effects.py",
+                        "magnitude.py",
+                        "comparisons.py",
+                        "view/view.js",
+                    ):
                         self.assertTrue(
                             any(name.endswith("/engine/" + f) for name in z.namelist())
                         )
