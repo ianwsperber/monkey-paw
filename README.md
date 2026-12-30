@@ -6,6 +6,8 @@ Give your AI assistant an event and a time horizon. Monkey Paw launches a team o
 
 [Download the skill](https://github.com/ianwsperber/monkey-paw/releases/latest/download/monkey-paw-skill.zip) · [Read the instructions](plugins/monkey-paw/skills/monkey-paw/SKILL.md) · [Explore the Cuba forecast](https://ianwsperber.com/monkey-paw/cuba-escalation)
 
+[Compare two independent chip-control studies](research/chip-controls-2027/README.md) · [Did the biggest historical revisions materialize?](benchmarks/surprise/README.md)
+
 ## Start a study without cloning
 
 Use a host that can run isolated sessions through the authenticated Codex or Claude CLI, with web access for evidence, Python 3.9+ and NumPy on macOS or Linux. **A full study uses many model calls.** Both panels use the current provider and model at high effort by default. Ask for another effort level if desired. A second provider requires your explicit request or approval. The researcher must stop and explain if it cannot launch the whole team.

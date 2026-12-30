@@ -1,0 +1,134 @@
+{
+  "v03": {
+    "workers": 538,
+    "tests": 932,
+    "families": 805,
+    "usable": 759,
+    "pivotal": 235,
+    "decision": 496,
+    "bad_time": 13,
+    "apt": 668,
+    "through_final_day": 473,
+    "median_seat_spread_pp": 3.499999999999999,
+    "active_links": 66,
+    "disconnected": 813,
+    "adjustments": 66
+  },
+  "v04": {
+    "workers": 1570,
+    "tests": 1296,
+    "families": 978,
+    "usable": 1011,
+    "pivotal": 274,
+    "decision": 667,
+    "bad_time": 20,
+    "apt": 943,
+    "through_final_day": 681,
+    "median_seat_spread_pp": 3.0000000000000027,
+    "active_links": 66,
+    "disconnected": 1174,
+    "adjustments": 1965,
+    "eligible": 916,
+    "comparison_check": 204,
+    "definition": 17,
+    "opposite": 27,
+    "cumulative": 656,
+    "timed": 642,
+    "signed_time": 546,
+    "strict_misses": 886
+  },
+  "matches": [
+    {
+      "v03": "a-focus-2-1",
+      "v04": "b-focus-2-1",
+      "method": "both",
+      "usable_both": true,
+      "scenario_pct": [
+        99.8,
+        99.95
+      ],
+      "comparison_pct": [
+        0.0,
+        0.0
+      ],
+      "change_pp": [
+        99.8,
+        99.95
+      ]
+    },
+    {
+      "v03": "b-focus-2-1",
+      "v04": "a-focus-2-1",
+      "method": "both",
+      "usable_both": true,
+      "scenario_pct": [
+        99.75,
+        99.8
+      ],
+      "comparison_pct": [
+        0.0,
+        0.0
+      ],
+      "change_pp": [
+        99.75,
+        99.8
+      ]
+    },
+    {
+      "v03": "b-focus-1-2",
+      "v04": "b-focus-1-16",
+      "method": "both",
+      "usable_both": true,
+      "scenario_pct": [
+        32.5,
+        37.0
+      ],
+      "comparison_pct": [
+        19.0,
+        16.0
+      ],
+      "change_pp": [
+        13.5,
+        21.0
+      ]
+    },
+    {
+      "v03": "b-focus-0-0",
+      "v04": "a-focus-2-0",
+      "method": "both",
+      "usable_both": false,
+      "scenario_pct": [
+        7.249999999999999,
+        94.5
+      ],
+      "comparison_pct": [
+        7.249999999999999,
+        94.5
+      ],
+      "change_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "v03": "b-focus-0-25",
+      "v04": "a-focus-0-58",
+      "method": "both",
+      "usable_both": true,
+      "scenario_pct": [
+        6.8500000000000005,
+        10.200000000000001
+      ],
+      "comparison_pct": [
+        4.55,
+        6.6000000000000005
+      ],
+      "change_pp": [
+        2.3000000000000007,
+        3.6000000000000005
+      ]
+    }
+  ],
+  "disagreements": 2,
+  "median_abs_gap_pp": 3.3500000000000005
+}
