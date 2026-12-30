@@ -3,7 +3,7 @@ name: monkey-paw
 description: Launch the complete Monkey Paw research engine for a fresh forecast of cascading consequences, pivotal decisions, possible worlds and counterfactual impacts. Use for what-if studies over a time horizon. Skip routine fact lookups and software work.
 ---
 
-# Monkey Paw 0.4.0
+# Monkey Paw 0.4.1
 
 Invoke the bundled engine. It owns the research protocol, team, checks, report and explorer. Never substitute a solo answer, improvised workflow, hand-authored artifacts or smaller study.
 

@@ -11,7 +11,7 @@ from pathlib import Path
 
 import comparisons
 import numpy as np
-from core import exact, output, read, require, words
+from core import dump, exact, output, read, require, words
 
 VIEW = Path(__file__).with_name("view")
 
@@ -172,6 +172,143 @@ def registry(t, p, paths, prices, ratings):
     return timeline
 
 
+# Leave space below the CLI's 1,048,576-character ceiling for the study,
+# instructions, validation feedback and framing. Never truncate a measurement.
+REPORT_LIMIT = 1_000_000
+
+
+def partitions(findings, limit):
+    tests = findings["tests"]
+    cf = findings["counterfactual"]
+    levels = cf["magnitudes"]
+    require(
+        set(cf["effects"]) == set(tests)
+        and all(m["id"] in tests for m in levels.values()),
+        "Unlinked synthesis inputs",
+    )
+
+    def subset(ids):
+        return dict(
+            findings,
+            tests={k: tests[k] for k in ids},
+            counterfactual=dict(
+                cf,
+                effects={k: cf["effects"][k] for k in ids},
+                magnitudes={k: v for k, v in levels.items() if v["id"] in ids},
+            ),
+        )
+
+    def split(keys):
+        packet = subset(set(keys))
+        if len(dump(packet)) <= limit:
+            yield packet
+            return
+        require(len(keys) > 1, "A single outcome exceeds report capacity")
+        middle = len(keys) // 2
+        yield from split(keys[:middle])
+        yield from split(keys[middle:])
+
+    return list(split(sorted(tests)))
+
+
+def staged_report(t, findings, limit=REPORT_LIMIT):
+    if len(dump(findings)) <= limit:
+        return findings
+    # Preserve the exact replay of a previously completed single-pass report.
+    if (t.root / "calls/synthesis-a.json").exists() and not (
+        t.root / "calls/brief-0-a.json"
+    ).exists():
+        return findings
+    chunks = partitions(findings, limit)
+
+    def job(i, packet):
+        def validate(r):
+            words(r["brief"])
+            for key, available in [
+                ("tests", packet["tests"]),
+                ("sources", packet["background"]["facts"]),
+            ]:
+                require(
+                    isinstance(r[key], list)
+                    and r[key]
+                    and set(r[key]) <= available.keys(),
+                    "Invalid briefing citations for " + key,
+                )
+
+        return (
+            f"brief-{i}",
+            i % 2,
+            'Review all exploratory tests, effects and quantities in this part of the study. Other parts share the same panel, focus and rankings. Test tuple is wording, end day, direct, alternative, panel spread, pivotal, implied minus direct in percentage points. Summarize material and contrary findings for synthesis, including the focus questions, uncertainty, tails and less obvious consequences. Distinguish alternative effects, waiting through deadline including misses, and changes from unaided estimates. State limitations, abstentions, comparisons flagged for review and contrary signs. Cite supplied IDs inline and in the arrays. Include only test IDs present under tests here. Return {"brief":"evidence and findings","tests":["ID"],"sources":["f0"]}.',
+            packet,
+            validate,
+        )
+
+    briefs = t.wave(job(i, packet) for i, packet in enumerate(chunks))
+    t.save(
+        "briefs",
+        [
+            dict(
+                included=sorted(p["tests"]),
+                **{k: b[k] for k in ("brief", "tests", "sources")},
+            )
+            for p, b in zip(chunks, briefs)
+        ],
+    )
+    cited = {k for b in briefs for k in b["tests"]}
+    cf = findings["counterfactual"]
+    result = dict(
+        findings,
+        briefs=briefs,
+        tests={k: v for k, v in findings["tests"].items() if k in cited},
+        counterfactual=dict(
+            cf,
+            effects={k: v for k, v in cf["effects"].items() if k in cited},
+            magnitudes={k: v for k, v in cf["magnitudes"].items() if v["id"] in cited},
+        ),
+    )
+    if len(dump(result)) > limit:
+        # Citing every test is legitimate. Keep all the prose briefs, the
+        # numerical panel and every quantity mean, with one shared field key.
+        def display(n):
+            return round(n, 6) if isinstance(n, float) else n
+
+        result["index_guide"] = (
+            "Full wording and measurement contracts were reviewed in the briefs. The first test field now points to that brief by zero-based position. "
+            "Use only claims supported in brief text. Effect tuples are [change_pp, recall_hits, lists, revision_pp, comparison, opposite, wait_days(low,mid,high) or null]. "
+            "Magnitude tuples are [test ID, unit, scenario mean, alternative mean, change]. Null is unavailable. Numeric index rounds to six decimals."
+        )
+        parts = {k: i for i, b in enumerate(briefs) for k in b["tests"]}
+        result["tests"] = {
+            k: [parts[k], *map(display, row[1:])] for k, row in result["tests"].items()
+        }
+        c = result["counterfactual"]
+        fields = [
+            "change_pp",
+            "recall_hits",
+            "lists",
+            "revision_pp",
+            "comparison",
+            "opposite",
+        ]
+        c["effects"] = {
+            k: [
+                *(display(v[x]) for x in fields),
+                list(map(display, v["wait_days"])) if v["wait_days"] else None,
+            ]
+            for k, v in c["effects"].items()
+        }
+        c["magnitudes"] = {
+            k: [
+                v["id"],
+                v["unit"],
+                *(display(v[x]) for x in ("scenario", "alternative", "change")),
+            ]
+            for k, v in c["magnitudes"].items()
+        }
+    require(len(dump(result)) <= limit, "Cited findings exceed report capacity")
+    return result
+
+
 def synthesis(t, d, p, paths, prices, ratings, timeline):
     facts = d["background"]["facts"]
     topics = [
@@ -195,7 +332,7 @@ def synthesis(t, d, p, paths, prices, ratings, timeline):
                 "Write a supported paragraph with valid source IDs for " + k,
             )
             require(
-                x["tests"] and set(x["tests"]) <= prices.keys(),
+                x["tests"] and set(x["tests"]) <= findings["tests"].keys(),
                 "Cite actual forecast IDs",
             )
         require(
@@ -229,6 +366,7 @@ def synthesis(t, d, p, paths, prices, ratings, timeline):
     )
     if "matched" not in t.s:
         findings["critique"] = read(t.root / "challenge.json")["reviews"]
+    findings = staged_report(t, findings)
     result = t.call(
         "synthesis",
         0,

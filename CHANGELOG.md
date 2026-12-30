@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.1 · Large study reporting · 2026-12-30
+
+- Split oversized synthesis inputs across isolated briefing calls, keeping all measurements with their test. Preserve the mapping in briefs.json and carry cited source records into final synthesis.
+- Leave the research, prices, simulations and single-call report path unchanged. See the [runner guide](plugins/monkey-paw/skills/monkey-paw/RUNNER.md) for recovery and replay.
+- Add a [retrospective surprise audit and prospective registration tools](benchmarks/surprise/README.md) for developers.
+
 ## 0.4.0 · Counterfactual effects and discovery · 2026-12-30
 
 - Compare probability differences, ratios and forecaster disagreement for exploratory outcomes, early signals, endpoints and decision checkpoints.
