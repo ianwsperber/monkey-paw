@@ -48,6 +48,16 @@ def new(args):
             text(args.alternative) and args.alternative.strip() != args.event.strip(),
             "Specify a distinct alternative",
         )
+    require(
+        bool(args.collaborator) == bool(args.collaborator_model),
+        "Specify both collaborator and model",
+    )
+    require(text(args.model), "Need actual host model ID")
+    seat = [args.provider, args.model]
+    panel = [
+        seat,
+        [args.collaborator, args.collaborator_model] if args.collaborator else seat,
+    ]
     run_id = uuid.uuid4().hex
     root = Path("studies") / run_id
     root.mkdir(parents=True, exist_ok=False)
@@ -55,6 +65,9 @@ def new(args):
         root / "study.json",
         {
             "id": run_id,
+            "protocol": "full-0.2",
+            "team": panel,
+            "effort": args.effort,
             "event": args.event,
             "as_of": str(args.as_of),
             "start": str(args.start),
@@ -157,9 +170,10 @@ def validate(study, ledger):
     for item in ledger["outcomes"]:
         q = item["test"]
         require(
-            text(q) and q.strip().casefold() not in seen, "Missing or duplicate test"
+            text(q) and (item.get("id", q.strip().casefold()), item["by"]) not in seen,
+            "Missing or duplicate test",
         )
-        seen.add(q.strip().casefold())
+        seen.add((item.get("id", q.strip().casefold()), item["by"]))
         due = date.fromisoformat(item["by"])
         require(start <= due <= end, "Outcome deadline outside horizon")
         refs = item["sources"]
@@ -169,7 +183,7 @@ def validate(study, ledger):
         )
         require(text(item["mechanism"]), "Record a mechanism")
         direct = probability(item["p"])
-        row = {"test": q, "by": item["by"], "direct": direct}
+        row = {"id": item.get("id", ""), "test": q, "by": item["by"], "direct": direct}
         if study["alternative"]:
             alt = probability(item["alternative"])
             row.update(alternative=alt, difference_pp=round(100 * (direct - alt), 6))
@@ -195,7 +209,11 @@ def validate(study, ledger):
 def check(root):
     study = read(root / "study.json")
     require(root.resolve().name == study["id"], "Directory does not match study")
-    rows = validate(study, read(root / "ledger.json"))
+    from team import check_team
+
+    ledger = read(root / "ledger.json")
+    check_team(root, ledger)
+    rows = validate(study, ledger)
     require(text((root / "report.md").read_text(encoding="utf-8")), "Missing report")
     path = root / "probabilities.csv"
     require(not path.is_symlink(), "Output must be a regular file")
@@ -203,6 +221,7 @@ def check(root):
         writer = csv.DictWriter(
             f,
             fieldnames=[
+                "id",
                 "test",
                 "by",
                 "direct",
@@ -224,6 +243,13 @@ def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cmd = cli.add_subparsers(dest="command", required=True)
     create = cmd.add_parser("new", help="Always start a new study in ./studies")
+    create.add_argument("--provider", choices=["codex", "claude"], required=True)
+    create.add_argument("--model", required=True)
+    create.add_argument(
+        "--effort", choices=["low", "medium", "high", "xhigh", "max"], default="high"
+    )
+    create.add_argument("--collaborator", choices=["codex", "claude"])
+    create.add_argument("--collaborator-model")
     create.add_argument("--event", required=True)
     for flag in ("--as-of", "--start"):
         create.add_argument(flag, type=date.fromisoformat, required=True)

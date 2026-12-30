@@ -13,6 +13,9 @@ FILES = [
     "FORMAT.md",
     "agents/openai.yaml",
     "scripts/paw.py",
+    "scripts/team.py",
+    "scripts/worlds.py",
+    "scripts/workers.py",
     "scripts/domains.json",
 ]
 

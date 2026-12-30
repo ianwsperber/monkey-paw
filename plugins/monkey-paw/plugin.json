@@ -1,9 +1,9 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "monkey-paw",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "license": "MIT",
-  "description": "Research a new event, map pivotal decisions and forecast consequential surprises over a chosen horizon.",
+  "description": "Launch the full research team for independent discovery, pivotal forecasts and simulated worlds.",
   "author": {"name": "Monkey Paw"},
   "homepage": "https://ianwsperber.com/monkey-paw",
   "repository": "https://github.com/ianwsperber/monkey-paw",
@@ -15,8 +15,8 @@
         "shortDescription": "Forecast the cascading consequences of an event",
         "longDescription": "Start with an event and a time horizon. Research independent evidence, explore possible worlds, and track the decisions and surprises that could change the forecast.",
         "defaultPrompt": [
-          "What could happen over the next year if a major shipping route closes for a month?",
-          "How would a four-day workweek affect productivity and hiring over two years?"
+          "Launch the full team to forecast what could happen over the next year if a major shipping route closes for a month?",
+          "Launch the full team to research how a four-day workweek affect productivity and hiring over two years?"
         ]
       }
     }

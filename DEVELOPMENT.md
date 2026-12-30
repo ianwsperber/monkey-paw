@@ -1,22 +1,23 @@
 # Developing Monkey Paw
 
-The portable workflow lives in [SKILL.md](plugins/monkey-paw/skills/monkey-paw/SKILL.md). Edit it once. The repository entry points and both plugin manifests use that directory. Research prompts should stay case independent. Run the Python commands from the repository root with Python 3.9 or later. The helpers use only the standard library.
+The portable workflow lives in [SKILL.md](plugins/monkey-paw/skills/monkey-paw/SKILL.md). Edit it once. The repository entry points and both plugin manifests use that directory. Research prompts should stay case independent. Run the Python commands from the repository root with Python 3.9 or later. Install NumPy in your Python environment for simulation and the end-to-end test. Live research also needs the selected provider CLI and credentials. Tests use synthetic responses and spend no provider usage.
 
 ## Run a local study
 
-Ask your assistant to use the skill, or create the workspace yourself. This example uses a hypothetical event. Adjust the cutoff to a date for which evidence is available.
+Ask your assistant to launch the full team with the skill. To test workspace creation yourself, substitute your active model ID and provider in the command below. This example uses a hypothetical event. Adjust the cutoff to a date for which evidence is available.
 
 ```sh
 python3 plugins/monkey-paw/skills/monkey-paw/scripts/paw.py new \
+  --provider codex --model MODEL_ID \
   --event "A major shipping route closes for 30 days" \
   --as-of 2026-12-30 --start 2027-01-01 --months 12 \
   --focus "Delivery times for European manufacturers" \
   --alternative "The route stays open under otherwise identical conditions"
 ```
 
-Each invocation prints a unique path under `studies/`. A second invocation starts over. To resume a particular run, give your assistant its exact path and say to resume. Keep the original study definition intact. The helper never reads previous studies, initiates research or chooses a model. Supply isolated workers only their own packets when your environment supports them. A single chat retains context across passes, which limits independence.
+Each invocation prints a unique path under `studies/`. A second invocation starts over. To resume a particular run, give your assistant its exact path and say to resume. Keep the original study definition intact. Workspace creation alone does no research. The lead runs all four stages with team.py in the skill scripts directory. Only --live dispatches missing calls. The default panel consists of two isolated sessions per task on the current provider at high effort. The sessions can share model biases. Record a second provider only with explicit permission. No solo execution path exists.
 
-Fill the ledger and report as described in the [format guide](plugins/monkey-paw/skills/monkey-paw/FORMAT.md). Substitute the actual directory for RUN below.
+Follow the launch, handoff, review and delivery instructions in the [format guide](plugins/monkey-paw/skills/monkey-paw/FORMAT.md). Substitute the actual directory for RUN below.
 
 ```sh
 python3 plugins/monkey-paw/skills/monkey-paw/scripts/paw.py check studies/RUN

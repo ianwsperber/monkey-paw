@@ -26,6 +26,10 @@ class FreshStudy(unittest.TestCase):
         (self.old / "plan.json").write_text("Old questions and 12-month prices")
         self.args = [
             "new",
+            "--provider",
+            "codex",
+            "--model",
+            "test-model",
             "--event",
             "New chip export rule",
             "--as-of",
@@ -109,9 +113,9 @@ class FreshStudy(unittest.TestCase):
         self.complete()
         (self.run_dir / "ledger.json").write_text(json.dumps(self.ledger))
         (self.run_dir / "report.md").write_text("Test")
-        paw.check(self.run_dir)
-        with (self.run_dir / "probabilities.csv").open() as f:
-            row = next(csv.DictReader(f))
+        with self.assertRaisesRegex(ValueError, "Missing isolated worker"):
+            paw.check(self.run_dir)
+        row = paw.validate(self.study, self.ledger)[0]
         self.assertEqual(float(row["implied"]), 0.3)
         self.assertEqual(float(row["gap_pp"]), -5)
         self.assertEqual(float(row["difference_pp"]), 20)
@@ -156,6 +160,10 @@ class Release(unittest.TestCase):
             for p in Path(tmp).glob("*.zip"):
                 with ZipFile(p) as z:
                     self.assertIsNone(z.testzip())
+                    for f in ("workers.py", "worlds.py", "team.py"):
+                        self.assertTrue(
+                            any(name.endswith("/scripts/" + f) for name in z.namelist())
+                        )
                     prefix = "skills/" if "plugin" in p.name else ""
                     self.assertEqual(
                         z.read(prefix + "monkey-paw/SKILL.md"),

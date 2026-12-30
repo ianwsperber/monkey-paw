@@ -1,18 +1,14 @@
 # Monkey Paw
 
-Give your AI assistant an event and a time horizon. Monkey Paw guides it through a fresh investigation of pivotal decisions, possible worlds and surprising downstream effects.
+Give your AI assistant an event and a time horizon. Monkey Paw launches a team of isolated researchers for a fresh investigation of pivotal decisions, possible worlds and surprising downstream effects.
 
-> A major shipping route closes for a month. What could happen over the next year? Quantify delays for manufacturers in Europe and look for consequences elsewhere that I might miss.
+> Use Monkey Paw and launch the full research team. A major shipping route closes for a month. What could happen over the next year? Quantify delays for manufacturers in Europe and look for consequences elsewhere that I might miss.
 
 [Download the skill](https://github.com/ianwsperber/monkey-paw/releases/latest/download/monkey-paw-skill.zip) · [Read the instructions](plugins/monkey-paw/skills/monkey-paw/SKILL.md) · [Explore the Cuba forecast](https://ianwsperber.com/monkey-paw/cuba-escalation)
 
 ## Start a study without cloning
 
-**Any chat assistant.** Copy the [plain research instructions](https://raw.githubusercontent.com/ianwsperber/monkey-paw/main/plugins/monkey-paw/skills/monkey-paw/SKILL.md) into a new chat, add your question and ask it to run the study. Choose an assistant with access to current sources. It can deliver the forecast in chat without installing anything.
-
-**Claude.** Download the [skill ZIP](https://github.com/ianwsperber/monkey-paw/releases/latest/download/monkey-paw-skill.zip), review it, then [upload the skill](https://support.claude.com/en/articles/12512180-use-skills-in-claude). Ask Claude to use Monkey Paw.
-
-**ChatGPT.** If your workspace offers [skill uploads](https://help.openai.com/en/articles/20001066-skills-in-chatgpt), use the same ZIP under Skills → Add → Upload from your computer. Otherwise use the plain instructions. The plugin package on GitHub is for distribution and testing. It is not a public directory listing.
+Use a host that can run isolated sessions through the authenticated Codex or Claude CLI, with web access for evidence, Python 3.9+ and NumPy. **A full study uses many model calls.** Both panels use the current provider and model at high effort by default. Ask for another effort level if desired. A second provider requires your explicit request or approval. The researcher must stop and explain if it cannot launch the whole team.
 
 **Claude Code.** Install from this repository's marketplace.
 
@@ -27,6 +23,8 @@ codex plugin marketplace add ianwsperber/monkey-paw
 codex plugin add monkey-paw@monkey-paw-tools
 ```
 
+**Skill ZIP.** Install the archive in a compatible host with the same execution capabilities. Uploading instructions to a chat without the matching CLI and local execution cannot run a study.
+
 If you already have a checkout, open it in Codex or Claude Code and ask for a study. The project instructions point to the same workflow. One installation route is enough.
 
 ## What you get
@@ -38,7 +36,9 @@ If you already have a checkout, open it in Codex or Claude Code and ask for a st
 
 Each request starts fresh by default, even if someone previously studied the topic. Ask explicitly to review, extend or compare an existing report. A longer horizon alone never selects a previous run.
 
-Your assistant does the research using its own capabilities. The optional Python helper separates research prompts, creates a fresh working directory and checks the resulting probability tables. It makes no network calls, installs no software and requires no API keys. Your host's access, costs and privacy settings still apply.
+The assistant leads the investigation. The launcher runs independent web evidence, open discovery, domain, focused, gap, milestone and pivotal nomination tasks. It sends each worker its own packet through the chosen provider. Two independent panels estimate the direct and conditional forecasts. The lead evaluates disagreements, quality and timing, inspects 100,000 simulated worlds and resolves fresh challenges. The final check replays the required worker records locally.
+
+Study contents and prompts are sent to the selected provider. Evidence workers can search the web. Local results include prompts, replies and estimates. Your provider's usage limits, costs and privacy terms apply. The package does not publish results.
 
 ## How reliable are the estimates?
 
