@@ -1,0 +1,933 @@
+{
+  "count": 60,
+  "resolved": 52,
+  "rankings": {
+    "js": {
+      "total": {
+        "selected": 9,
+        "resolved": 9,
+        "direction_hits": 2,
+        "upward": 5,
+        "upward_yes": 0,
+        "downward": 4,
+        "downward_no": 2,
+        "low_prior_up": 4,
+        "low_prior_yes": 0,
+        "up_prior": 0.36,
+        "up_informed": 0.5594605,
+        "hit_rate": 0.2222222222222222,
+        "direct_direction": 0.43722222222222223,
+        "direct_brier": 0.16139583333333332,
+        "direct_log": 0.48341976675735154,
+        "informed_direction": 0.6113513888888888,
+        "informed_brier": 0.3143856695645833,
+        "informed_log": 0.8564636521977742
+      },
+      "macro": {
+        "hit_rate": 0.2222222222222222,
+        "direct_direction": 0.43722222222222223,
+        "informed_direction": 0.6113513888888888,
+        "direct_brier": 0.16139583333333332,
+        "informed_brier": 0.31438566956458336,
+        "direct_log": 0.48341976675735154,
+        "informed_log": 0.8564636521977742
+      },
+      "cases": {
+        "hungary": {
+          "selected": 3,
+          "resolved": 3,
+          "direction_hits": 1,
+          "upward": 1,
+          "upward_yes": 0,
+          "downward": 2,
+          "downward_no": 1,
+          "low_prior_up": 1,
+          "low_prior_yes": 0,
+          "up_prior": 0.065,
+          "up_informed": 0.21738,
+          "hit_rate": 0.3333333333333333,
+          "direct_direction": 0.3833333333333333,
+          "direct_brier": 0.18987916666666668,
+          "direct_log": 0.5284881027561154,
+          "informed_direction": 0.5489366666666666,
+          "informed_brier": 0.2635996793666667,
+          "informed_log": 0.7413451027490021
+        },
+        "ecb": {
+          "selected": 3,
+          "resolved": 3,
+          "direction_hits": 0,
+          "upward": 3,
+          "upward_yes": 0,
+          "downward": 0,
+          "downward_no": 0,
+          "low_prior_up": 2,
+          "low_prior_yes": 0,
+          "up_prior": 0.505,
+          "up_informed": 0.7722208333333334,
+          "hit_rate": 0.0,
+          "direct_direction": 0.505,
+          "direct_brier": 0.25555416666666664,
+          "direct_log": 0.7043026144209988,
+          "informed_direction": 0.7722208333333334,
+          "informed_brier": 0.59953375849375,
+          "informed_log": 1.515848713996783
+        },
+        "hockey": {
+          "selected": 3,
+          "resolved": 3,
+          "direction_hits": 1,
+          "upward": 1,
+          "upward_yes": 0,
+          "downward": 2,
+          "downward_no": 1,
+          "low_prior_up": 1,
+          "low_prior_yes": 0,
+          "up_prior": 0.22,
+          "up_informed": 0.26326,
+          "hit_rate": 0.3333333333333333,
+          "direct_direction": 0.42333333333333334,
+          "direct_brier": 0.038754166666666666,
+          "direct_log": 0.2174685830949404,
+          "informed_direction": 0.5128966666666667,
+          "informed_brier": 0.08002357083333331,
+          "informed_log": 0.31219713984753755
+        }
+      }
+    },
+    "points": {
+      "total": {
+        "selected": 9,
+        "resolved": 9,
+        "direction_hits": 1,
+        "upward": 5,
+        "upward_yes": 0,
+        "downward": 4,
+        "downward_no": 1,
+        "low_prior_up": 4,
+        "low_prior_yes": 0,
+        "up_prior": 0.36,
+        "up_informed": 0.5594605,
+        "hit_rate": 0.1111111111111111,
+        "direct_direction": 0.40388888888888885,
+        "direct_brier": 0.19134027777777776,
+        "direct_log": 0.5512638531474561,
+        "informed_direction": 0.5788736111111111,
+        "informed_brier": 0.35116247956458335,
+        "informed_log": 0.940704837504374
+      },
+      "macro": {
+        "hit_rate": 0.1111111111111111,
+        "direct_direction": 0.4038888888888889,
+        "informed_direction": 0.5788736111111111,
+        "direct_brier": 0.19134027777777776,
+        "informed_brier": 0.35116247956458335,
+        "direct_log": 0.5512638531474561,
+        "informed_log": 0.940704837504374
+      },
+      "cases": {
+        "hungary": {
+          "selected": 3,
+          "resolved": 3,
+          "direction_hits": 1,
+          "upward": 1,
+          "upward_yes": 0,
+          "downward": 2,
+          "downward_no": 1,
+          "low_prior_up": 1,
+          "low_prior_yes": 0,
+          "up_prior": 0.065,
+          "up_informed": 0.21738,
+          "hit_rate": 0.3333333333333333,
+          "direct_direction": 0.3833333333333333,
+          "direct_brier": 0.18987916666666668,
+          "direct_log": 0.5284881027561154,
+          "informed_direction": 0.5489366666666666,
+          "informed_brier": 0.2635996793666667,
+          "informed_log": 0.7413451027490021
+        },
+        "ecb": {
+          "selected": 3,
+          "resolved": 3,
+          "direction_hits": 0,
+          "upward": 3,
+          "upward_yes": 0,
+          "downward": 0,
+          "downward_no": 0,
+          "low_prior_up": 2,
+          "low_prior_yes": 0,
+          "up_prior": 0.505,
+          "up_informed": 0.7722208333333334,
+          "hit_rate": 0.0,
+          "direct_direction": 0.505,
+          "direct_brier": 0.25555416666666664,
+          "direct_log": 0.7043026144209988,
+          "informed_direction": 0.7722208333333334,
+          "informed_brier": 0.59953375849375,
+          "informed_log": 1.515848713996783
+        },
+        "hockey": {
+          "selected": 3,
+          "resolved": 3,
+          "direction_hits": 0,
+          "upward": 1,
+          "upward_yes": 0,
+          "downward": 2,
+          "downward_no": 0,
+          "low_prior_up": 1,
+          "low_prior_yes": 0,
+          "up_prior": 0.22,
+          "up_informed": 0.26326,
+          "hit_rate": 0.0,
+          "direct_direction": 0.32333333333333336,
+          "direct_brier": 0.1285875,
+          "direct_log": 0.421000842265254,
+          "informed_direction": 0.4154633333333333,
+          "informed_brier": 0.19035400083333331,
+          "informed_log": 0.5649206957673368
+        }
+      }
+    },
+    "agreement": {
+      "total": {
+        "selected": 9,
+        "resolved": 9,
+        "direction_hits": 2,
+        "upward": 3,
+        "upward_yes": 0,
+        "downward": 6,
+        "downward_no": 2,
+        "low_prior_up": 2,
+        "low_prior_yes": 0,
+        "up_prior": 0.27416666666666667,
+        "up_informed": 0.44432166666666667,
+        "hit_rate": 0.2222222222222222,
+        "direct_direction": 0.3963888888888889,
+        "direct_brier": 0.16290625,
+        "direct_log": 0.49167243584751447,
+        "informed_direction": 0.5523227777777777,
+        "informed_brier": 0.2589088087638889,
+        "informed_log": 0.7397861572405311
+      },
+      "macro": {
+        "hit_rate": 0.2222222222222222,
+        "direct_direction": 0.3963888888888889,
+        "informed_direction": 0.5523227777777777,
+        "direct_brier": 0.16290625,
+        "informed_brier": 0.2589088087638889,
+        "direct_log": 0.49167243584751447,
+        "informed_log": 0.7397861572405311
+      },
+      "cases": {
+        "hungary": {
+          "selected": 3,
+          "resolved": 3,
+          "direction_hits": 1,
+          "upward": 1,
+          "upward_yes": 0,
+          "downward": 2,
+          "downward_no": 1,
+          "low_prior_up": 1,
+          "low_prior_yes": 0,
+          "up_prior": 0.065,
+          "up_informed": 0.21738,
+          "hit_rate": 0.3333333333333333,
+          "direct_direction": 0.3833333333333333,
+          "direct_brier": 0.18987916666666668,
+          "direct_log": 0.5284881027561154,
+          "informed_direction": 0.5489366666666666,
+          "informed_brier": 0.2635996793666667,
+          "informed_log": 0.7413451027490021
+        },
+        "ecb": {
+          "selected": 3,
+          "resolved": 3,
+          "direction_hits": 1,
+          "upward": 1,
+          "upward_yes": 0,
+          "downward": 2,
+          "downward_no": 1,
+          "low_prior_up": 0,
+          "low_prior_yes": 0,
+          "up_prior": 0.5375,
+          "up_informed": 0.852325,
+          "hit_rate": 0.3333333333333333,
+          "direct_direction": 0.4825,
+          "direct_brier": 0.17025208333333333,
+          "direct_log": 0.5255283625211741,
+          "informed_direction": 0.6925683333333333,
+          "informed_brier": 0.3227727460916667,
+          "informed_log": 0.9130926732052544
+        },
+        "hockey": {
+          "selected": 3,
+          "resolved": 3,
+          "direction_hits": 0,
+          "upward": 1,
+          "upward_yes": 0,
+          "downward": 2,
+          "downward_no": 0,
+          "low_prior_up": 1,
+          "low_prior_yes": 0,
+          "up_prior": 0.22,
+          "up_informed": 0.26326,
+          "hit_rate": 0.0,
+          "direct_direction": 0.32333333333333336,
+          "direct_brier": 0.1285875,
+          "direct_log": 0.421000842265254,
+          "informed_direction": 0.4154633333333333,
+          "informed_brier": 0.19035400083333331,
+          "informed_log": 0.5649206957673368
+        }
+      }
+    },
+    "confidence": {
+      "total": {
+        "selected": 9,
+        "resolved": 7,
+        "direction_hits": 7,
+        "upward": 3,
+        "upward_yes": 3,
+        "downward": 4,
+        "downward_no": 4,
+        "low_prior_up": 0,
+        "low_prior_yes": 0,
+        "up_prior": 0.9025,
+        "up_informed": 0.9346616666666666,
+        "hit_rate": 1.0,
+        "direct_direction": 0.9225,
+        "direct_brier": 0.006704464285714286,
+        "direct_log": 0.08108357926840153,
+        "informed_direction": 0.9386171428571428,
+        "informed_brier": 0.004383424064285715,
+        "informed_log": 0.06370226264436378
+      },
+      "macro": {
+        "hit_rate": 1.0,
+        "direct_direction": 0.9204166666666667,
+        "informed_direction": 0.9386572222222221,
+        "direct_brier": 0.0070593750000000005,
+        "informed_brier": 0.004429986980555556,
+        "direct_log": 0.08336284797637365,
+        "informed_log": 0.06368979175332626
+      },
+      "cases": {
+        "hungary": {
+          "selected": 3,
+          "resolved": 2,
+          "direction_hits": 2,
+          "upward": 2,
+          "upward_yes": 2,
+          "downward": 0,
+          "downward_no": 0,
+          "low_prior_up": 0,
+          "low_prior_yes": 0,
+          "up_prior": 0.89125,
+          "up_informed": 0.928005,
+          "hit_rate": 1.0,
+          "direct_direction": 0.89125,
+          "direct_brier": 0.012278125000000003,
+          "direct_log": 0.11541463042949908,
+          "informed_direction": 0.928005,
+          "informed_brier": 0.006642138050000003,
+          "informed_log": 0.07556587452731015
+        },
+        "ecb": {
+          "selected": 3,
+          "resolved": 2,
+          "direction_hits": 2,
+          "upward": 1,
+          "upward_yes": 1,
+          "downward": 1,
+          "downward_no": 1,
+          "low_prior_up": 0,
+          "low_prior_yes": 0,
+          "up_prior": 0.925,
+          "up_informed": 0.947975,
+          "hit_rate": 1.0,
+          "direct_direction": 0.935,
+          "direct_brier": 0.004324999999999997,
+          "direct_log": 0.06726594647905308,
+          "informed_direction": 0.9495899999999999,
+          "informed_brier": 0.0025437763249999993,
+          "informed_log": 0.0517264127420796
+        },
+        "hockey": {
+          "selected": 3,
+          "resolved": 3,
+          "direction_hits": 3,
+          "upward": 0,
+          "upward_yes": 0,
+          "downward": 3,
+          "downward_no": 3,
+          "low_prior_up": 0,
+          "low_prior_yes": 0,
+          "up_prior": null,
+          "up_informed": null,
+          "hit_rate": 1.0,
+          "direct_direction": 0.9349999999999999,
+          "direct_brier": 0.004575000000000001,
+          "direct_log": 0.06740796702056878,
+          "informed_direction": 0.9383766666666666,
+          "informed_brier": 0.004104046566666667,
+          "informed_log": 0.06377708799058901
+        }
+      }
+    },
+    "all": {
+      "total": {
+        "selected": 60,
+        "resolved": 52,
+        "direction_hits": 21,
+        "upward": 30,
+        "upward_yes": 10,
+        "downward": 22,
+        "downward_no": 11,
+        "low_prior_up": 21,
+        "low_prior_yes": 5,
+        "up_prior": 0.4105416666666667,
+        "up_informed": 0.4845155,
+        "hit_rate": 0.40384615384615385,
+        "direct_direction": 0.48064903846153845,
+        "direct_brier": 0.17676974158653846,
+        "direct_log": 0.5354611504158907,
+        "informed_direction": 0.5488405288461539,
+        "informed_brier": 0.21404636841911057,
+        "informed_log": 0.6103829288345557
+      },
+      "macro": {
+        "hit_rate": 0.401889338731444,
+        "direct_direction": 0.4756503879892038,
+        "informed_direction": 0.5452516835357625,
+        "direct_brier": 0.178326151632085,
+        "informed_brier": 0.21504193837488358,
+        "direct_log": 0.5449731739432317,
+        "informed_log": 0.6155763303712173
+      },
+      "cases": {
+        "hungary": {
+          "selected": 20,
+          "resolved": 13,
+          "direction_hits": 5,
+          "upward": 10,
+          "upward_yes": 4,
+          "downward": 3,
+          "downward_no": 1,
+          "low_prior_up": 7,
+          "low_prior_yes": 1,
+          "up_prior": 0.43925,
+          "up_informed": 0.5018335,
+          "hit_rate": 0.38461538461538464,
+          "direct_direction": 0.4342307692307692,
+          "direct_brier": 0.19024230769230768,
+          "direct_log": 0.6198144129538382,
+          "informed_direction": 0.5092380769230769,
+          "informed_brier": 0.21812949685576924,
+          "informed_log": 0.6455863912571561
+        },
+        "ecb": {
+          "selected": 20,
+          "resolved": 19,
+          "direction_hits": 8,
+          "upward": 10,
+          "upward_yes": 4,
+          "downward": 9,
+          "downward_no": 4,
+          "low_prior_up": 5,
+          "low_prior_yes": 2,
+          "up_prior": 0.54975,
+          "up_informed": 0.690378,
+          "hit_rate": 0.42105263157894735,
+          "direct_direction": 0.5056578947368421,
+          "direct_brier": 0.17584638157894736,
+          "direct_log": 0.5157097242907179,
+          "informed_direction": 0.6107269736842105,
+          "informed_brier": 0.24519866670888157,
+          "informed_log": 0.6755627840760453
+        },
+        "hockey": {
+          "selected": 20,
+          "resolved": 20,
+          "direction_hits": 8,
+          "upward": 10,
+          "upward_yes": 2,
+          "downward": 10,
+          "downward_no": 6,
+          "low_prior_up": 9,
+          "low_prior_yes": 2,
+          "up_prior": 0.242625,
+          "up_informed": 0.261335,
+          "hit_rate": 0.4,
+          "direct_direction": 0.4870625,
+          "direct_brier": 0.168889765625,
+          "direct_log": 0.4993953845851391,
+          "informed_direction": 0.51579,
+          "informed_brier": 0.18179765155999997,
+          "informed_log": 0.5255798157804503
+        }
+      }
+    }
+  },
+  "calibration": {
+    "macro": {
+      "direct": [
+        0.178326151632085,
+        0.5449731739432317
+      ],
+      "control": [
+        0.19394384175114712,
+        0.576168898758124
+      ],
+      "informed": [
+        0.2150419383748836,
+        0.6155763303712172
+      ],
+      "halfway": [
+        0.1941080522499709,
+        0.5706788354039802
+      ],
+      "agree_only": [
+        0.20823842848629723,
+        0.6019288420096912
+      ],
+      "held_out": [
+        0.178326151632085,
+        0.5449731739432317
+      ]
+    },
+    "events": {
+      "hungary": {
+        "direct": [
+          0.19024230769230768,
+          0.6198144129538382
+        ],
+        "control": [
+          0.2097010635692308,
+          0.6584244089864248
+        ],
+        "informed": [
+          0.21812949685576927,
+          0.645586391257156
+        ],
+        "halfway": [
+          0.20189961796394235,
+          0.6216354397985451
+        ],
+        "agree_only": [
+          0.2176284661096154,
+          0.6455509902549869
+        ],
+        "held_out": [
+          0.19024230769230768,
+          0.6198144129538382
+        ]
+      },
+      "ecb": {
+        "direct": [
+          0.17584638157894739,
+          0.5157097242907178
+        ],
+        "control": [
+          0.20260597368421052,
+          0.575759886266771
+        ],
+        "informed": [
+          0.24519866670888157,
+          0.6755627840760454
+        ],
+        "halfway": [
+          0.20566849480222044,
+          0.578706586363257
+        ],
+        "agree_only": [
+          0.2265201251542763,
+          0.6372042846695053
+        ],
+        "held_out": [
+          0.17584638157894739,
+          0.5157097242907178
+        ]
+      },
+      "hockey": {
+        "direct": [
+          0.168889765625,
+          0.4993953845851391
+        ],
+        "control": [
+          0.16952448800000003,
+          0.4943224010211764
+        ],
+        "informed": [
+          0.18179765156000002,
+          0.5255798157804502
+        ],
+        "halfway": [
+          0.17475604398374994,
+          0.5116944800501387
+        ],
+        "agree_only": [
+          0.180566694195,
+          0.5230312511045816
+        ],
+        "held_out": [
+          0.168889765625,
+          0.4993953845851391
+        ]
+      }
+    },
+    "better_both": {
+      "direct": 3,
+      "control": 2,
+      "informed": 0,
+      "halfway": 3,
+      "agree_only": 3,
+      "held_out": 3
+    },
+    "weights": {
+      "hungary": 0,
+      "ecb": 0,
+      "hockey": 0
+    },
+    "missing_delta_vs_informed": {
+      "direct": [
+        [
+          -0.03543506475364583,
+          -0.028302231420312497
+        ],
+        [
+          -0.07980519143131631,
+          -0.04214709578398352
+        ]
+      ],
+      "control": [
+        [
+          -0.021250326730312494,
+          -0.009361160063645835
+        ],
+        [
+          -0.04659722885695846,
+          0.0207180227773812
+        ]
+      ],
+      "informed": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "halfway": [
+        [
+          -0.019989900752734373,
+          -0.016423484086067704
+        ],
+        [
+          -0.048384828516042915,
+          -0.03041075269317168
+        ]
+      ],
+      "agree_only": [
+        [
+          -0.006814137062708332,
+          -0.0046403037293750015
+        ],
+        [
+          -0.014331201037464016,
+          -0.004356094797717747
+        ]
+      ],
+      "held_out": [
+        [
+          -0.03543506475364583,
+          -0.028302231420312497
+        ],
+        [
+          -0.07980519143131631,
+          -0.04214709578398352
+        ]
+      ]
+    }
+  },
+  "grouped": {
+    "macro": {
+      "direct": [
+        0.178326151632085,
+        0.5449731739432317
+      ],
+      "control": [
+        0.19394384175114712,
+        0.576168898758124
+      ],
+      "informed": [
+        0.2150419383748836,
+        0.6155763303712172
+      ],
+      "halfway": [
+        0.1941080522499709,
+        0.5706788354039802
+      ],
+      "agree_only": [
+        0.20823842848629723,
+        0.6019288420096912
+      ],
+      "held_out": [
+        0.178326151632085,
+        0.5449731739432317
+      ]
+    },
+    "events": {
+      "hungary": {
+        "direct": [
+          0.19024230769230768,
+          0.6198144129538382
+        ],
+        "control": [
+          0.2097010635692308,
+          0.6584244089864248
+        ],
+        "informed": [
+          0.21812949685576927,
+          0.645586391257156
+        ],
+        "halfway": [
+          0.20189961796394235,
+          0.6216354397985451
+        ],
+        "agree_only": [
+          0.2176284661096154,
+          0.6455509902549869
+        ],
+        "held_out": [
+          0.19024230769230768,
+          0.6198144129538382
+        ]
+      },
+      "ecb": {
+        "direct": [
+          0.17584638157894739,
+          0.5157097242907178
+        ],
+        "control": [
+          0.20260597368421052,
+          0.575759886266771
+        ],
+        "informed": [
+          0.24519866670888157,
+          0.6755627840760454
+        ],
+        "halfway": [
+          0.20566849480222044,
+          0.578706586363257
+        ],
+        "agree_only": [
+          0.2265201251542763,
+          0.6372042846695053
+        ],
+        "held_out": [
+          0.17584638157894739,
+          0.5157097242907178
+        ]
+      },
+      "hockey": {
+        "direct": [
+          0.168889765625,
+          0.4993953845851391
+        ],
+        "control": [
+          0.16952448800000003,
+          0.4943224010211764
+        ],
+        "informed": [
+          0.18179765156000002,
+          0.5255798157804502
+        ],
+        "halfway": [
+          0.17475604398374994,
+          0.5116944800501387
+        ],
+        "agree_only": [
+          0.180566694195,
+          0.5230312511045816
+        ],
+        "held_out": [
+          0.168889765625,
+          0.4993953845851391
+        ]
+      }
+    },
+    "better_both": {
+      "direct": 3,
+      "control": 2,
+      "informed": 0,
+      "halfway": 3,
+      "agree_only": 3,
+      "held_out": 3
+    },
+    "weights": {
+      "hungary": 0,
+      "ecb": 0,
+      "hockey": 0
+    },
+    "missing_delta_vs_informed": {}
+  },
+  "excluded": "hungary",
+  "without_largest": {
+    "macro": {
+      "direct": [
+        0.1723680736019737,
+        0.5075525544379285
+      ],
+      "control": [
+        0.18606523084210527,
+        0.5350411436439737
+      ],
+      "informed": [
+        0.2134981591344408,
+        0.6005712999282478
+      ],
+      "halfway": [
+        0.1902122693929852,
+        0.5452005332066978
+      ],
+      "agree_only": [
+        0.20354340967463813,
+        0.5801177678870435
+      ],
+      "held_out": [
+        0.1723680736019737,
+        0.5075525544379285
+      ]
+    },
+    "events": {
+      "ecb": {
+        "direct": [
+          0.17584638157894739,
+          0.5157097242907178
+        ],
+        "control": [
+          0.20260597368421052,
+          0.575759886266771
+        ],
+        "informed": [
+          0.24519866670888157,
+          0.6755627840760454
+        ],
+        "halfway": [
+          0.20566849480222044,
+          0.578706586363257
+        ],
+        "agree_only": [
+          0.2265201251542763,
+          0.6372042846695053
+        ],
+        "held_out": [
+          0.17584638157894739,
+          0.5157097242907178
+        ]
+      },
+      "hockey": {
+        "direct": [
+          0.168889765625,
+          0.4993953845851391
+        ],
+        "control": [
+          0.16952448800000003,
+          0.4943224010211764
+        ],
+        "informed": [
+          0.18179765156000002,
+          0.5255798157804502
+        ],
+        "halfway": [
+          0.17475604398374994,
+          0.5116944800501387
+        ],
+        "agree_only": [
+          0.180566694195,
+          0.5230312511045816
+        ],
+        "held_out": [
+          0.168889765625,
+          0.4993953845851391
+        ]
+      }
+    },
+    "better_both": {
+      "direct": 2,
+      "control": 2,
+      "informed": 0,
+      "halfway": 2,
+      "agree_only": 2,
+      "held_out": 2
+    },
+    "weights": {
+      "ecb": 0,
+      "hockey": 0
+    },
+    "missing_delta_vs_informed": {
+      "direct": [
+        [
+          -0.039972878404218745,
+          -0.03937287840421874
+        ],
+        [
+          -0.09677629220328215,
+          -0.08871024012137205
+        ]
+      ],
+      "control": [
+        [
+          -0.026372835966718744,
+          -0.02622283596671874
+        ],
+        [
+          -0.06311252324014559,
+          -0.06065232934393412
+        ]
+      ],
+      "informed": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "halfway": [
+        [
+          -0.022586835443789057,
+          -0.022286835443789055
+        ],
+        [
+          -0.05712571389530946,
+          -0.05279375961665525
+        ]
+      ],
+      "agree_only": [
+        [
+          -0.009487785920937498,
+          -0.009487785920937498
+        ],
+        [
+          -0.019494569556040873,
+          -0.019494569556040873
+        ]
+      ],
+      "held_out": [
+        [
+          -0.039972878404218745,
+          -0.03937287840421874
+        ],
+        [
+          -0.09677629220328215,
+          -0.08871024012137205
+        ]
+      ]
+    }
+  }
+}

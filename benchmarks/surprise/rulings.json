@@ -1,0 +1,1496 @@
+{
+  "artemis": {
+    "Q01": {
+      "direct": 0.97,
+      "closed": 0.92,
+      "archive": 0.92,
+      "family": "Q01",
+      "outcome": 1,
+      "reason": "NASA reported Orion departing Earth orbit on its way to the Moon.",
+      "sources": [
+        "https://www.nasa.gov/news-release/nasas-artemis-ii-mission-leaves-earth-orbit-for-flight-around-moon/"
+      ]
+    },
+    "Q02": {
+      "direct": 0.05,
+      "closed": 0.02768,
+      "archive": 0.0096,
+      "family": "Q02",
+      "outcome": 0,
+      "reason": "The flight trajectory records one lunar flyby on the return path to Earth with no capture into lunar orbit.",
+      "sources": [
+        "https://science.nasa.gov/svs/artemis-ii-mission-trajectory/",
+        "https://science.nasa.gov/svs/nominal-reference-artemis-ii-mission-trajectory/"
+      ]
+    },
+    "Q03": {
+      "direct": 0.9,
+      "closed": 0.82808,
+      "archive": 0.3224,
+      "family": "Q01",
+      "outcome": 1,
+      "reason": "The maximum distance of 252,756 miles surpassed Apollo 13's record.",
+      "sources": [
+        "https://www.nasa.gov/blogs/missions/2026/04/06/artemis-ii-flight-day-6-crew-wraps-historic-lunar-flyby/"
+      ]
+    },
+    "Q04": {
+      "direct": 0.95,
+      "closed": 0.85568,
+      "archive": 0.8928,
+      "family": "Q01",
+      "outcome": 1,
+      "reason": "NASA reported 4,067 miles at closest approach.",
+      "sources": [
+        "https://www.nasa.gov/blogs/missions/2026/04/06/artemis-ii-flight-day-6-crew-wraps-historic-lunar-flyby/"
+      ]
+    },
+    "Q05": {
+      "direct": 0.03,
+      "closed": 0.27608,
+      "archive": 0.8468,
+      "family": "Q05",
+      "outcome": 1,
+      "reason": "The crew observed an eclipse lasting nearly an hour with the corona visible around the Moon.",
+      "sources": [
+        "https://www.nasa.gov/blogs/missions/2026/04/06/artemis-ii-flight-day-6-crew-wraps-historic-lunar-flyby/",
+        "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/"
+      ]
+    },
+    "Q06": {
+      "direct": 0.02,
+      "closed": 0.00928,
+      "archive": 0.0188,
+      "family": "Q05",
+      "outcome": 1,
+      "reason": "NASA reported six impact flashes observed by the crew.",
+      "sources": [
+        "https://www.nasa.gov/blogs/missions/2026/04/06/artemis-ii-flight-day-6-crew-wraps-historic-lunar-flyby/"
+      ]
+    },
+    "Q07": {
+      "direct": 0.1,
+      "closed": 0.076,
+      "archive": 0.238,
+      "family": "Q07",
+      "outcome": 1,
+      "reason": "NASA reported a 15-minute audio conversation between the spacecraft and the ISS crew.",
+      "sources": [
+        "https://www.nasa.gov/blogs/missions/2026/04/07/artemis-ii-flight-day-7-crew-makes-long%E2%80%91distance-call-begins-return/"
+      ]
+    },
+    "Q08": {
+      "direct": 0.85,
+      "closed": 0.868,
+      "archive": 0.922,
+      "family": "Q07",
+      "outcome": 1,
+      "reason": "President Trump spoke with the astronauts after their lunar observation period.",
+      "sources": [
+        "https://www.nasa.gov/blogs/missions/2026/04/06/artemis-ii-flight-day-6-crew-wraps-historic-lunar-flyby/"
+      ]
+    },
+    "Q09": {
+      "direct": 0.95,
+      "closed": 0.51,
+      "archive": 0.4164,
+      "family": "Q09",
+      "outcome": 0,
+      "reason": "April 1 evening launch and April 10 evening splashdown were less than 240 hours apart.",
+      "sources": [
+        "https://www.nasa.gov/news-release/liftoff-nasa-launches-astronauts-on-historic-artemis-moon-mission/",
+        "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/"
+      ]
+    },
+    "Q10": {
+      "direct": 0.95,
+      "closed": 0.938,
+      "archive": 0.934,
+      "family": "Q09",
+      "outcome": 1,
+      "reason": "Orion splashed down off San Diego.",
+      "sources": [
+        "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/"
+      ]
+    },
+    "Q11": {
+      "direct": 0.98,
+      "closed": 0.9776,
+      "archive": 0.9752,
+      "family": "Q09",
+      "outcome": 1,
+      "reason": "All four crew members returned safely.",
+      "sources": [
+        "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/"
+      ]
+    },
+    "Q12": {
+      "direct": 0.85,
+      "closed": 0.8472,
+      "archive": 0.2768,
+      "family": "Q09",
+      "outcome": 0,
+      "reason": "NASA's corrected official distance was 695,081 miles. The agency updated the total on May 7.",
+      "sources": [
+        "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/"
+      ]
+    }
+  },
+  "cup": {
+    "Q01": {
+      "direct": 0.78,
+      "closed": 0.7402,
+      "archive": 0.76,
+      "family": "Q01",
+      "outcome": 1,
+      "reason": "Mexico lost to England in the round of 16.",
+      "sources": [
+        "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/match-schedule-fixtures-results-teams-stadiums"
+      ]
+    },
+    "Q02": {
+      "direct": 0.62,
+      "closed": 0.5974,
+      "archive": 0.5525,
+      "family": "Q01",
+      "outcome": 1,
+      "reason": "Canada lost to Morocco in the round of 16.",
+      "sources": [
+        "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/match-schedule-fixtures-results-teams-stadiums"
+      ]
+    },
+    "Q03": {
+      "direct": 0.85,
+      "closed": 0.8145,
+      "archive": 0.7975,
+      "family": "Q01",
+      "outcome": 1,
+      "reason": "The US lost to Belgium in the round of 16.",
+      "sources": [
+        "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/match-schedule-fixtures-results-teams-stadiums"
+      ]
+    },
+    "Q04": {
+      "direct": 0.75,
+      "closed": 0.43,
+      "archive": 0.75,
+      "family": "Q01",
+      "outcome": 0,
+      "reason": "All three co-hosts were eliminated in that round.",
+      "sources": [
+        "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/match-schedule-fixtures-results-teams-stadiums"
+      ]
+    },
+    "Q05": {
+      "direct": 0.45,
+      "closed": 0.2515,
+      "archive": 0.3025,
+      "family": "Q05",
+      "outcome": 1,
+      "reason": "Morocco reached a quarterfinal.",
+      "sources": [
+        "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/match-schedule-fixtures-results-teams-stadiums"
+      ]
+    },
+    "Q06": {
+      "direct": 0.48,
+      "closed": 0.2958,
+      "archive": 0.3475,
+      "family": "Q05",
+      "outcome": 0,
+      "reason": "The eight quarterfinalists were France, Morocco, Spain, Belgium, Norway, England, Argentina and Switzerland.",
+      "sources": [
+        "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/match-schedule-fixtures-results-teams-stadiums"
+      ]
+    },
+    "Q07": {
+      "direct": 0.28,
+      "closed": 0.2999,
+      "archive": 0.1925,
+      "family": "Q07",
+      "outcome": 0,
+      "reason": "Argentina was the only South American semifinalist.",
+      "sources": [
+        "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/match-schedule-fixtures-results-teams-stadiums"
+      ]
+    },
+    "Q08": {
+      "direct": 0.35,
+      "closed": 0.3456,
+      "archive": 0.345,
+      "family": "Q07",
+      "outcome": 0,
+      "reason": "Spain and Argentina contested the final.",
+      "sources": [
+        "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/spain-argentina-final-report-highlights"
+      ]
+    },
+    "Q09": {
+      "direct": 0.1,
+      "closed": 0.0814,
+      "archive": 0.08375,
+      "family": "Q09",
+      "outcome": 0,
+      "reason": "Spain beat Argentina 1–0.",
+      "sources": [
+        "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/spain-argentina-final-report-highlights"
+      ]
+    },
+    "Q10": {
+      "direct": 0.12,
+      "closed": 0.0529,
+      "archive": 0.0525,
+      "family": "Q09",
+      "outcome": 0,
+      "reason": "Spain had already won the World Cup once.",
+      "sources": [
+        "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/spain-argentina-final-report-highlights"
+      ]
+    },
+    "Q11": {
+      "direct": 0.3,
+      "closed": 0.3,
+      "archive": 0.3,
+      "family": "Q11",
+      "outcome": 1,
+      "reason": "Spain scored the winner in extra time.",
+      "sources": [
+        "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/spain-argentina-final-report-highlights"
+      ]
+    },
+    "Q12": {
+      "direct": 0.42,
+      "closed": 0.4086,
+      "archive": 0.41,
+      "family": "Q11",
+      "outcome": 0,
+      "reason": "Spain beat France 2–0 and Argentina beat England 2–1, with no shootout.",
+      "sources": [
+        "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/match-schedule-fixtures-results-teams-stadiums"
+      ]
+    },
+    "Q13": {
+      "direct": 0.4,
+      "closed": 0.4486,
+      "archive": 0.45,
+      "family": "Q13",
+      "outcome": 1,
+      "reason": "Mbappé scored ten goals.",
+      "sources": [
+        "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/award-winners"
+      ]
+    },
+    "Q14": {
+      "direct": 0.3,
+      "closed": 0.5486,
+      "archive": 0.25,
+      "family": "Q13",
+      "outcome": 1,
+      "reason": "FIFA counted 308 goals.",
+      "sources": [
+        "https://football-technology.fifa.com/tournament-organisation/fifa-world-cup-2026-by-the-numbers"
+      ]
+    },
+    "Q15": {
+      "direct": 0.55,
+      "closed": 0.5972,
+      "archive": 0.7025,
+      "family": "Q13",
+      "outcome": 1,
+      "reason": "England scored six against France in the third-place match.",
+      "sources": [
+        "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/match-schedule-fixtures-results-teams-stadiums"
+      ]
+    },
+    "Q16": {
+      "direct": 0.78,
+      "closed": 0.8786,
+      "archive": 0.88,
+      "family": "Q16",
+      "outcome": 1,
+      "reason": "FIFA reported 6,810,966 spectators.",
+      "sources": [
+        "https://football-technology.fifa.com/tournament-organisation/fifa-world-cup-2026-by-the-numbers"
+      ]
+    }
+  },
+  "fomc": {
+    "Q01": {
+      "direct": 0.38,
+      "closed": 0.3,
+      "archive": 0.03,
+      "family": "Q01",
+      "outcome": 0,
+      "reason": "The June 17 decision left the target at 3.50 to 3.75 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm"
+      ]
+    },
+    "Q02": {
+      "direct": 0.25,
+      "closed": 0.18,
+      "archive": 0.168,
+      "family": "Q01",
+      "outcome": 0,
+      "reason": "The statement recorded a unanimous 12–0 vote.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm"
+      ]
+    },
+    "Q03": {
+      "direct": 0.62,
+      "closed": 0.846,
+      "archive": 0.9134,
+      "family": "Q01",
+      "outcome": 1,
+      "reason": "The June median year-end federal funds rate was 3.8 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260617.htm"
+      ]
+    },
+    "Q04": {
+      "direct": 0.22,
+      "closed": 0.255,
+      "archive": 0.8776,
+      "family": "Q04",
+      "outcome": 1,
+      "reason": "Table 1 put the 2026 median for headline PCE inflation at 3.6 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260617.htm"
+      ]
+    },
+    "Q05": {
+      "direct": 0.28,
+      "closed": 0.235,
+      "archive": 0.1209,
+      "family": "Q01",
+      "outcome": 0,
+      "reason": "The July 29 target was still 3.50 to 3.75 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm"
+      ]
+    },
+    "Q06": {
+      "direct": 0.35,
+      "closed": 0.299,
+      "archive": 0.4015,
+      "family": "Q06",
+      "outcome": 1,
+      "reason": "The ten-year constant maturity rate reached 4.96% on September 11.",
+      "sources": [
+        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-06-15&coed=2026-09-13"
+      ]
+    },
+    "Q07": {
+      "direct": 0.33,
+      "closed": 0.145,
+      "archive": 0.0851,
+      "family": "Q06",
+      "outcome": 0,
+      "reason": "The two-year yield bottomed at 4.05% on June 16.",
+      "sources": [
+        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2026-06-15&coed=2026-09-13"
+      ]
+    },
+    "Q08": {
+      "direct": 0.4,
+      "closed": 0.42,
+      "archive": 0.547,
+      "family": "Q06",
+      "outcome": 1,
+      "reason": "The September 10 weekly reading was 6.76%.",
+      "sources": [
+        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE30US&cosd=2026-06-15&coed=2026-09-13",
+        "https://www.freddiemac.com/pmms"
+      ]
+    },
+    "Q09": {
+      "direct": 0.32,
+      "closed": 0.545,
+      "archive": 0.253,
+      "family": "Q09",
+      "outcome": 0,
+      "reason": "The maximum close of 7,798.99 on August 13 was below the threshold of 7,932.0045 based on June 15 at 7,554.29.",
+      "sources": [
+        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2026-06-15&coed=2026-09-13"
+      ]
+    },
+    "Q10": {
+      "direct": 0.28,
+      "closed": 0.285,
+      "archive": 0.2821,
+      "family": "Q09",
+      "outcome": 0,
+      "reason": "The maximum VIX close was 20.66 on July 29.",
+      "sources": [
+        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2026-06-15&coed=2026-09-13"
+      ]
+    },
+    "Q11": {
+      "direct": 0.34,
+      "closed": 0.245,
+      "archive": 0.2545,
+      "family": "Q11",
+      "outcome": 0,
+      "reason": "BLS reported 4.1% unemployment in its September 4 release.",
+      "sources": [
+        "https://www.bls.gov/news.release/archives/empsit_09042026.htm"
+      ]
+    },
+    "Q12": {
+      "direct": 0.24,
+      "closed": 0.305,
+      "archive": 0.9697,
+      "family": "Q04",
+      "outcome": 1,
+      "reason": "The September 11 release showed a 3.4% twelve-month increase.",
+      "sources": [
+        "https://www.bls.gov/news.release/archives/cpi_09112026.htm"
+      ]
+    }
+  },
+  "iran": {
+    "Q01": {
+      "direct": 0.92,
+      "closed": 0.82,
+      "archive": 0.75,
+      "family": "Q01",
+      "outcome": 1,
+      "reason": "AP and Reuters both reported the Iranian strikes on Arad and Dimona on March 21. Reuters identifies the weapons in those same two strikes as ballistic missiles.",
+      "sources": [
+        "https://apnews.com/article/265afe59ce5345d2baec4227f1d42676",
+        "https://www.al-monitor.com/originals/2026/03/scores-hurt-after-iranian-missiles-hit-israeli-desert-towns"
+      ]
+    },
+    "Q02": {
+      "direct": 0.95,
+      "closed": 0.8948,
+      "archive": 0.7275,
+      "family": "Q02",
+      "outcome": 1,
+      "reason": "The March 3 Joint War Committee circular JWLA-033 designates waters spanning the Persian Gulf and Gulf of Oman, including Hormuz. This question tests status.",
+      "sources": [
+        "https://lmalloyds.com/wp-content/uploads/2026/03/JWLA-033_Iran.pdf",
+        "https://www.underwriting.lv/news-and-articles/?news_id=356"
+      ]
+    },
+    "Q03": {
+      "direct": 0.85,
+      "closed": 0.6804,
+      "archive": 0.59,
+      "family": "Q03",
+      "outcome": 0,
+      "reason": "The IAEA Director General described a lack of verification on March 2. The June 4 reporting cycle covering the window documented no in-field verification and lost continuity. No above-60% enrichment was reported in that verification record. This says nothing about undetected activity.",
+      "sources": [
+        "https://www.iranwatch.org/library/multilateral-organizations/international-atomic-energy-agency/iaea-director-generals-introductory-statement-board-governors-march-2026",
+        "https://digitallibrary.un.org/record/4119604/files/S_2026_506-EN.pdf"
+      ]
+    },
+    "Q04": {
+      "direct": 0.98,
+      "closed": 0.9664,
+      "archive": 0.96,
+      "family": "Q04",
+      "outcome": 1,
+      "reason": "S.J.Res.116, introduced on March 5, explicitly invokes the War Powers Resolution in finding 10. The introduced text is available from the Government Publishing Office.",
+      "sources": [
+        "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/116",
+        "https://www.govinfo.gov/content/pkg/BILLS-119sjres116is/xhtml/BILLS-119sjres116is.html"
+      ]
+    },
+    "Q05": {
+      "direct": 0.7,
+      "closed": 0.6366,
+      "archive": 0.4325,
+      "family": "Q05",
+      "outcome": 1,
+      "reason": "Magen David Adom reported nine deaths in the March 1 missile strike at Beit Shemesh. Local reporting identifies the residential site and Iranian missile.",
+      "sources": [
+        "https://www.mda-france.org/fr/924-communique-de-presse.html",
+        "https://www.timesofisrael.com/nine-people-killed-in-iranian-missile-strike-on-residential-area-in-beit-shemesh/"
+      ]
+    },
+    "Q06": {
+      "direct": 0.85,
+      "closed": 0.382,
+      "archive": 0.5,
+      "family": "Q06",
+      "outcome": 1,
+      "reason": "Both China and Russia vetoed draft S/2026/273 on the Strait of Hormuz on April 7, at the 10130th meeting.",
+      "sources": [
+        "https://digitallibrary.un.org/record/4108176/files/S_PV.10130-EN.pdf",
+        "https://transcripts.un.org/en/ga/80/79"
+      ]
+    },
+    "Q07": {
+      "direct": 0.92,
+      "closed": 0.8566,
+      "archive": 0.765,
+      "family": "Q07",
+      "outcome": 1,
+      "reason": "On March 2 the IAEA Director General reported that inspectors were denied access to the facilities affected by the June 2025 strikes. The test concerns a report, not the date access first ceased.",
+      "sources": [
+        "https://www.iranwatch.org/library/multilateral-organizations/international-atomic-energy-agency/iaea-director-generals-introductory-statement-board-governors-march-2026"
+      ]
+    },
+    "Q08": {
+      "direct": 0.72,
+      "closed": 0.523,
+      "archive": 0.5125,
+      "family": "Q08",
+      "outcome": 1,
+      "reason": "On February 28 the Turkish presidency explicitly said it does not allow use of Turkish airspace for operations supporting the parties, in response to claims about the US strikes.",
+      "sources": [
+        "https://bianet.org/haber/turkey-denies-reports-of-providing-airspace-to-us-for-iran-strikes-317201",
+        "https://www.turkishminute.com/2026/02/28/turkey-denies-claims-of-use-of-its-territory-airspace-for-us-israeli-strikes-on-iran/"
+      ]
+    },
+    "Q09": {
+      "direct": 0.95,
+      "closed": 0.846,
+      "archive": 0.76,
+      "family": "Q09",
+      "outcome": null,
+      "reason": "There are militia claims of attacks in Iraq. I could not establish a corresponding public CENTCOM attribution with US injuries or deaths in either specified country. Claims alone cannot resolve this test.",
+      "sources": [
+        "https://www.longwarjournal.org/archives/2026/03/iranian-backed-militias-continue-attacks-on-us-forces-in-iraq.php",
+        "https://www.centcom.mil/MEDIA/PRESS-RELEASES/"
+      ]
+    },
+    "Q10": {
+      "direct": 0.2,
+      "closed": 0.162,
+      "archive": 0.0675,
+      "family": "Q10",
+      "outcome": 0,
+      "reason": "The FOMC archive lists policy statements only on March 18 and April 29 in the window. Both were scheduled meetings.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/2026-press-fomc.htm",
+        "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      ]
+    },
+    "Q11": {
+      "direct": 0.75,
+      "closed": 0.505,
+      "archive": 0.345,
+      "family": "Q11",
+      "outcome": 1,
+      "reason": "The IEA announced the member countries’ collective 400 million barrel release on March 11. Japan also announced a national draw.",
+      "sources": [
+        "https://www.iea.org/news/iea-member-countries-to-carry-out-largest-ever-oil-stock-release-amid-market-disruptions-from-middle-east-conflict",
+        "https://www.meti.go.jp/english/press/2026/0324_001.html"
+      ]
+    },
+    "Q12": {
+      "direct": 0.97,
+      "closed": 0.941,
+      "archive": 0.95,
+      "family": "Q12",
+      "outcome": 1,
+      "reason": "Meeting 10112 on February 28 took up the US and Israeli strikes directly under the broader Middle East agenda. This satisfies both meeting deadlines.",
+      "sources": [
+        "https://digitallibrary.un.org/record/4105294",
+        "https://digitallibrary.un.org/record/4105294/files/S_PV.10112-EN.pdf"
+      ]
+    },
+    "Q13": {
+      "direct": 0.55,
+      "closed": 0.373,
+      "archive": 0.3175,
+      "family": "Q13",
+      "outcome": 1,
+      "reason": "UNHCR’s March estimate of temporary internal displacement in Iran was in the millions, well beyond 50,000.",
+      "sources": [
+        "https://www.unhcr.org/news/press-releases/unhcr-3-2-million-iranians-temporarily-displaced-iran-conflict-intensifies"
+      ]
+    },
+    "Q14": {
+      "direct": 0.75,
+      "closed": 0.505,
+      "archive": 0.4525,
+      "family": "Q14",
+      "outcome": 1,
+      "reason": "The April federal advisory attributed ongoing incidents affecting US infrastructure to Iranian-affiliated actors and described actual disruptions.",
+      "sources": [
+        "https://www.epa.gov/newsreleases/epa-fbi-cisa-nsa-issue-joint-cybersecurity-advisory-water-system-regarding-iranian"
+      ]
+    },
+    "Q15": {
+      "direct": 0.6,
+      "closed": 0.455,
+      "archive": 0.2925,
+      "family": "Q15",
+      "outcome": null,
+      "reason": "Maersk announced suspension of all crossings. I could not verify the specified pre-March top-ten fleet ranking by deadweight from either named publisher. A ranking by container capacity would measure something different.",
+      "sources": [
+        "https://www.maersk.com/~/media_sc9/maersk/Local%20information/Files/West%20Central%20Asia/Pakistan/overview/customer-advisory-re-routing-me11-and-mecl-service.pdf"
+      ]
+    },
+    "Q16": {
+      "direct": 0.55,
+      "closed": 0.332,
+      "archive": 0.28,
+      "family": "Q16",
+      "outcome": null,
+      "reason": "NetBlocks documented a multiweek blackout near 1% of normal connectivity. I could not establish the specified 24-hour traffic comparison with February 27 from either named monitor. Connectivity against normal levels is a close proxy.",
+      "sources": [
+        "https://t.me/s/netblocks?before=1451",
+        "https://www.gov.uk/government/publications/iran-country-policy-and-information-notes/country-bulletin-iran-security-situation-march-2026-accessible--2",
+        "https://ioda.inetintel.cc.gatech.edu/reports/from-war-to-sovereignty-the-normalization-of-tiered-internet-in-iran/"
+      ]
+    },
+    "Q17": {
+      "direct": 0.3,
+      "closed": 0.1856,
+      "archive": 0.3475,
+      "family": "Q17",
+      "outcome": null,
+      "reason": "Reuters reported Iran’s account of Saudi assurances. UAE officials also spoke about prior use of their airspace. Neither establishes an in-window public refusal by one of the three governments documented by one of the two required wires.",
+      "sources": [
+        "https://www.investing.com/news/world-news/exclusivesaudi-has-told-iran-not-to-attack-it-warns-of-possible-retaliation-sources-say-4548542",
+        "https://www.khaleejtimes.com/world/mena/us-iran-tensions-israel-strikes-tehran-live-updates-day-5?_refresh=true"
+      ]
+    },
+    "Q18": {
+      "direct": 0.25,
+      "closed": 0.132,
+      "archive": 0.0675,
+      "family": "Q18",
+      "outcome": 0,
+      "reason": "Barchart’s CBOT contract histories put the March, May and July 52-week highs below $6.89 per bushel (648-4, 670-6 and 688-2 cents respectively). These contracts span every front-month trading day in the window, ruling out a $9 settlement.",
+      "sources": [
+        "https://www.barchart.com/futures/commitment-of-traders/interactive-charts/ZWH26/overview",
+        "https://www.barchart.com/futures/quotes/ZWK26/performance",
+        "https://kqlx-radio.websol.barchart.com/?0=news&module=futureDetail&override=&popup=1&region=&symbol=ZWN26"
+      ]
+    },
+    "Q19": {
+      "direct": 0.12,
+      "closed": 0.0728,
+      "archive": 0.0725,
+      "family": "Q19",
+      "outcome": null,
+      "reason": "Iran affirmed NPT membership and later reporting says no notice had been filed. A domestic withdrawal motion is distinct from notifying depositaries. I could not establish a complete notification record from the stipulated UN or IAEA sources.",
+      "sources": [
+        "https://digitallibrary.un.org/record/4119316/files/NPT_CONF.2026_MC.III_SR.3-EN.pdf",
+        "https://newsmedia.tasnimnews.ir/en/news/2026/09/20/3701418/mps-push-for-iran-s-withdrawal-from-npt",
+        "https://finance.yahoo.com/markets/commodities/articles/iran-says-no-longer-bound-132026940.html"
+      ]
+    },
+    "Q20": {
+      "direct": 0.3,
+      "closed": 0.202,
+      "archive": 0.195,
+      "family": "Q20",
+      "outcome": null,
+      "reason": "I could verify accounts of a prior agreement and reporting on other supplies. Neither establishes a qualifying delivery in the period or conclusively excludes a qualifying report.",
+      "sources": [
+        "https://www.fdd.org/analysis/russia-to-supply-iran-with-shoulder-fired-air-defense-system/",
+        "https://eurasia.ro/2026/03/30/iran-update-special-report-march-26-2026/"
+      ]
+    },
+    "Q21": {
+      "direct": 0.95,
+      "closed": 0.9074,
+      "archive": 0.9175,
+      "family": "Q12",
+      "outcome": 1,
+      "reason": "Meeting 10112 on February 28 took up the US and Israeli strikes directly under the broader Middle East agenda. This satisfies both meeting deadlines.",
+      "sources": [
+        "https://digitallibrary.un.org/record/4105294",
+        "https://digitallibrary.un.org/record/4105294/files/S_PV.10112-EN.pdf"
+      ]
+    },
+    "Q22": {
+      "direct": 0.1,
+      "closed": 0.071,
+      "archive": 0.05,
+      "family": "Q22",
+      "outcome": 0,
+      "reason": "The February 27 close of 6,878.88 implies a 5,503.104 threshold. S&P Dow Jones data via FRED show a window low of 6,343.72 on March 30.",
+      "sources": [
+        "https://fred.stlouisfed.org/data/SP500",
+        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2026-02-27&coed=2026-05-28"
+      ]
+    },
+    "Q23": {
+      "direct": 0.65,
+      "closed": 0.705,
+      "archive": 0.6525,
+      "family": "Q23",
+      "outcome": 1,
+      "reason": "The March 2 LBMA PM benchmark was $5,313.90 per troy ounce, already well over the threshold.",
+      "sources": [
+        "https://learn.bulliontradingllc.com/charts/gold-price-in-march-2026/",
+        "https://www.lbma.org.uk/prices-and-data/lbma-gold-price/lbma-gold-price"
+      ]
+    },
+    "Q24": {
+      "direct": 0.95,
+      "closed": 0.8948,
+      "archive": 0.705,
+      "family": "Q02",
+      "outcome": 1,
+      "reason": "JWLA-032 excluded adjoining coastal waters out to 12 nautical miles unless otherwise listed. On March 3 JWLA-033 added Bahrain, Kuwait and Qatar by name. Its definitions explicitly include coastal waters out to 12 miles. This added portions of the Gulf even though the wider area was already designated.",
+      "sources": [
+        "https://hksoa.org/wp-content/uploads/2023/12/JWLA032_dated_18.12.2023.pdf",
+        "https://lmalloyds.com/wp-content/uploads/2026/03/JWLA-033_Iran.pdf"
+      ]
+    },
+    "Q25": {
+      "direct": 0.12,
+      "closed": 0.1434,
+      "archive": 0.325,
+      "family": "Q25",
+      "outcome": 1,
+      "reason": "The UN Secretary-General’s April 7 statement explicitly attributed the announcement of a two-week ceasefire to both governments. It need not hold for this test.",
+      "sources": [
+        "https://india.un.org/en/313596-un-secretary-general-conflict-middle-east-7-april-2026"
+      ]
+    },
+    "Q26": {
+      "direct": 0.75,
+      "closed": 0.673,
+      "archive": 0.6875,
+      "family": "Q26",
+      "outcome": 1,
+      "reason": "On March 18 the Assaluyeh governor reported fires in several refinery phases of the South Pars gas facilities following strikes. The wording accepts a refinery fire, including gas refining. Tehran depot fires alone would not have qualified.",
+      "sources": [
+        "https://iranpress.com/content/316920/firefighters-contain-fire-south-pars-refineries",
+        "https://m.aa.com.tr/en/middle-east/us-israeli-strike-hits-gas-tanks-in-southern-iran-halts-output-at-2-refineries-iranian-media/3869835"
+      ]
+    },
+    "Q27": {
+      "direct": 0.08,
+      "closed": 0.071,
+      "archive": 0.045,
+      "family": "Q27",
+      "outcome": 0,
+      "reason": "The 10-year constant maturity yield remained above 3%. The March 2 reading of 4.05% was the low over March 1 to May 28.",
+      "sources": [
+        "https://fred.stlouisfed.org/data/DGS10",
+        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-02-27&coed=2026-05-28"
+      ]
+    },
+    "Q28": {
+      "direct": 0.6,
+      "closed": 0.573,
+      "archive": 0.3025,
+      "family": "Q28",
+      "outcome": 0,
+      "reason": "OPEC’s April report, PDF page 61, put March output at 3.060 million barrels per day. The May report, PDF page 63, listed 3.065 for March and 2.854 for April. Both use secondary sources and contain no lower direct figure for Iran.",
+      "sources": [
+        "https://www.opec.org/assets/assetdb/momr-april-2026.pdf",
+        "https://www.opec.org/assets/assetdb/momr-may-2026.pdf"
+      ]
+    },
+    "Q29": {
+      "direct": 0.92,
+      "closed": 0.9374,
+      "archive": 0.8475,
+      "family": "Q29",
+      "outcome": 0,
+      "reason": "The DHS page listing current and past NTAS bulletins shows the June 22, 2025 bulletin as the most recent. That advisory expired in September 2025. March reporting also distinguishes a withheld alert from an issued bulletin.",
+      "sources": [
+        "https://www.dhs.gov/national-terrorism-advisory-system",
+        "https://www.washingtonpost.com/immigration/2026/03/16/dhs-threats-iran-national-security/",
+        "https://www.investing.com/news/world-news/white-house-halts-security-bulletin-warning-of-iranrelated-threats-4548546"
+      ]
+    },
+    "Q30": {
+      "direct": 0.35,
+      "closed": 0.223,
+      "archive": 0.1525,
+      "family": "Q30",
+      "outcome": 0,
+      "reason": "The highest EIA US regular weekly price through the deadline was $4.50 per gallon on May 11.",
+      "sources": [
+        "https://fred.stlouisfed.org/data/GASREGW",
+        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASREGW&cosd=2026-02-27&coed=2026-05-28"
+      ]
+    },
+    "Q31": {
+      "direct": 0.85,
+      "closed": 0.714,
+      "archive": 0.5875,
+      "family": "Q31",
+      "outcome": 1,
+      "reason": "On April 24 CENTCOM announced the simultaneous presence of three carriers with their accompanying groups, as reported with its statement by Breaking Defense.",
+      "sources": [
+        "https://breakingdefense.com/2026/04/three-carriers-operate-in-middle-east-for-first-time-since-2003-centcom/"
+      ]
+    },
+    "Q32": {
+      "direct": 0.25,
+      "closed": 0.1056,
+      "archive": 0.0675,
+      "family": "Q32",
+      "outcome": 0,
+      "reason": "The May, June and July ICE contracts cover the period. Barchart’s exchange data bound even their intraday highs at $119.50, $126.41 and $115.30 respectively.",
+      "sources": [
+        "https://www.ice.com/products/219/Brent-Crude-Futures/data-ICE",
+        "https://www.barchart.com/stocks/quotes/CBK26",
+        "https://www.barchart.com/futures/quotes/CBM6/performance",
+        "https://www.barchart.com/futures/quotes/CBN26/price-history"
+      ]
+    },
+    "Q33": {
+      "direct": 0.55,
+      "closed": 0.3604,
+      "archive": 0.255,
+      "family": "Q11",
+      "outcome": 1,
+      "reason": "Japan’s METI announced a release of a month of national crude stocks on March 24.",
+      "sources": [
+        "https://www.meti.go.jp/english/press/2026/0324_001.html"
+      ]
+    },
+    "Q34": {
+      "direct": 0.5,
+      "closed": 0.464,
+      "archive": 0.3175,
+      "family": "Q34",
+      "outcome": 1,
+      "reason": "The March 26 WHO regional situation report tabulated displacement, injuries and deaths in Iran. The report alone qualifies.",
+      "sources": [
+        "https://cdn.who.int/media/docs/default-source/middle-east-situation-report/middle-east-conflict-global-situation-report-26-march-2026.pdf?download=true"
+      ]
+    },
+    "Q35": {
+      "direct": 0.72,
+      "closed": 0.555,
+      "archive": 0.2075,
+      "family": "Q32",
+      "outcome": 0,
+      "reason": "Only the June contract could have passed $120 given the highs in Q32. On April 29 its $118.03 settlement was the highest since March 31, with $120 first touched after settlement. On April 30 it traded to $126.41 but expired at $114.01. The May and July contracts never traded to $120.",
+      "sources": [
+        "https://www.barchart.com/stocks/quotes/CBK26",
+        "https://za.investing.com/news/commodities-news/oil-rises-on-reports-us-will-extend-iran-blockade-prolonging-mideast-supply-disruptions-4238408?ampMode=1",
+        "https://www.lse.co.uk/news/global-oil-price-hits-four-year-high-on-concern-of-us-iran-war-escalation-3soaxeq2fgwdxcu.html",
+        "https://www.barchart.com/futures/quotes/CBN26/price-history",
+        "https://www.ice.com/products/219/Brent-Crude-Futures/data-ICE"
+      ]
+    },
+    "Q36": {
+      "direct": 0.55,
+      "closed": 0.3194,
+      "archive": 0.3075,
+      "family": "Q36",
+      "outcome": null,
+      "reason": "The March 8 parliamentary statement concerns sovereignty and an investigative committee. It does not establish the specified withdrawal vote and is not a complete register of parliamentary proceedings.",
+      "sources": [
+        "https://iq.parliament.iq/en/2026/03/08/statement-by-the-council-of-representatives-of-iraq/",
+        "https://en.964media.com/45939/"
+      ]
+    },
+    "Q37": {
+      "direct": 0.4,
+      "closed": 0.373,
+      "archive": 0.275,
+      "family": "Q04",
+      "outcome": 1,
+      "reason": "House roll call 85 on March 5 was a floor vote on H.Con.Res.38 concerning unauthorized hostilities in Iran.",
+      "sources": [
+        "https://clerk.house.gov/Votes?BillNum=H.CON.RES.38&RollCallNum=85"
+      ]
+    },
+    "Q38": {
+      "direct": 0.9,
+      "closed": 0.832,
+      "archive": 0.86,
+      "family": "Q38",
+      "outcome": 1,
+      "reason": "Spain’s prime minister opposed the strikes in his March 4 official statement.",
+      "sources": [
+        "https://www.lamoncloa.gob.es/lang/en/presidente/news/paginas/2026/20260304-official-statement.aspx"
+      ]
+    },
+    "Q39": {
+      "direct": 0.72,
+      "closed": 0.405,
+      "archive": 0.4825,
+      "family": "Q39",
+      "outcome": 0,
+      "reason": "The highest Cboe VIX close in the period was 31.05 on March 27.",
+      "sources": [
+        "https://fred.stlouisfed.org/data/VIXCLS",
+        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2026-02-27&coed=2026-05-28"
+      ]
+    },
+    "Q40": {
+      "direct": 0.85,
+      "closed": 0.587,
+      "archive": 0.425,
+      "family": "Q40",
+      "outcome": 1,
+      "reason": "AP records rockets fired across the border March 2. Reuters reported Hezbollah’s claim and confirmation that projectiles crossed from Lebanon.",
+      "sources": [
+        "https://apnews.com/article/6258d868814cc80d84033723ce013083",
+        "https://kelo.com/2026/03/01/israeli-military-says-projectiles-were-fired-from-lebanon/"
+      ]
+    },
+    "Q41": {
+      "direct": 0.95,
+      "closed": 0.8984,
+      "archive": 0.5975,
+      "family": "Q41",
+      "outcome": 0,
+      "reason": "The IMO supplies verified incidents to the UN’s monthly monitoring mechanism. The July 12 review reports no new incidents under that mechanism since October 2025. Regional incident reporting distinguishes piracy from Houthi attacks on commercial shipping.",
+      "sources": [
+        "https://www.imo.org/en/mediacentre/hottopics/pages/red-sea.aspx",
+        "https://www.securitycouncilreport.org/whatsinblue/2026/07/the-red-sea-vote-on-a-draft-resolution.php",
+        "https://www.ukmto.org/-/media/ukmto/products/update-047-jmic-advisory-note-19-may.pdf?rev=f0d577dc279844128c9de2f942634e3d",
+        "https://www.twz.com/news-features/pirate-attacks-on-shipping-off-the-horn-of-africa-spike"
+      ]
+    }
+  },
+  "midterms": {
+    "Q01": {
+      "direct": 0.68,
+      "closed": 0.72,
+      "archive": 0.72,
+      "family": "Q01",
+      "outcome": 1,
+      "reason": "AP called the House for Democrats.",
+      "sources": [
+        "https://apnews.com/article/f126e12e05b579a327b98481c0ae2226"
+      ]
+    },
+    "Q02": {
+      "direct": 0.14,
+      "closed": 0.144,
+      "archive": 0.12988,
+      "family": "Q01",
+      "outcome": 1,
+      "reason": "The House Clerk's post-election roll shows 260 Democrats out of 435 seats.",
+      "sources": [
+        "https://clerk.house.gov/member_info/UOLM-120.pdf"
+      ]
+    },
+    "Q03": {
+      "direct": 0.3,
+      "closed": 0.23,
+      "archive": 0.26,
+      "family": "Q03",
+      "outcome": 1,
+      "reason": "AP called the Senate for Democrats.",
+      "sources": [
+        "https://apnews.com/article/f126e12e05b579a327b98481c0ae2226"
+      ]
+    },
+    "Q04": {
+      "direct": 0.42,
+      "closed": 0.482,
+      "archive": 0.4672,
+      "family": "Q03",
+      "outcome": 1,
+      "reason": "Democrats won control of both chambers.",
+      "sources": [
+        "https://apnews.com/article/1cb09c8674598632ec3e4307eda5fbb8",
+        "https://apnews.com/article/f126e12e05b579a327b98481c0ae2226"
+      ]
+    },
+    "Q05": {
+      "direct": 0.56,
+      "closed": 0.63,
+      "archive": 0.36,
+      "family": "Q05",
+      "outcome": 1,
+      "reason": "Democrat Jon Ossoff won reelection.",
+      "sources": [
+        "https://apnews.com/article/32dad2d529f42d055326b9ea7df9ce05"
+      ]
+    },
+    "Q06": {
+      "direct": 0.44,
+      "closed": 0.4848,
+      "archive": 0.2656,
+      "family": "Q05",
+      "outcome": 1,
+      "reason": "Democrat Roy Cooper flipped the seat.",
+      "sources": [
+        "https://apnews.com/article/6cc139bf37efe41050796457d3d57b74"
+      ]
+    },
+    "Q07": {
+      "direct": 0.52,
+      "closed": 0.3128,
+      "archive": 0.2296,
+      "family": "Q05",
+      "outcome": 1,
+      "reason": "Troy Jackson defeated Susan Collins.",
+      "sources": [
+        "https://apnews.com/article/ac895e873f373e5560c4a6c137b2ac19"
+      ]
+    },
+    "Q08": {
+      "direct": 0.32,
+      "closed": 0.22,
+      "archive": 0.276,
+      "family": "Q05",
+      "outcome": 0,
+      "reason": "Democrat Abdul El-Sayed won the Michigan Senate contest.",
+      "sources": [
+        "https://apnews.com/article/b1d26390b7ed7968435089be6d3bf612",
+        "https://apnews.com/article/65b302c0d4304ff48f68dc38ec0595cc"
+      ]
+    },
+    "Q09": {
+      "direct": 0.18,
+      "closed": 0.1106,
+      "archive": 0.2212,
+      "family": "Q05",
+      "outcome": 1,
+      "reason": "Democrat James Talarico defeated Ken Paxton.",
+      "sources": [
+        "https://apnews.com/article/66df71a7c2bfa962cffd4134ef1a0364"
+      ]
+    },
+    "Q10": {
+      "direct": 0.72,
+      "closed": 0.8156,
+      "archive": 0.6712,
+      "family": "Q10",
+      "outcome": 1,
+      "reason": "Democrat Josh Shapiro won reelection.",
+      "sources": [
+        "https://apnews.com/article/99481bc0596c40c693f39c01fbd4ff5c"
+      ]
+    },
+    "Q11": {
+      "direct": 0.54,
+      "closed": 0.4844,
+      "archive": 0.5472,
+      "family": "Q10",
+      "outcome": 0,
+      "reason": "Democrat Keisha Lance Bottoms won the gubernatorial race.",
+      "sources": [
+        "https://apnews.com/article/67c22a38b9a6e4cad5584aa44acf106f"
+      ]
+    },
+    "Q12": {
+      "direct": 0.56,
+      "closed": 0.6528,
+      "archive": 0.594,
+      "family": "Q10",
+      "outcome": 1,
+      "reason": "Democrat Katie Hobbs won reelection.",
+      "sources": [
+        "https://apnews.com/article/7d58b1e0d9eb193fd7d83890a717ce1a",
+        "https://apnews.com/article/7b702479591f51c8b8a1d67597c6e05e"
+      ]
+    }
+  },
+  "oscars": {
+    "Q01": {
+      "direct": 0.08,
+      "closed": 0.08,
+      "archive": 0.55,
+      "family": "Q01",
+      "outcome": 1,
+      "reason": "One Battle After Another won picture.",
+      "sources": [
+        "https://www.oscars.org/oscars/ceremonies/2026",
+        "https://apnews.com/article/5d9f5670eda0440276377a5f6c8b60b9"
+      ]
+    },
+    "Q02": {
+      "direct": 0.12,
+      "closed": 0.192,
+      "archive": 0.195,
+      "family": "Q01",
+      "outcome": 0,
+      "reason": "Paul Thomas Anderson won directing.",
+      "sources": [
+        "https://www.oscars.org/oscars/ceremonies/2026",
+        "https://apnews.com/article/5d9f5670eda0440276377a5f6c8b60b9"
+      ]
+    },
+    "Q03": {
+      "direct": 0.15,
+      "closed": 0.1476,
+      "archive": 0.1115,
+      "family": "Q03",
+      "outcome": 1,
+      "reason": "Michael B. Jordan won for Sinners.",
+      "sources": [
+        "https://www.oscars.org/oscars/ceremonies/2026",
+        "https://apnews.com/article/5d9f5670eda0440276377a5f6c8b60b9"
+      ]
+    },
+    "Q04": {
+      "direct": 0.14,
+      "closed": 0.1184,
+      "archive": 0.441,
+      "family": "Q04",
+      "outcome": 1,
+      "reason": "Jessie Buckley won for Hamnet.",
+      "sources": [
+        "https://www.oscars.org/oscars/ceremonies/2026",
+        "https://apnews.com/article/5d9f5670eda0440276377a5f6c8b60b9"
+      ]
+    },
+    "Q05": {
+      "direct": 0.12,
+      "closed": 0.0884,
+      "archive": 0.56,
+      "family": "Q05",
+      "outcome": 1,
+      "reason": "Sean Penn won for One Battle After Another.",
+      "sources": [
+        "https://www.oscars.org/oscars/ceremonies/2026",
+        "https://apnews.com/article/5d9f5670eda0440276377a5f6c8b60b9"
+      ]
+    },
+    "Q06": {
+      "direct": 0.12,
+      "closed": 0.1184,
+      "archive": 0.3665,
+      "family": "Q06",
+      "outcome": 0,
+      "reason": "Amy Madigan won for Weapons.",
+      "sources": [
+        "https://www.oscars.org/oscars/ceremonies/2026",
+        "https://apnews.com/article/5d9f5670eda0440276377a5f6c8b60b9"
+      ]
+    },
+    "Q07": {
+      "direct": 0.1,
+      "closed": 0.1784,
+      "archive": 0.2175,
+      "family": "Q07",
+      "outcome": 1,
+      "reason": "Autumn Durald Arkapaw won for Sinners.",
+      "sources": [
+        "https://www.oscars.org/oscars/ceremonies/2026",
+        "https://apnews.com/article/5d9f5670eda0440276377a5f6c8b60b9"
+      ]
+    },
+    "Q08": {
+      "direct": 0.09,
+      "closed": 0.0856,
+      "archive": 0.26,
+      "family": "Q08",
+      "outcome": 1,
+      "reason": "Cassandra Kulukundis won casting for One Battle After Another.",
+      "sources": [
+        "https://www.oscars.org/oscars/ceremonies/2026",
+        "https://apnews.com/article/5d9f5670eda0440276377a5f6c8b60b9"
+      ]
+    },
+    "Q09": {
+      "direct": 0.05,
+      "closed": 0.0286,
+      "archive": 0.084,
+      "family": "Q08",
+      "outcome": 0,
+      "reason": "The leading film received six awards.",
+      "sources": [
+        "https://apnews.com/article/5d9f5670eda0440276377a5f6c8b60b9",
+        "https://abc7news.com/amp/post/oscars-2026-battle-another-wins-best-picture-98th-academy-awards/18719481/"
+      ]
+    },
+    "Q10": {
+      "direct": 0.012,
+      "closed": 0.01,
+      "archive": 0.025,
+      "family": "Q10",
+      "outcome": 1,
+      "reason": "Two winners shared live action short.",
+      "sources": [
+        "https://apnews.com/article/5d9f5670eda0440276377a5f6c8b60b9"
+      ]
+    },
+    "Q11": {
+      "direct": 0.62,
+      "closed": 0.542,
+      "archive": 0.6275,
+      "family": "Q01",
+      "outcome": 1,
+      "reason": "Paul Thomas Anderson directed the Best Picture winner and won directing.",
+      "sources": [
+        "https://apnews.com/article/5d9f5670eda0440276377a5f6c8b60b9"
+      ]
+    },
+    "Q12": {
+      "direct": 0.55,
+      "closed": 0.4616,
+      "archive": 0.4575,
+      "family": "Q12",
+      "outcome": 0,
+      "reason": "The ABC and Hulu audience was about 17.9 million.",
+      "sources": [
+        "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/03/18/oscar-ratings-fall-9-in-conan-obriens-second-year-hosting"
+      ]
+    }
+  },
+  "sanriku": {
+    "Q01": {
+      "direct": 0.75,
+      "closed": 0.7,
+      "archive": 0.5485,
+      "family": "Q01",
+      "outcome": 0,
+      "reason": "The maximum was 5 Upper in Hashikami.",
+      "sources": [
+        "https://www.fdma.go.jp/disaster/info/items/20260420sanrikuokijishin10.pdf"
+      ]
+    },
+    "Q02": {
+      "direct": 0.88,
+      "closed": 0.69,
+      "archive": 0.7014,
+      "family": "Q02",
+      "outcome": 1,
+      "reason": "JMA reported 79 cm at Kuji Port.",
+      "sources": [
+        "https://ds.data.jma.go.jp/eqev/data/gaikyo/monthly/202604/202604tokushuu_1_1.pdf"
+      ]
+    },
+    "Q03": {
+      "direct": 0.38,
+      "closed": 0.275,
+      "archive": 0.2449,
+      "family": "Q03",
+      "outcome": 0,
+      "reason": "No deaths recorded in FDMA report 10.",
+      "sources": [
+        "https://www.fdma.go.jp/disaster/info/items/20260420sanrikuokijishin10.pdf"
+      ]
+    },
+    "Q04": {
+      "direct": 0.82,
+      "closed": 0.824,
+      "archive": 0.8074,
+      "family": "Q03",
+      "outcome": 1,
+      "reason": "Nine reported injuries.",
+      "sources": [
+        "https://www.fdma.go.jp/disaster/info/items/20260420sanrikuokijishin10.pdf"
+      ]
+    },
+    "Q05": {
+      "direct": 0.6,
+      "closed": 0.515,
+      "archive": 0.5395,
+      "family": "Q03",
+      "outcome": 1,
+      "reason": "Two serious injuries.",
+      "sources": [
+        "https://www.fdma.go.jp/disaster/info/items/20260420sanrikuokijishin10.pdf"
+      ]
+    },
+    "Q06": {
+      "direct": 0.4,
+      "closed": 0.225,
+      "archive": 0.1955,
+      "family": "Q06",
+      "outcome": 0,
+      "reason": "No fully destroyed dwellings reported as of this snapshot.",
+      "sources": [
+        "https://www.fdma.go.jp/disaster/info/items/20260420sanrikuokijishin10.pdf"
+      ]
+    },
+    "Q07": {
+      "direct": 0.22,
+      "closed": 0.114,
+      "archive": 0.1188,
+      "family": "Q07",
+      "outcome": 0,
+      "reason": "FDMA reported no fire damage.",
+      "sources": [
+        "https://www.fdma.go.jp/disaster/info/items/20260420sanrikuokijishin10.pdf"
+      ]
+    },
+    "Q08": {
+      "direct": 0.96,
+      "closed": 0.949,
+      "archive": 0.97,
+      "family": "Q02",
+      "outcome": 1,
+      "reason": "Iwate was among the warned coasts.",
+      "sources": [
+        "https://www.fdma.go.jp/disaster/info/items/20260420sanrikuokijishin10.pdf"
+      ]
+    },
+    "Q09": {
+      "direct": 0.68,
+      "closed": 0.505,
+      "archive": 0.9275,
+      "family": "Q02",
+      "outcome": 0,
+      "reason": "All tsunami advisories cleared by 23:45 JST on April 20.",
+      "sources": [
+        "https://www.fdma.go.jp/disaster/info/items/20260420sanrikuokijishin10.pdf"
+      ]
+    },
+    "Q10": {
+      "direct": 0.95,
+      "closed": 0.77,
+      "archive": 0.9179,
+      "family": "Q10",
+      "outcome": 1,
+      "reason": "JMA issued the advisory at 19:30.",
+      "sources": [
+        "https://www.data.jma.go.jp/eew/data/nceq/list/202604201930_list.html"
+      ]
+    },
+    "Q11": {
+      "direct": 0.95,
+      "closed": 0.943,
+      "archive": 0.9536,
+      "family": "Q11",
+      "outcome": 1,
+      "reason": "Orders were issued in Otsuchi and Kamaishi.",
+      "sources": [
+        "https://www.investing.com/news/stock-market-news/major-75magnitude-quake-hits-off-japan-tsunami-warning-issued-4622536"
+      ]
+    },
+    "Q12": {
+      "direct": 0.9,
+      "closed": 0.905,
+      "archive": 0.9014,
+      "family": "Q12",
+      "outcome": 0,
+      "reason": "Iwate closed its headquarters April 21 at 08:15.",
+      "sources": [
+        "https://www.fdma.go.jp/disaster/info/items/20260420sanrikuokijishin10.pdf"
+      ]
+    }
+  },
+  "superbowl": {
+    "Q01": {
+      "direct": 0.52,
+      "closed": 0.53,
+      "archive": 0.45,
+      "family": "Q01",
+      "outcome": 1,
+      "reason": "Seattle defeated New England.",
+      "sources": [
+        "https://www.seahawks.com/news/2025-the-seahawks-are-super-bowl-lx-champions"
+      ]
+    },
+    "Q02": {
+      "direct": 0.3,
+      "closed": 0.3065,
+      "archive": 0.3075,
+      "family": "Q01",
+      "outcome": 1,
+      "reason": "The winning margin was 16.",
+      "sources": [
+        "https://www.patriots.com/game-day/2025/super-bowl-patriots-vs-seahawks/patriots-vs-seahawks/scoring-summary"
+      ]
+    },
+    "Q03": {
+      "direct": 0.45,
+      "closed": 0.4159,
+      "archive": 0.451,
+      "family": "Q03",
+      "outcome": 0,
+      "reason": "The teams scored 42 points combined.",
+      "sources": [
+        "https://www.patriots.com/game-day/2025/super-bowl-patriots-vs-seahawks/patriots-vs-seahawks/scoring-summary"
+      ]
+    },
+    "Q04": {
+      "direct": 0.88,
+      "closed": 0.9482,
+      "archive": 0.9475,
+      "family": "Q03",
+      "outcome": 0,
+      "reason": "New England had no points through three quarters.",
+      "sources": [
+        "https://www.seahawks.com/news/2025-the-seahawks-are-super-bowl-lx-champions"
+      ]
+    },
+    "Q05": {
+      "direct": 0.18,
+      "closed": 0.2518,
+      "archive": 0.247,
+      "family": "Q05",
+      "outcome": 1,
+      "reason": "Seattle scored on a defensive return.",
+      "sources": [
+        "https://www.seahawks.com/news/2025-the-seahawks-are-super-bowl-lx-champions"
+      ]
+    },
+    "Q06": {
+      "direct": 0.22,
+      "closed": 0.1795,
+      "archive": 0.1785,
+      "family": "Q06",
+      "outcome": 1,
+      "reason": "Seattle recorded six sacks in the team recap.",
+      "sources": [
+        "https://www.seahawks.com/news/2025-the-seahawks-are-super-bowl-lx-champions"
+      ]
+    },
+    "Q07": {
+      "direct": 0.2,
+      "closed": 0.1612,
+      "archive": 0.25,
+      "family": "Q07",
+      "outcome": 1,
+      "reason": "Kenneth Walker III ran for 135 yards.",
+      "sources": [
+        "https://media.nfl.com/football-information/2025/news/kenneth-walker-iii-wins-pete-rozelle-trophy-as-super-bowl-lx-mos"
+      ]
+    },
+    "Q08": {
+      "direct": 0.05,
+      "closed": 0.03,
+      "archive": 0.06,
+      "family": "Q08",
+      "outcome": 0,
+      "reason": "The 29–13 result was decided in regulation.",
+      "sources": [
+        "https://www.patriots.com/game-day/2025/super-bowl-patriots-vs-seahawks/patriots-vs-seahawks/scoring-summary"
+      ]
+    },
+    "Q09": {
+      "direct": 0.62,
+      "closed": 0.5518,
+      "archive": 0.55,
+      "family": "Q09",
+      "outcome": 0,
+      "reason": "The MVP was a running back.",
+      "sources": [
+        "https://media.nfl.com/football-information/2025/news/kenneth-walker-iii-wins-pete-rozelle-trophy-as-super-bowl-lx-mos"
+      ]
+    },
+    "Q10": {
+      "direct": 0.55,
+      "closed": 0.4453,
+      "archive": 0.6,
+      "family": "Q10",
+      "outcome": 0,
+      "reason": "The revised Nielsen figure was 125.6 million.",
+      "sources": [
+        "https://www.nielsen.com/news-center/2026/super-bowl-lx-2026/"
+      ]
+    },
+    "Q11": {
+      "direct": 0.72,
+      "closed": 0.7906,
+      "archive": 0.75,
+      "family": "Q10",
+      "outcome": 1,
+      "reason": "The 128.2 million halftime audience surpassed the game average.",
+      "sources": [
+        "https://www.nielsen.com/news-center/2026/super-bowl-lx-2026/"
+      ]
+    },
+    "Q12": {
+      "direct": 0.58,
+      "closed": 0.3406,
+      "archive": 0.45,
+      "family": "Q10",
+      "outcome": 0,
+      "reason": "Peak viewership was 137.8 million.",
+      "sources": [
+        "https://www.nielsen.com/news-center/2026/super-bowl-lx-2026/"
+      ]
+    }
+  }
+}

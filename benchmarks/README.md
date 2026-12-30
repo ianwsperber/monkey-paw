@@ -20,3 +20,5 @@ The sample is small and questions within an event are correlated. These are usef
 3. Inspect the paired questions where the methods differ. Lower scores are better. Brier is mean squared error. Natural log loss clips probabilities to [0.001, 0.999]. The scorer skips null outcomes, averages questions within each case and then weights cases equally.
 
 For custom banks use two files with the same layout. In `questions.json`, every case includes a `questions` object keyed by test ID. In `answers.json`, map each case and test ID to an object with `outcome` equal to 0, 1 or null. Include a reason and sources for audit. The three stored reference probabilities are optional in custom banks. Keep a record of the study definitions, model snapshot, information available at the opening, unresolved rulings and any deviations.
+
+See [the surprise audit](surprise/README.md) for ranked revisions, unaided discovery and event-held-out calibration tests.

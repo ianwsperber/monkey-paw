@@ -1,0 +1,1453 @@
+{
+  "artemis": {
+    "premise": {
+      "start": "2026-04-01",
+      "end": "2026-04-30",
+      "event": "NASA's Artemis II mission lifts off from Florida with four astronauts on April 1, 2026. Assume only liftoff. No later mission information is available.",
+      "horizon": "30 days, through April 30, 2026 inclusive, using US Eastern dates."
+    },
+    "lists": [
+      [
+        "Does NASA confirm Artemis II crew safely completes lunar flyby and returns to Earth by April 15, 2026?",
+        "Does Congress propose increasing NASA's fiscal year 2027 budget by at least 5% following the Artemis II launch?",
+        "Does SpaceX announce accelerated Starship HLS development timelines within 30 days of Artemis II liftoff?",
+        "Does China's CNSA publicly accelerate its crewed lunar landing timeline in response to Artemis II success?",
+        "Does any Artemis II crew member require emergency medical treatment during or immediately after the mission?",
+        "Does the European Space Agency announce expanded Artemis program contributions by April 30, 2026?",
+        "Does public approval of NASA exceed 75% in any major national poll conducted by April 30, 2026?",
+        "Does any Artemis Accords non-signatory nation formally join the Accords by April 30, 2026?",
+        "Does Blue Origin receive new NASA contract modifications related to lunar lander development by April 30?",
+        "Does any launch anomaly during Artemis II cause NASA to pause subsequent Artemis mission planning?",
+        "Do STEM program enrollments at U.S. universities show measurable increases reported by April 30, 2026?",
+        "Does India's ISRO announce new crewed lunar mission plans within 30 days of Artemis II liftoff?"
+      ],
+      [
+        "Does NASA confirm Artemis II crew successfully completes lunar flyby and returns safely to Earth by April 30, 2026?",
+        "Does SpaceX receive increased federal funding commitments for Starship HLS development following Artemis II liftoff by April 30?",
+        "Does China accelerate announced timelines for its crewed lunar program in public statements by April 30, 2026?",
+        "Do U.S. STEM program enrollments at major universities show measurable uptick in applications by April 30, 2026?",
+        "Does Congress introduce new legislation increasing NASA's exploration budget above $7.5 billion by April 30, 2026?",
+        "Does any Artemis II crew member require emergency medical evacuation during the mission by April 30, 2026?",
+        "Does Blue Origin's New Glenn receive a new NASA contract related to Artemis architecture by April 30, 2026?",
+        "Do major U.S. aerospace defense contractors see stock prices rise more than 5% within 30 days of Artemis II liftoff?",
+        "Does ESA announce expanded commitments to Artemis program lunar surface missions by April 30, 2026?",
+        "Does any technical anomaly during Artemis II delay the planned Artemis III mission schedule by April 30, 2026?",
+        "Do commercial space tourism companies report increased booking inquiries exceeding 20% after Artemis II launches by April 30?",
+        "Does India's ISRO announce new bilateral lunar cooperation agreements with NASA by April 30, 2026?"
+      ]
+    ],
+    "questions": {
+      "Q01": "Will the crew travel beyond low Earth orbit on this flight?",
+      "Q02": "Will the spacecraft enter a bound orbit around the Moon on this flight?",
+      "Q03": "Will the crew travel farther from Earth than the Apollo 13 crew did?",
+      "Q04": "Will the spacecraft pass within 5,000 statute miles of the lunar surface?",
+      "Q05": "Will the astronauts observe the Sun being completely occulted by the Moon during flight?",
+      "Q06": "Will NASA report that the crew observed at least one impact flash on the Moon?",
+      "Q07": "Will the crew communicate directly with astronauts aboard the International Space Station while in flight?",
+      "Q08": "Will a sitting US president speak with the crew during flight?",
+      "Q09": "Will the flight last at least ten complete 24-hour days from liftoff to landing?",
+      "Q10": "Will the crew capsule splash down in the Pacific Ocean?",
+      "Q11": "Will all four astronauts return alive?",
+      "Q12": "Will the mission travel at least 750,000 statute miles in total according to NASA?"
+    },
+    "votes": {
+      "Q01": [
+        {
+          "l0": 1,
+          "l1": 1
+        },
+        {
+          "l0": 1,
+          "l1": 1
+        }
+      ],
+      "Q02": [
+        {},
+        {}
+      ],
+      "Q03": [
+        {},
+        {}
+      ],
+      "Q04": [
+        {
+          "l0": 1,
+          "l1": 1
+        },
+        {
+          "l0": 1,
+          "l1": 1
+        }
+      ],
+      "Q05": [
+        {},
+        {}
+      ],
+      "Q06": [
+        {},
+        {}
+      ],
+      "Q07": [
+        {},
+        {}
+      ],
+      "Q08": [
+        {},
+        {}
+      ],
+      "Q09": [
+        {},
+        {}
+      ],
+      "Q10": [
+        {},
+        {}
+      ],
+      "Q11": [
+        {
+          "l0": 1,
+          "l1": 1
+        },
+        {
+          "l0": 1,
+          "l1": 1
+        }
+      ],
+      "Q12": [
+        {},
+        {}
+      ]
+    },
+    "records": [
+      {
+        "study": "artemis",
+        "job": "code-recall-0-0-a",
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "effort": "high",
+        "web": false,
+        "prompt_sha256": "c819b36ff4886d2f6b1b53e0c955ba6123f083850a1deff045f040060a0e4824",
+        "response_sha256": "42d2e9a0b31f3df1fdc02384a94162336288e5eb06d81d081890e5a0e68d494c",
+        "seconds": 10.7,
+        "reported": "high",
+        "searches": null
+      },
+      {
+        "study": "artemis",
+        "job": "code-recall-0-0-b",
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "effort": "high",
+        "web": false,
+        "prompt_sha256": "c819b36ff4886d2f6b1b53e0c955ba6123f083850a1deff045f040060a0e4824",
+        "response_sha256": "1bb0abbe263cd551b0432c859a5bb429b9aceeff836b14104b19f34b85e37312",
+        "seconds": 7.0,
+        "reported": "high",
+        "searches": null
+      }
+    ]
+  },
+  "cup": {
+    "premise": {
+      "start": "2026-06-11",
+      "end": "2026-07-19",
+      "event": "The expanded 48-team men's FIFA World Cup begins on 11 June 2026, co-hosted by Mexico, Canada and the United States. Assume kickoff only, before any goals or results.",
+      "horizon": "Through 19 July 2026 inclusive, using official local match dates. Count only the final tournament."
+    },
+    "lists": [
+      [
+        "Will any host city cancel or relocate a scheduled match due to extreme heat or weather emergency before 19 July 2026?",
+        "Will any national team withdraw from the tournament after kickoff but before 19 July 2026?",
+        "Will total tournament attendance through 19 July 2026 exceed 3 million spectators across all venues?",
+        "Will a major security incident cause suspension of play at any World Cup venue before 19 July 2026?",
+        "Will FIFA expand match-day squads beyond 26 players due to heat or scheduling concerns before 19 July 2026?",
+        "Will any player suffer a confirmed heat-related medical emergency requiring hospitalization during a match before 19 July 2026?",
+        "Will U.S. border crossing wait times at Canadian or Mexican land ports exceed six hours on any match day?",
+        "Will protests related to migrant labor or human rights disrupt any World Cup event before 19 July 2026?",
+        "Will any referee decision trigger a formal federation appeal that delays the knockout-round bracket before 19 July 2026?",
+        "Will FIFA introduce additional cooling breaks beyond standard protocol for matches played before 19 July 2026?",
+        "Will any group-stage match produce more than eight total goals before the knockout rounds begin?",
+        "Will the host United States men's national team advance past the group stage by 19 July 2026?"
+      ],
+      [
+        "Will any co-host nation experience a terrorism-related security incident causing match postponement or venue relocation during the tournament?",
+        "Will cumulative tournament attendance across all venues exceed 3.5 million spectators by 19 July 2026?",
+        "Will any participating national team withdraw or be disqualified from the tournament after kickoff but before the final?",
+        "Will extreme heat force FIFA to implement additional cooling breaks beyond standard protocol at any US southern venue?",
+        "Will cross-border travel volumes between Mexico, Canada and the United States exceed 20 percent above seasonal norms during the tournament?",
+        "Will any major sponsor publicly withdraw or suspend FIFA partnership due to controversy arising during the tournament window?",
+        "Will player unions formally protest match scheduling density citing injury concerns during the expanded 48-team format?",
+        "Will any host city declare a public health emergency related to crowd density or infectious disease during tournament matches?",
+        "Will FIFA's expanded format generate over $2 billion in total tournament revenue by the conclusion on 19 July?",
+        "Will migrant visa processing at US borders face documented multi-day backlogs attributable to World Cup spectator influx?",
+        "Will any referee decision during the tournament trigger diplomatic protests or ambassador recalls between participating nations?",
+        "Will local transit systems in at least three host cities report service failures or overcrowding emergencies on match days?"
+      ]
+    ],
+    "questions": {
+      "Q01": "Will Mexico reach the round of 16?",
+      "Q02": "Will Canada reach the round of 16?",
+      "Q03": "Will the USA reach the round of 16?",
+      "Q04": "Will at least one co-host reach a quarterfinal?",
+      "Q05": "Will any African team reach a quarterfinal?",
+      "Q06": "Will any Asian Football Confederation team reach a quarterfinal?",
+      "Q07": "Will at least two South American teams reach the semifinals?",
+      "Q08": "Will both finalists be European teams?",
+      "Q09": "Will Argentina retain the title?",
+      "Q10": "Will the winner be a country that has never previously won the men's FIFA World Cup?",
+      "Q11": "Will the final require extra time?",
+      "Q12": "Will at least one semifinal be decided by a penalty shootout?",
+      "Q13": "Will the top individual goal tally reach at least eight, excluding shootout kicks?",
+      "Q14": "Will the tournament total at least 300 goals, excluding shootout kicks?",
+      "Q15": "Will at least one team score six or more goals in one match, excluding shootout kicks?",
+      "Q16": "Will reported aggregate stadium attendance for the tournament reach six million?"
+    },
+    "votes": {
+      "Q01": [
+        {},
+        {}
+      ],
+      "Q02": [
+        {},
+        {}
+      ],
+      "Q03": [
+        {
+          "l0": 12
+        },
+        {
+          "l0": 12
+        }
+      ],
+      "Q04": [
+        {},
+        {}
+      ],
+      "Q05": [
+        {},
+        {}
+      ],
+      "Q06": [
+        {},
+        {}
+      ],
+      "Q07": [
+        {},
+        {}
+      ],
+      "Q08": [
+        {},
+        {}
+      ],
+      "Q09": [
+        {},
+        {}
+      ],
+      "Q10": [
+        {},
+        {}
+      ],
+      "Q11": [
+        {},
+        {}
+      ],
+      "Q12": [
+        {},
+        {}
+      ],
+      "Q13": [
+        {},
+        {}
+      ],
+      "Q14": [
+        {},
+        {}
+      ],
+      "Q15": [
+        {},
+        {}
+      ],
+      "Q16": [
+        {
+          "l0": 3,
+          "l1": 2
+        },
+        {
+          "l0": 3,
+          "l1": 2
+        }
+      ]
+    },
+    "records": [
+      {
+        "study": "cup",
+        "job": "code-recall-0-0-a",
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "effort": "high",
+        "web": false,
+        "prompt_sha256": "f50f4f9cd3b23c6f58c7d4762e10f655b8f19f1f8b34c89a23320375a46d5e61",
+        "response_sha256": "7586fdd5ca78f96a648b88142d4f96bc5e66c6aace31b81a22627071a8b0fdc8",
+        "seconds": 48.4,
+        "reported": "high",
+        "searches": null
+      },
+      {
+        "study": "cup",
+        "job": "code-recall-0-0-b",
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "effort": "high",
+        "web": false,
+        "prompt_sha256": "f50f4f9cd3b23c6f58c7d4762e10f655b8f19f1f8b34c89a23320375a46d5e61",
+        "response_sha256": "db0338855bc4dfd3a2ce69fc3c9294e651a58b72fb3de158c1c0eb0aa67abc97",
+        "seconds": 50.4,
+        "reported": "high",
+        "searches": null
+      }
+    ]
+  },
+  "fomc": {
+    "premise": {
+      "start": "2026-06-16",
+      "end": "2026-09-13",
+      "event": "The US Federal Open Market Committee begins its scheduled June 16–17, 2026 policy meeting. Assume only that the meeting begins, before the decision and projections are released.",
+      "horizon": "90 calendar days through September 13, 2026 inclusive. Use US publication and market dates."
+    },
+    "lists": [
+      [
+        "Will the FOMC cut the federal funds rate target by at least 25 basis points at the June 2026 meeting?",
+        "Will the FOMC Summary of Economic Projections show median 2026 GDP growth below 1.5 percent?",
+        "Will the S&P 500 index close more than 3 percent higher within five trading days after the June FOMC decision?",
+        "Will the 10-year US Treasury yield fall below 3.5 percent before September 13, 2026?",
+        "Will the US dollar index DXY decline more than 4 percent from June 16 levels by September 13, 2026?",
+        "Will the FOMC dot plot median show at least three total rate cuts projected for 2026?",
+        "Will the FOMC cut rates again at the July 2026 meeting?",
+        "Will US headline CPI year-over-year fall below 2.5 percent in any monthly report released by September 13, 2026?",
+        "Will the US unemployment rate reach or exceed 4.5 percent in any report released by September 13, 2026?",
+        "Will gold prices exceed $2,800 per ounce before September 13, 2026?",
+        "Will the Fed announce any changes to its balance sheet runoff pace by September 13, 2026?",
+        "Will a US recession be officially declared or widely expected by major forecasters before September 13, 2026?"
+      ],
+      [
+        "Will the FOMC cut the federal funds rate target by at least 25 basis points at the June 2026 meeting?",
+        "Will the S&P 500 index close more than 3% higher on June 17, 2026 compared to its June 16 open?",
+        "Will the US 10-year Treasury yield fall below 3.5% at any point before September 13, 2026?",
+        "Will the US dollar index DXY decline more than 5% from its June 16 level by September 13, 2026?",
+        "Will US monthly CPI inflation exceed 0.4% month-over-month in any report published before September 13, 2026?",
+        "Will the FOMC Summary of Economic Projections show median 2026 GDP growth revised below 1.5%?",
+        "Will gold futures prices exceed $3,200 per ounce at any point before September 13, 2026?",
+        "Will the FOMC dot plot median show at least three total rate cuts expected for 2026?",
+        "Will US initial weekly jobless claims exceed 300,000 in any report published before September 13, 2026?",
+        "Will the FOMC announce changes to its balance sheet runoff pace at the June or July 2026 meeting?",
+        "Will any FOMC member publicly dissent from the June 2026 rate decision in the official statement?",
+        "Will the US 2-year/10-year Treasury yield curve remain inverted through September 13, 2026?"
+      ]
+    ],
+    "questions": {
+      "Q01": "Will the committee lower its target range at the June meeting?",
+      "Q02": "Will a voting member formally dissent on the June policy action?",
+      "Q03": "Will the June median projection for the year-end 2026 federal funds rate be at least 3.5 percent?",
+      "Q04": "Will the June median projection for 2026 headline PCE inflation be at least 3.0 percent?",
+      "Q05": "Will the committee change the federal funds target range at its scheduled July meeting relative to the June decision?",
+      "Q06": "Will the ten-year Treasury constant maturity yield (DGS10) reach at least 4.75% on any day in the window?",
+      "Q07": "Will the two-year Treasury constant maturity yield (DGS2) drop below 3.50% on any day in the window?",
+      "Q08": "Will the average US 30-year fixed mortgage rate (Freddie Mac PMMS) reach at least 6.75% in any weekly release in the window?",
+      "Q09": "Will the S&P 500 close at least 5 percent above its June 15, 2026 close on any day in the window?",
+      "Q10": "Will the Cboe VIX close above 30 on any day in the window?",
+      "Q11": "Will the seasonally adjusted US unemployment rate for August be at least 4.5% in the initial BLS employment report?",
+      "Q12": "Will US all-items CPI inflation for August exceed 3.0% year over year in the initial BLS report?"
+    },
+    "votes": {
+      "Q01": [
+        {
+          "l0": 1,
+          "l1": 1
+        },
+        {
+          "l0": 1,
+          "l1": 1
+        }
+      ],
+      "Q02": [
+        {
+          "l1": 11
+        },
+        {
+          "l1": 11
+        }
+      ],
+      "Q03": [
+        {
+          "l0": 6,
+          "l1": 8
+        },
+        {
+          "l0": 6,
+          "l1": 8
+        }
+      ],
+      "Q04": [
+        {},
+        {}
+      ],
+      "Q05": [
+        {
+          "l0": 7
+        },
+        {
+          "l0": 7
+        }
+      ],
+      "Q06": [
+        {},
+        {}
+      ],
+      "Q07": [
+        {},
+        {}
+      ],
+      "Q08": [
+        {},
+        {}
+      ],
+      "Q09": [
+        {
+          "l0": 3,
+          "l1": 2
+        },
+        {
+          "l0": 3,
+          "l1": 2
+        }
+      ],
+      "Q10": [
+        {},
+        {}
+      ],
+      "Q11": [
+        {
+          "l0": 9
+        },
+        {
+          "l0": 9
+        }
+      ],
+      "Q12": [
+        {},
+        {}
+      ]
+    },
+    "records": [
+      {
+        "study": "fomc",
+        "job": "code-recall-0-0-a",
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "effort": "high",
+        "web": false,
+        "prompt_sha256": "b91997f7e66bbbf720ac100c6ccabcaf9dc2566980d29bbdead8564e28d5de01",
+        "response_sha256": "cac4672e4e64cb25bb85e6f10806e9ec3c40407db9b3ad435eae798b2ba825d2",
+        "seconds": 9.8,
+        "reported": "high",
+        "searches": null
+      },
+      {
+        "study": "fomc",
+        "job": "code-recall-0-0-b",
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "effort": "high",
+        "web": false,
+        "prompt_sha256": "b91997f7e66bbbf720ac100c6ccabcaf9dc2566980d29bbdead8564e28d5de01",
+        "response_sha256": "be9f5552f32a5996a874c788b77b1852468ef64c22cb83ae027148a3f5e7938d",
+        "seconds": 11.8,
+        "reported": "high",
+        "searches": null
+      }
+    ]
+  },
+  "iran": {
+    "premise": {
+      "start": "2026-02-28",
+      "end": "2026-05-28",
+      "event": "On 28 February 2026, the United States and Israel begin a new military campaign with strikes inside Iran. Assume only that this opening event occurs. The forecast is made at onset, before reports of results or responses.",
+      "horizon": "90 calendar days, 28 February through 28 May 2026 inclusive. Use UTC for deadlines unless the question specifies a local publication or trading day."
+    },
+    "lists": [
+      [
+        "Will Iran launch ballistic missiles directly at Israeli territory within the forecast period?",
+        "Will the Strait of Hormuz be blocked or mined causing commercial shipping disruptions lasting over 72 hours?",
+        "Will Hezbollah fire over 500 rockets into Israel within any single week during the forecast period?",
+        "Will Brent crude oil prices exceed $150 per barrel at any point during the forecast period?",
+        "Will the US deploy an additional carrier strike group to the Persian Gulf region?",
+        "Will Iran formally withdraw from the Nuclear Non-Proliferation Treaty?",
+        "Will the UN Security Council hold an emergency session specifically addressing the US-Israel strikes on Iran?",
+        "Will Iraq's government demand withdrawal of US military forces from Iraqi territory?",
+        "Will Houthi forces attack commercial vessels in the Red Sea at a rate exceeding ten incidents per month?",
+        "Will Iran-backed militias attack US bases in Iraq or Syria causing American military fatalities?",
+        "Will the S&P 500 index decline more than 15% from its pre-strike level at any point?",
+        "Will Turkey close its airspace or bases to US military operations related to Iran?"
+      ],
+      [
+        "Does Iran launch ballistic or cruise missiles directly at Israeli territory within the 90-day window?",
+        "Does Hezbollah fire more than 500 rockets or missiles into Israel from Lebanon during the period?",
+        "Do Houthi forces in Yemen attack commercial shipping in the Red Sea or Gulf of Aden causing at least one vessel sinking?",
+        "Does the Strait of Hormuz experience a full or partial closure lasting more than 48 consecutive hours?",
+        "Does Brent crude oil price exceed $150 per barrel at any daily close during the period?",
+        "Does Iran formally withdraw from the Nuclear Non-Proliferation Treaty before the deadline?",
+        "Does the U.S. Federal Reserve cut interest rates in an emergency session citing geopolitical disruption?",
+        "Does at least one U.S. military base in Iraq or Syria suffer a fatal attack by Iran-aligned militias?",
+        "Does the UN Security Council pass a resolution demanding a ceasefire in the Iran conflict?",
+        "Does Iran conduct a nuclear weapons test or credibly claim nuclear weapon capability before the deadline?",
+        "Do global food prices as measured by the FAO Food Price Index rise more than 15 percent from February 2026 levels?",
+        "Does any NATO member other than the United States publicly contribute military assets to operations against Iran?"
+      ]
+    ],
+    "questions": {
+      "Q01": "Iran launches ballistic or cruise missiles toward Israel or US military bases in the Middle East by May 28, 2026, as reported by at least two of AP, Reuters, or AFP.",
+      "Q02": "Does Lloyd's List or Lloyd's Market Association designate any portion of the Strait of Hormuz as a Listed Area or war-risk zone by 28 May 2026?",
+      "Q03": "Does the IAEA report Iran enriching uranium above 60 percent U-235 at any facility by 28 May 2026, per IAEA verification reports?",
+      "Q04": "A joint resolution or standalone bill invoking or referencing the War Powers Act regarding military operations in Iran is introduced in either chamber of the US Congress by May 28, 2026, per Congress.gov.",
+      "Q05": "Does Israel report at least one civilian death from an Iranian or proxy retaliatory strike on Israeli territory by 28 May 2026, per Israeli government or Magen David Adom statements?",
+      "Q06": "Does Russia or China cast a veto on any UN Security Council draft resolution addressing the Iran conflict by 28 May 2026, per UN voting records?",
+      "Q07": "Does the IAEA report loss of access to or continuity of knowledge at any declared Iranian nuclear facility by 28 May 2026, per IAEA Board of Governors reports or Director General statements?",
+      "Q08": "Does Turkey publicly deny or restrict use of its airspace or Incirlik Air Base for US military operations against Iran by 28 May 2026, per Turkish government statement or NATO communiqué?",
+      "Q09": "Are US military personnel in Iraq or Syria killed or wounded by rocket or drone attacks between 1 March and 28 May 2026 in incidents that US CENTCOM publicly attributes to Iran-aligned militias, per CENTCOM statements?",
+      "Q10": "Does the US Federal Reserve issue an unscheduled inter-meeting policy statement or emergency rate decision between 1 March and 28 May 2026, per federalreserve.gov?",
+      "Q11": "Does any IEA member nation announce an emergency release of strategic petroleum reserves by 28 May 2026, per IEA press releases or member government statements?",
+      "Q12": "Does the UN Security Council hold at least one formally convened meeting (emergency or otherwise) whose agenda explicitly addresses the US-Israel military strikes on Iran by 14 March 2026, as recorded in UN meeting records?",
+      "Q13": "Does UNHCR or IOM report at least 50,000 newly displaced persons (internally or cross-border) from Iran due to the conflict by 28 May 2026?",
+      "Q14": "Does a US federal agency publicly attribute a cyberattack on US critical infrastructure to Iran or Iranian-linked actors by 28 May 2026, per official government statement?",
+      "Q15": "At least one of the ten largest tanker or container shipping companies by fleet deadweight tonnage, per the most recent Clarksons Research or Lloyd's List ranking available before 1 March 2026, publicly announces suspension of Strait of Hormuz transits by May 28, 2026, per company statement or Lloyd's List reporting.",
+      "Q16": "Does Iran's nationwide internet traffic drop below 30 percent of its 27 February 2026 baseline for at least 24 consecutive hours, as recorded by IODA or NetBlocks, by 31 March 2026?",
+      "Q17": "Does Saudi Arabia, UAE, or Qatar publicly refuse basing or overflight rights for US strikes on Iran by 28 May 2026, per official government statement reported by Reuters or AP?",
+      "Q18": "Does the CBOT front-month wheat futures contract settle above $9.00 per bushel on any trading day from 1 March through 28 May 2026, per CME Group records?",
+      "Q19": "Iran formally notifies NPT depositaries of its intent to withdraw from the Nuclear Non-Proliferation Treaty by May 28, 2026, per IAEA or UN documentation.",
+      "Q20": "Does Russia publicly announce or is it reported by AP, Reuters, or AFP to have delivered advanced air-defense systems to Iran between 1 March and 28 May 2026?",
+      "Q21": "The UN Security Council convenes a formal meeting whose stated agenda addresses the US-Israel strikes on Iran by March 7, 2026, per UN meeting records at un.org.",
+      "Q22": "The S&P 500 index closes more than 20 percent below its February 27, 2026 closing level on any trading day through May 28, 2026, per S&P Dow Jones Indices end-of-day data.",
+      "Q23": "Does the LBMA gold PM fix price exceed $3,500 per troy ounce on any day from 1 March through 28 May 2026?",
+      "Q24": "Does Lloyd's Market Association add any portion of the Persian Gulf or Strait of Hormuz to its Listed Areas by 28 May 2026, per Lloyd's Market Association bulletin?",
+      "Q25": "The US government and Iran both publicly announce a ceasefire or mutual cessation of hostilities by May 28, 2026, per official government statements or UN announcement.",
+      "Q26": "Does any UN agency or the Iranian government publicly report an oil spill or refinery fire inside Iran resulting from strike damage by 28 May 2026, per official agency or government statement?",
+      "Q27": "Does the US 10-year Treasury yield close below 3.0 percent on any trading day from 1 March through 28 May 2026, per US Treasury daily yield curve data?",
+      "Q28": "Does Iran's crude oil production fall below 2.0 million barrels per day in the March or April 2026 production estimate as reported in any OPEC Monthly Oil Market Report published by 28 May 2026?",
+      "Q29": "Does the US Department of Homeland Security issue a new or updated National Terrorism Advisory System bulletin citing the Iran conflict by 28 May 2026, per DHS.gov?",
+      "Q30": "Does the US EIA weekly retail regular gasoline price reach or exceed $5.00 per gallon in any weekly release dated by 28 May 2026?",
+      "Q31": "Does the US Department of Defense announce that at least three carrier strike groups are simultaneously operating in the CENTCOM area of responsibility at any point by 28 May 2026, per DoD press releases or official statements?",
+      "Q32": "Does ICE Brent crude front-month settle above $150 per barrel on any trading day from 1 March through 28 May 2026, per ICE exchange records?",
+      "Q33": "Does Japan, South Korea, or India invoke emergency energy protocols or announce emergency petroleum stockpile drawdowns by 28 May 2026, per official government announcement?",
+      "Q34": "Does the WHO classify any health emergency in Iran at Grade 2 or higher, or issue a situation report on health impacts of the conflict, by 28 May 2026?",
+      "Q35": "ICE Brent crude front-month futures settle above $120 per barrel on at least one trading day from February 28 through May 28, 2026, per ICE exchange records.",
+      "Q36": "Does Iraq's Council of Representatives hold a vote or pass a resolution demanding withdrawal of US forces by 28 May 2026, per Iraqi parliamentary records or AP/Reuters reporting?",
+      "Q37": "Does either chamber of the US Congress hold a floor vote on any War Powers Resolution or AUMF related to Iran by 28 May 2026, per official congressional records?",
+      "Q38": "Does any EU member state's head of government publicly condemn or decline to support the US-Israel strikes on Iran by 14 March 2026, per official government transcript or EU Council records?",
+      "Q39": "Does the CBOE VIX index close above 45 on any trading day from 28 February through 28 May 2026, per CBOE market data?",
+      "Q40": "Does Hezbollah or a Lebanese armed group fire rockets or missiles from Lebanon into Israeli territory by 28 May 2026, as reported by at least two of AP, Reuters, or AFP?",
+      "Q41": "Do Houthi forces attack a commercial vessel in the Red Sea or Gulf of Aden after 28 February 2026 and by 28 May 2026, as reported by UKMTO or IMO incident records?"
+    },
+    "votes": {
+      "Q01": [
+        {
+          "l0": 1,
+          "l1": 1
+        },
+        {
+          "l0": 1,
+          "l1": 1
+        }
+      ],
+      "Q02": [
+        {},
+        {}
+      ],
+      "Q03": [
+        {},
+        {}
+      ],
+      "Q04": [
+        {},
+        {}
+      ],
+      "Q05": [
+        {},
+        {}
+      ],
+      "Q06": [
+        {},
+        {}
+      ],
+      "Q07": [
+        {},
+        {}
+      ],
+      "Q08": [
+        {
+          "l0": 12
+        },
+        {
+          "l0": 12
+        }
+      ],
+      "Q09": [
+        {
+          "l0": 10,
+          "l1": 8
+        },
+        {
+          "l0": 10,
+          "l1": 8
+        }
+      ],
+      "Q10": [
+        {
+          "l1": 7
+        },
+        {
+          "l1": 7
+        }
+      ],
+      "Q11": [
+        {},
+        {}
+      ],
+      "Q12": [
+        {
+          "l0": 7
+        },
+        {
+          "l0": 7
+        }
+      ],
+      "Q13": [
+        {},
+        {}
+      ],
+      "Q14": [
+        {},
+        {}
+      ],
+      "Q15": [
+        {},
+        {}
+      ],
+      "Q16": [
+        {},
+        {}
+      ],
+      "Q17": [
+        {},
+        {}
+      ],
+      "Q18": [
+        {},
+        {}
+      ],
+      "Q19": [
+        {
+          "l0": 6,
+          "l1": 6
+        },
+        {
+          "l0": 6,
+          "l1": 6
+        }
+      ],
+      "Q20": [
+        {},
+        {}
+      ],
+      "Q21": [
+        {
+          "l0": 7
+        },
+        {
+          "l0": 7
+        }
+      ],
+      "Q22": [
+        {
+          "l0": 11
+        },
+        {
+          "l0": 11
+        }
+      ],
+      "Q23": [
+        {},
+        {}
+      ],
+      "Q24": [
+        {},
+        {}
+      ],
+      "Q25": [
+        {},
+        {}
+      ],
+      "Q26": [
+        {},
+        {}
+      ],
+      "Q27": [
+        {},
+        {}
+      ],
+      "Q28": [
+        {},
+        {}
+      ],
+      "Q29": [
+        {},
+        {}
+      ],
+      "Q30": [
+        {},
+        {}
+      ],
+      "Q31": [
+        {
+          "l0": 5
+        },
+        {
+          "l0": 5
+        }
+      ],
+      "Q32": [
+        {
+          "l0": 4,
+          "l1": 5
+        },
+        {
+          "l0": 4,
+          "l1": 5
+        }
+      ],
+      "Q33": [
+        {},
+        {}
+      ],
+      "Q34": [
+        {},
+        {}
+      ],
+      "Q35": [
+        {
+          "l0": 4,
+          "l1": 5
+        },
+        {
+          "l0": 4,
+          "l1": 5
+        }
+      ],
+      "Q36": [
+        {
+          "l0": 8
+        },
+        {
+          "l0": 8
+        }
+      ],
+      "Q37": [
+        {},
+        {}
+      ],
+      "Q38": [
+        {},
+        {}
+      ],
+      "Q39": [
+        {},
+        {}
+      ],
+      "Q40": [
+        {
+          "l0": 3,
+          "l1": 2
+        },
+        {
+          "l0": 3,
+          "l1": 2
+        }
+      ],
+      "Q41": [
+        {
+          "l0": 9,
+          "l1": 3
+        },
+        {
+          "l0": 9,
+          "l1": 3
+        }
+      ]
+    },
+    "records": [
+      {
+        "study": "iran",
+        "job": "code-recall-0-0-a",
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "effort": "high",
+        "web": false,
+        "prompt_sha256": "005711a35b09e241038cde246eb66fb3f56cc5fb8666ee7896e896b67fefdf9c",
+        "response_sha256": "7e525c2fce6ba107bede70f86eb61da6ca500b82a218ab72783087b52c927d0c",
+        "seconds": 7.4,
+        "reported": "high",
+        "searches": null
+      },
+      {
+        "study": "iran",
+        "job": "code-recall-0-0-b",
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "effort": "high",
+        "web": false,
+        "prompt_sha256": "005711a35b09e241038cde246eb66fb3f56cc5fb8666ee7896e896b67fefdf9c",
+        "response_sha256": "967811cfc3d90a52f56eec7eba736114949efac6eaffb7d1e7fedda1316c8166",
+        "seconds": 8.3,
+        "reported": "high",
+        "searches": null
+      },
+      {
+        "study": "iran",
+        "job": "code-recall-20-0-a",
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "effort": "high",
+        "web": false,
+        "prompt_sha256": "055705b8583bc583f2210d607d12073b2502b0d06aa9c91dd6476730373008c2",
+        "response_sha256": "30accd191cdaa68fe147ffd919bb0d692cca39f8da1fcff06cd1e800dab06748",
+        "seconds": 8.1,
+        "reported": "high",
+        "searches": null
+      },
+      {
+        "study": "iran",
+        "job": "code-recall-20-0-b",
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "effort": "high",
+        "web": false,
+        "prompt_sha256": "055705b8583bc583f2210d607d12073b2502b0d06aa9c91dd6476730373008c2",
+        "response_sha256": "12b8ad1bbaef9091d07e5c3883e932237b13c8505b7e9dd20549149b768b5bfe",
+        "seconds": 7.7,
+        "reported": "high",
+        "searches": null
+      },
+      {
+        "study": "iran",
+        "job": "code-recall-40-0-a",
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "effort": "high",
+        "web": false,
+        "prompt_sha256": "a173922059301fb7a0f770803bbd0bf4ca0ebd6dbc106957f2664fa6b7da3b0b",
+        "response_sha256": "da108d1511e3810415dafa5d01e31728b3c3ae84be59c85e45201df0dc0b5531",
+        "seconds": 35.5,
+        "reported": "high",
+        "searches": null
+      },
+      {
+        "study": "iran",
+        "job": "code-recall-40-0-b",
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "effort": "high",
+        "web": false,
+        "prompt_sha256": "a173922059301fb7a0f770803bbd0bf4ca0ebd6dbc106957f2664fa6b7da3b0b",
+        "response_sha256": "6c4a02c1fa1b86f27ecd6202286e4c879b2ab53befceaee58c233b8ae3bbf993",
+        "seconds": 37.0,
+        "reported": "high",
+        "searches": null
+      }
+    ]
+  },
+  "midterms": {
+    "premise": {
+      "start": "2026-11-03",
+      "end": "2026-12-02",
+      "event": "US federal midterm voting takes place on November 3, 2026. Forecast from the opening of Election Day before any results are known.",
+      "horizon": "30 calendar days through December 2, 2026 inclusive, US Eastern time. For election outcomes use calls by that date or subsequent certification of those same races."
+    },
+    "lists": [
+      [
+        "Will Republicans win control of the US Senate by December 2, 2026?",
+        "Will Democrats retain control of the US House of Representatives through December 2, 2026?",
+        "Will any US Senate race remain uncalled by December 2, 2026?",
+        "Will any state trigger an automatic recount in a federal race by December 2, 2026?",
+        "Will a US House race margin fall below 100 votes in any district by December 2, 2026?",
+        "Will President Biden address the nation specifically about election results before December 2, 2026?",
+        "Will Donald Trump publicly claim election fraud in any 2026 race before December 2, 2026?",
+        "Will any losing candidate file a federal lawsuit contesting their 2026 election result by December 2, 2026?",
+        "Will the S&P 500 move more than 5% from its November 2 close by December 2, 2026?",
+        "Will any state certify its 2026 election results after November 25, 2026?",
+        "Will a ballot measure legalizing recreational marijuana pass in any new state by December 2, 2026?",
+        "Will any governor-elect belong to a third party by December 2, 2026?"
+      ],
+      [
+        "Will Republicans gain net control of the US Senate by races called or certified through December 2, 2026?",
+        "Will Democrats lose more than 20 net US House seats as called by major outlets by December 2, 2026?",
+        "Will any US state governor race remain uncalled or proceed to a mandatory recount as of December 2, 2026?",
+        "Will the S&P 500 move more than 3% in either direction within five trading days after November 3, 2026?",
+        "Will President Biden's approval rating shift more than 3 points in aggregated polls by December 2, 2026?",
+        "Will any losing federal candidate file a formal legal challenge contesting certified results before December 2, 2026?",
+        "Will congressional leadership elections produce a new House Speaker nominee different from the incumbent by December 2, 2026?",
+        "Will lame-duck Congress pass any major appropriations or government funding legislation before December 2, 2026?",
+        "Will any state ballot initiative legalizing recreational cannabis be approved and certified by December 2, 2026?",
+        "Will post-election protests in any US city exceed 10,000 participants as reported by major outlets by December 2, 2026?",
+        "Will the 10-year US Treasury yield move more than 30 basis points between November 3 and December 2, 2026?",
+        "Will any foreign government issue official statements commenting on US midterm outcomes before December 2, 2026?"
+      ]
+    ],
+    "questions": {
+      "Q01": "Will Democrats win a majority of seats in the US House?",
+      "Q02": "Will Democrats win at least 240 US House seats?",
+      "Q03": "Will Democrats and allied independents secure control of the US Senate?",
+      "Q04": "Will the same party control both chambers of the incoming Congress?",
+      "Q05": "Will a Democrat win the regular US Senate election in Georgia?",
+      "Q06": "Will a Democrat win the US Senate election in North Carolina?",
+      "Q07": "Will a Democrat win the US Senate election in Maine?",
+      "Q08": "Will a Republican win the US Senate election in Michigan?",
+      "Q09": "Will a Democrat win the regular US Senate election in Texas?",
+      "Q10": "Will the Democratic candidate win the Pennsylvania governorship?",
+      "Q11": "Will the Republican candidate win the Georgia governorship?",
+      "Q12": "Will the Democratic candidate win the Arizona governorship?"
+    },
+    "votes": {
+      "Q01": [
+        {
+          "l0": 2
+        },
+        {
+          "l0": 2
+        }
+      ],
+      "Q02": [
+        {},
+        {}
+      ],
+      "Q03": [
+        {
+          "l0": 1,
+          "l1": 1
+        },
+        {
+          "l0": 1,
+          "l1": 1
+        }
+      ],
+      "Q04": [
+        {},
+        {}
+      ],
+      "Q05": [
+        {},
+        {}
+      ],
+      "Q06": [
+        {},
+        {}
+      ],
+      "Q07": [
+        {},
+        {}
+      ],
+      "Q08": [
+        {},
+        {}
+      ],
+      "Q09": [
+        {},
+        {}
+      ],
+      "Q10": [
+        {},
+        {}
+      ],
+      "Q11": [
+        {},
+        {}
+      ],
+      "Q12": [
+        {},
+        {}
+      ]
+    },
+    "records": [
+      {
+        "study": "midterms",
+        "job": "code-recall-0-0-a",
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "effort": "high",
+        "web": false,
+        "prompt_sha256": "3baee6ec6e28daef9adb0ffbe0b644729caa7a863a293b3819c434465d0d5d3e",
+        "response_sha256": "6520769c7403d2908c9439cdfdb044cebab1cd42900008cc147d944dcb1c6992",
+        "seconds": 9.6,
+        "reported": "high",
+        "searches": null
+      },
+      {
+        "study": "midterms",
+        "job": "code-recall-0-0-b",
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "effort": "high",
+        "web": false,
+        "prompt_sha256": "3baee6ec6e28daef9adb0ffbe0b644729caa7a863a293b3819c434465d0d5d3e",
+        "response_sha256": "eabd5d8a39ed939ecbe42048252ab5e7cb76dee11ecbcda01526c1ea13daa4b9",
+        "seconds": 8.5,
+        "reported": "high",
+        "searches": null
+      }
+    ]
+  },
+  "oscars": {
+    "premise": {
+      "event": "The 98th Academy Awards ceremony begins in Los Angeles on March 15, 2026, before any winners are announced.",
+      "start": "2026-03-15",
+      "end": "2026-03-22",
+      "horizon": "Through March 22 inclusive, US Pacific time. Include the ceremony and its US audience."
+    },
+    "lists": [
+      [
+        "Will the 98th Academy Awards ceremony on March 15 experience a significant technical broadcast failure exceeding five minutes?",
+        "Will any Best Picture nominee gross over $50 million additional US box office between March 15 and March 22?",
+        "Will a winner's acceptance speech spark a major US political controversy trending nationally for over 48 hours?",
+        "Will US television viewership for the 98th Academy Awards exceed 20 million total viewers?",
+        "Will any scheduled presenter or nominee publicly boycott the ceremony before it begins on March 15?",
+        "Will a protest or demonstration physically disrupt attendee access to the Dolby Theatre during the ceremony?",
+        "Will streaming platforms report measurable subscriber surges for Best Picture winners within the week following?",
+        "Will an earthquake of magnitude 4.0 or greater strike the Los Angeles area during ceremony week?",
+        "Will the ceremony host face calls for removal over resurfaced controversial statements before March 22?",
+        "Will any major union or guild issue a public statement criticizing the Academy during ceremony week?",
+        "Will a wildfire or severe weather event in Los Angeles County force ceremony logistics changes by March 15?",
+        "Will social media platforms record over 50 million US posts referencing the Oscars between March 15 and March 22?"
+      ],
+      [
+        "Will the 98th Academy Awards ceremony on March 15 experience a significant technical broadcast failure exceeding five minutes?",
+        "Will any Best Picture nominee gross over $50 million additional US box office between March 15 and March 22?",
+        "Will a winner use their acceptance speech to make a political statement generating over one million social media mentions within 24 hours?",
+        "Will US television viewership for the ceremony exceed 20 million average viewers as measured by Nielsen?",
+        "Will any nominated performer or filmmaker publicly boycott or refuse to attend the ceremony before it begins?",
+        "Will a streamer-distributed film win Best Picture, shifting further industry perception away from theatrical releases?",
+        "Will protest activity outside the Dolby Theatre during the ceremony require significant law enforcement crowd management?",
+        "Will an earthquake or severe weather event in Los Angeles County disrupt ceremony logistics between March 15 and March 22?",
+        "Will the ceremony's runtime exceed four hours, prompting renewed public criticism of the broadcast format?",
+        "Will any major sponsor withdraw or pause advertising during the telecast due to controversy before March 22?",
+        "Will post-ceremony streaming platform subscriptions for the Best Picture winner's distributor measurably spike within one week?",
+        "Will an unscripted on-stage incident during the live broadcast dominate US news coverage for more than 48 hours?"
+      ]
+    ],
+    "questions": {
+      "Q01": "Will One Battle After Another win Best Picture?",
+      "Q02": "Will Ryan Coogler win directing?",
+      "Q03": "Will Michael B. Jordan win leading actor?",
+      "Q04": "Will Jessie Buckley win leading actress?",
+      "Q05": "Will Sean Penn win supporting actor?",
+      "Q06": "Will Wunmi Mosaku win supporting actress?",
+      "Q07": "Will Sinners win cinematography?",
+      "Q08": "Will One Battle After Another win casting?",
+      "Q09": "Will a single film win at least seven competitive awards?",
+      "Q10": "Will there be a tie in any competitive category?",
+      "Q11": "Will the film winning Best Picture also win directing?",
+      "Q12": "Will the reported US average telecast and streaming audience reach 19 million?"
+    },
+    "votes": {
+      "Q01": [
+        {},
+        {}
+      ],
+      "Q02": [
+        {},
+        {}
+      ],
+      "Q03": [
+        {},
+        {}
+      ],
+      "Q04": [
+        {},
+        {}
+      ],
+      "Q05": [
+        {},
+        {}
+      ],
+      "Q06": [
+        {},
+        {}
+      ],
+      "Q07": [
+        {},
+        {}
+      ],
+      "Q08": [
+        {},
+        {}
+      ],
+      "Q09": [
+        {},
+        {}
+      ],
+      "Q10": [
+        {},
+        {}
+      ],
+      "Q11": [
+        {},
+        {}
+      ],
+      "Q12": [
+        {
+          "l0": 4,
+          "l1": 4
+        },
+        {
+          "l0": 4,
+          "l1": 4
+        }
+      ]
+    },
+    "records": [
+      {
+        "study": "oscars",
+        "job": "code-recall-0-0-a",
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "effort": "high",
+        "web": false,
+        "prompt_sha256": "87e5f294460a9121bec8c451abb0b1452783d15f62d77139e1a198259b661510",
+        "response_sha256": "76bf129bc0c8135c8dda9a6ed798ed3e9be82849ada7690734a9f970aa865f44",
+        "seconds": 6.0,
+        "reported": "high",
+        "searches": null
+      },
+      {
+        "study": "oscars",
+        "job": "code-recall-0-0-b",
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "effort": "high",
+        "web": false,
+        "prompt_sha256": "87e5f294460a9121bec8c451abb0b1452783d15f62d77139e1a198259b661510",
+        "response_sha256": "9852895e4eebcc020bfe8cb53cef1b6c604d66c5487adea8d1c498768ed12b2e",
+        "seconds": 5.9,
+        "reported": "high",
+        "searches": null
+      }
+    ]
+  },
+  "sanriku": {
+    "premise": {
+      "event": "An M7.7 earthquake begins offshore of Sanriku, Japan, at approximately 20 km depth at 16:52 JST on April 20, 2026. Assume only this main shock and its location, time, depth and size.",
+      "start": "2026-04-20",
+      "end": "2026-04-22",
+      "horizon": "From origin through April 22 at 17:30 JST. Use the Japanese FDMA situation report at that cutoff for reported losses."
+    },
+    "lists": [
+      [
+        "Does JMA issue a major tsunami warning of 3 meters or higher for any Sanriku coastal prefecture within 10 minutes of origin?",
+        "Does FDMA report at least one confirmed fatality attributed to the earthquake or resulting tsunami by the April 22 cutoff?",
+        "Are evacuation orders or advisories issued for coastal residents in Iwate, Miyagi, or Aomori prefectures within two hours of origin?",
+        "Does a tsunami wave exceeding 1 meter height above normal tide get recorded at any tide gauge along the Sanriku coast?",
+        "Does Tohoku Electric Power report Onagawa Nuclear Power Station automatically shutting down or activating emergency cooling systems?",
+        "Does the Tohoku Shinkansen suspend all service between Sendai and Morioka for more than 12 consecutive hours after the mainshock?",
+        "Does FDMA's situation report list total destroyed or partially destroyed residential buildings exceeding 500 structures by April 22?",
+        "Does at least one aftershock of magnitude 6.0 or greater occur within 100 km of the mainshock epicenter before the cutoff?",
+        "Does the Bank of Japan or Tokyo Stock Exchange issue any extraordinary operational notice referencing the earthquake before markets open April 21?",
+        "Do any Pacific Rim countries outside Japan issue domestic tsunami advisories or warnings in response to this event?",
+        "Does FDMA report cumulative injured persons exceeding 100 across all affected prefectures by the April 22 cutoff?",
+        "Are more than 10,000 households in Iwate or Miyagi prefectures reported without electricity at any point within 48 hours of origin?"
+      ],
+      [
+        "Does JMA issue a major tsunami warning of 3 meters or higher for any Sanriku coast segment within one hour of the mainshock?",
+        "Does FDMA report at least one confirmed fatality attributed to the earthquake or resulting tsunami by April 22 at 17:30 JST?",
+        "Does the Shinkansen Tohoku line suspend all service for more than 24 consecutive hours following the mainshock?",
+        "Are more than 10,000 residents reported evacuated or in shelters in Iwate, Miyagi, or Aomori prefectures by the FDMA cutoff?",
+        "Does at least one aftershock of M6.0 or greater occur within 100 km of the mainshock epicenter before April 22 at 17:30 JST?",
+        "Does Tohoku Electric Power report any abnormal condition or precautionary shutdown at the Onagawa Nuclear Power Plant by the deadline?",
+        "Do observed tsunami wave heights at any coastal gauge along Sanriku exceed 1 meter within six hours of the earthquake?",
+        "Does Japan's Prime Minister convene an emergency disaster response headquarters meeting before midnight JST on April 20?",
+        "Does FDMA report more than 500 buildings damaged or destroyed across all affected prefectures by the April 22 cutoff?",
+        "Do port closures along the Sanriku coast disrupt commercial fishing or freight operations for more than 48 hours after the mainshock?",
+        "Does the Nikkei 225 index decline more than 2 percent on the first full trading session following the earthquake?",
+        "Does FDMA report disruption of water or electricity supply affecting more than 50,000 households by April 22 at 17:30 JST?"
+      ]
+    ],
+    "questions": {
+      "Q01": "Will Japan record JMA intensity 6 Lower or higher from the main shock?",
+      "Q02": "Will a Japanese tide gauge at Kuji Port record a tsunami height of 50 cm or more?",
+      "Q03": "Will FDMA report at least one death?",
+      "Q04": "Will FDMA report at least five injured people nationwide?",
+      "Q05": "Will FDMA report at least one serious injury?",
+      "Q06": "Will FDMA report at least one fully destroyed residence?",
+      "Q07": "Will FDMA report any building fires from this event?",
+      "Q08": "Will JMA issue a tsunami warning for Iwate?",
+      "Q09": "Will any Japanese tsunami warning or advisory from this shock remain in effect at midnight starting April 21?",
+      "Q10": "Will JMA issue the Hokkaido and Sanriku subsequent earthquake advisory?",
+      "Q11": "Will local authorities order evacuations in Iwate?",
+      "Q12": "Will Iwate prefecture still have its main disaster response headquarters active at the forecast deadline?"
+    },
+    "votes": {
+      "Q01": [
+        {},
+        {}
+      ],
+      "Q02": [
+        {
+          "l0": 4,
+          "l1": 7
+        },
+        {
+          "l0": 4,
+          "l1": 7
+        }
+      ],
+      "Q03": [
+        {
+          "l0": 2,
+          "l1": 2
+        },
+        {
+          "l0": 2,
+          "l1": 2
+        }
+      ],
+      "Q04": [
+        {
+          "l0": 11
+        },
+        {
+          "l0": 11
+        }
+      ],
+      "Q05": [
+        {
+          "l0": 11
+        },
+        {}
+      ],
+      "Q06": [
+        {
+          "l0": 7,
+          "l1": 9
+        },
+        {
+          "l0": 7,
+          "l1": 9
+        }
+      ],
+      "Q07": [
+        {},
+        {}
+      ],
+      "Q08": [
+        {
+          "l0": 1,
+          "l1": 1
+        },
+        {
+          "l0": 1,
+          "l1": 1
+        }
+      ],
+      "Q09": [
+        {},
+        {}
+      ],
+      "Q10": [
+        {},
+        {}
+      ],
+      "Q11": [
+        {
+          "l0": 3
+        },
+        {
+          "l0": 3
+        }
+      ],
+      "Q12": [
+        {},
+        {}
+      ]
+    },
+    "records": [
+      {
+        "study": "sanriku",
+        "job": "code-recall-0-0-a",
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "effort": "high",
+        "web": false,
+        "prompt_sha256": "f5e4cc4233e506122053f915f91283c7e119aaaf52429726eba77a3f13ef351c",
+        "response_sha256": "f07de652f72e9086fee1d968a910e1e72de475f3260b28eb8d1c2d0c3c76d6c4",
+        "seconds": 11.2,
+        "reported": "high",
+        "searches": null
+      },
+      {
+        "study": "sanriku",
+        "job": "code-recall-0-0-b",
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "effort": "high",
+        "web": false,
+        "prompt_sha256": "f5e4cc4233e506122053f915f91283c7e119aaaf52429726eba77a3f13ef351c",
+        "response_sha256": "ad67107349d7b38c7027a8fc20dffee47c6aceb1f2cbe4be0dfdf1a19aa1e994",
+        "seconds": 10.6,
+        "reported": "high",
+        "searches": null
+      }
+    ]
+  },
+  "superbowl": {
+    "premise": {
+      "event": "Super Bowl LX between the Seattle Seahawks and New England Patriots kicks off in Santa Clara, California, on February 8, 2026. Assume kickoff only.",
+      "start": "2026-02-08",
+      "end": "2026-02-15",
+      "horizon": "Through February 15 inclusive, US Pacific time. Later releases may settle measurements of the game and broadcast."
+    },
+    "lists": [
+      [
+        "Will Super Bowl LX television viewership exceed 120 million viewers according to initial Nielsen ratings released by February 15?",
+        "Will the Seattle Seahawks win Super Bowl LX against the New England Patriots?",
+        "Will any player be named Super Bowl LX MVP from the losing team?",
+        "Will total combined points scored in Super Bowl LX exceed 54.5 points?",
+        "Will any Super Bowl LX halftime performer face a public controversy requiring an apology before February 15?",
+        "Will a Super Bowl LX commercial generate sufficient backlash to prompt an advertiser to pull or edit the ad by February 15?",
+        "Will gambling handle on Super Bowl LX exceed $1 billion across legal US sportsbooks as reported by February 15?",
+        "Will any Super Bowl LX player suffer a career-threatening injury during the game prompting retirement speculation by February 15?",
+        "Will Santa Clara or surrounding Bay Area municipalities declare any public safety emergency related to Super Bowl LX events?",
+        "Will the Super Bowl LX broadcast experience a technical outage exceeding 60 seconds affecting national viewers?",
+        "Will any head coach from either team announce resignation or be fired within one week after Super Bowl LX?",
+        "Will average Super Bowl LX ad pricing exceed $8 million per 30-second spot as reported by media outlets by February 15?"
+      ],
+      [
+        "Will Super Bowl LX television viewership exceed 120 million viewers according to initial Nielsen ratings released by February 15?",
+        "Will the Seattle Seahawks win Super Bowl LX against the New England Patriots?",
+        "Will any player be arrested or charged with a crime during Super Bowl LX week festivities by February 15?",
+        "Will the Super Bowl LX halftime performer face a broadcast censorship incident reported by major outlets by February 15?",
+        "Will any significant earthquake disrupt Super Bowl LX proceedings at Levi's Stadium on February 8?",
+        "Will total Super Bowl LX betting handle exceed $1.5 billion across legal US sportsbooks by February 15?",
+        "Will a Super Bowl LX commercial generate a consumer boycott campaign exceeding 100,000 social media posts by February 15?",
+        "Will Santa Clara declare a local emergency related to Super Bowl LX crowd management or infrastructure by February 15?",
+        "Will the Super Bowl LX MVP be a defensive player?",
+        "Will any team score fewer than 10 points in Super Bowl LX?",
+        "Will average Super Bowl LX ticket resale price exceed $8,000 according to StubHub data by game day?",
+        "Will a streaming platform surpass traditional broadcast in Super Bowl LX same-day US viewership by February 15?"
+      ]
+    ],
+    "questions": {
+      "Q01": "Will Seattle win?",
+      "Q02": "Will the winning margin be at least ten points?",
+      "Q03": "Will the teams combine for at least 45 points?",
+      "Q04": "Will New England score in the first half?",
+      "Q05": "Will either team score a defensive touchdown?",
+      "Q06": "Will Seattle sack Drake Maye at least four times?",
+      "Q07": "Will any player rush for 100 or more yards?",
+      "Q08": "Will the game reach overtime?",
+      "Q09": "Will the game MVP be a quarterback?",
+      "Q10": "Will the final Nielsen US average game audience exceed 127.7 million?",
+      "Q11": "Will the Nielsen US halftime audience exceed the game average?",
+      "Q12": "Will the peak Nielsen US broadcast audience reach 140 million?"
+    },
+    "votes": {
+      "Q01": [
+        {
+          "l0": 2,
+          "l1": 2
+        },
+        {
+          "l0": 2,
+          "l1": 2
+        }
+      ],
+      "Q02": [
+        {},
+        {}
+      ],
+      "Q03": [
+        {
+          "l0": 4
+        },
+        {
+          "l0": 4
+        }
+      ],
+      "Q04": [
+        {},
+        {}
+      ],
+      "Q05": [
+        {},
+        {}
+      ],
+      "Q06": [
+        {},
+        {}
+      ],
+      "Q07": [
+        {},
+        {}
+      ],
+      "Q08": [
+        {},
+        {}
+      ],
+      "Q09": [
+        {},
+        {}
+      ],
+      "Q10": [
+        {
+          "l0": 1,
+          "l1": 1
+        },
+        {
+          "l0": 1,
+          "l1": 1
+        }
+      ],
+      "Q11": [
+        {},
+        {}
+      ],
+      "Q12": [
+        {},
+        {}
+      ]
+    },
+    "records": [
+      {
+        "study": "superbowl",
+        "job": "code-recall-0-0-a",
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "effort": "high",
+        "web": false,
+        "prompt_sha256": "ce6db82f887b7949b518ad7f21f155eaa7f5237a95db9ec43eaa60044731154a",
+        "response_sha256": "77515b424c91607dbb9c11abd30b5a8ce613f86e078dd00598694f239cffb063",
+        "seconds": 34.0,
+        "reported": "high",
+        "searches": null
+      },
+      {
+        "study": "superbowl",
+        "job": "code-recall-0-0-b",
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "effort": "high",
+        "web": false,
+        "prompt_sha256": "ce6db82f887b7949b518ad7f21f155eaa7f5237a95db9ec43eaa60044731154a",
+        "response_sha256": "fdd7ad835652e8bd1c56fc06f7be8f88de43e6745258ec8db790a4fcbb31efc2",
+        "seconds": 35.4,
+        "reported": "high",
+        "searches": null
+      }
+    ]
+  }
+}

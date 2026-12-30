@@ -1,0 +1,880 @@
+{
+  "structure_only": {
+    "events": [
+      "artemis",
+      "cup",
+      "fomc",
+      "iran",
+      "midterms",
+      "oscars",
+      "sanriku",
+      "superbowl"
+    ],
+    "metrics": {
+      "direct": [
+        0.30218334742647057,
+        0.8984797164988246
+      ],
+      "informed": [
+        0.2797269700747549,
+        0.8458209105514147
+      ]
+    },
+    "cases": {
+      "artemis": {
+        "direct": [
+          0.36479999999999996,
+          1.257203291441877
+        ],
+        "informed": [
+          0.2847109013333333,
+          0.9850112817509423
+        ]
+      },
+      "cup": {
+        "direct": [
+          0.20645624999999998,
+          0.5897179600461012
+        ],
+        "informed": [
+          0.16607439750000003,
+          0.5006440905988967
+        ]
+      },
+      "fomc": {
+        "direct": [
+          0.233625,
+          0.6674811870246151
+        ],
+        "informed": [
+          0.21054099999999998,
+          0.5983008910655417
+        ]
+      },
+      "iran": {
+        "direct": [
+          0.1923235294117647,
+          0.5931600481662733
+        ],
+        "informed": [
+          0.20807613176470582,
+          0.6148806519462946
+        ]
+      },
+      "midterms": {
+        "direct": [
+          0.31203333333333333,
+          0.8552738737143998
+        ],
+        "informed": [
+          0.31463015,
+          0.8797679190189005
+        ]
+      },
+      "oscars": {
+        "direct": [
+          0.514612,
+          1.6021756572646004
+        ],
+        "informed": [
+          0.5122509900000001,
+          1.6154487421635568
+        ]
+      },
+      "sanriku": {
+        "direct": [
+          0.2000916666666667,
+          0.5871795865504051
+        ],
+        "informed": [
+          0.17702891666666665,
+          0.5465999966576234
+        ]
+      },
+      "superbowl": {
+        "direct": [
+          0.393525,
+          1.035646127782325
+        ],
+        "informed": [
+          0.3645032733333333,
+          1.0259137112095618
+        ]
+      }
+    },
+    "top_three": {
+      "total": {
+        "selected": 24,
+        "resolved": 24,
+        "direction_hits": 13,
+        "upward": 9,
+        "upward_yes": 6,
+        "downward": 15,
+        "downward_no": 7,
+        "low_prior_up": 6,
+        "low_prior_yes": 4,
+        "up_prior": 0.36333333333333334,
+        "up_informed": 0.5112977777777777,
+        "hit_rate": 0.5416666666666666,
+        "direct_direction": 0.3433333333333333,
+        "direct_brier": 0.333575,
+        "direct_log": 0.9838492512988405,
+        "informed_direction": 0.5418958333333334,
+        "informed_brier": 0.27545078328333333,
+        "informed_log": 0.7858208326774728
+      },
+      "macro": {
+        "hit_rate": 0.5416666666666666,
+        "direct_direction": 0.3433333333333333,
+        "informed_direction": 0.5418958333333334,
+        "direct_brier": 0.333575,
+        "informed_brier": 0.27545078328333333,
+        "direct_log": 0.9838492512988405,
+        "informed_log": 0.7858208326774728
+      },
+      "cases": {
+        "artemis": {
+          "selected": 3,
+          "resolved": 3,
+          "direction_hits": 2,
+          "upward": 1,
+          "upward_yes": 1,
+          "downward": 2,
+          "downward_no": 1,
+          "low_prior_up": 1,
+          "low_prior_yes": 1,
+          "up_prior": 0.03,
+          "up_informed": 0.27608,
+          "hit_rate": 0.6666666666666666,
+          "direct_direction": 0.04333333333333336,
+          "direct_brier": 0.6153,
+          "direct_log": 2.1845278217538406,
+          "informed_direction": 0.30346666666666666,
+          "informed_brier": 0.26832947626666664,
+          "informed_log": 0.7187577641928224
+        },
+        "cup": {
+          "selected": 3,
+          "resolved": 3,
+          "direction_hits": 2,
+          "upward": 1,
+          "upward_yes": 1,
+          "downward": 2,
+          "downward_no": 1,
+          "low_prior_up": 1,
+          "low_prior_yes": 1,
+          "up_prior": 0.3,
+          "up_informed": 0.5486,
+          "hit_rate": 0.6666666666666666,
+          "direct_direction": 0.3666666666666667,
+          "direct_brier": 0.45166666666666666,
+          "direct_log": 1.1295916205545327,
+          "informed_direction": 0.6223666666666666,
+          "informed_brier": 0.31630473666666664,
+          "informed_log": 0.8476056360248395
+        },
+        "fomc": {
+          "selected": 3,
+          "resolved": 3,
+          "direction_hits": 2,
+          "upward": 2,
+          "upward_yes": 1,
+          "downward": 1,
+          "downward_no": 1,
+          "low_prior_up": 1,
+          "low_prior_yes": 0,
+          "up_prior": 0.47,
+          "up_informed": 0.6955,
+          "hit_rate": 0.6666666666666666,
+          "direct_direction": 0.5366666666666666,
+          "direct_brier": 0.11856666666666667,
+          "direct_log": 0.42139194945070335,
+          "informed_direction": 0.7486666666666667,
+          "informed_brier": 0.11392200000000001,
+          "informed_log": 0.3704491964841591
+        },
+        "iran": {
+          "selected": 3,
+          "resolved": 3,
+          "direction_hits": 1,
+          "upward": 0,
+          "upward_yes": 0,
+          "downward": 3,
+          "downward_no": 1,
+          "low_prior_up": 0,
+          "low_prior_yes": 0,
+          "up_prior": null,
+          "up_informed": null,
+          "hit_rate": 0.3333333333333333,
+          "direct_direction": 0.19333333333333336,
+          "direct_brier": 0.1878,
+          "direct_log": 0.5326678449361457,
+          "informed_direction": 0.542,
+          "informed_brier": 0.23883933333333335,
+          "informed_log": 0.67141966765537
+        },
+        "midterms": {
+          "selected": 3,
+          "resolved": 3,
+          "direction_hits": 1,
+          "upward": 1,
+          "upward_yes": 1,
+          "downward": 2,
+          "downward_no": 0,
+          "low_prior_up": 0,
+          "low_prior_yes": 0,
+          "up_prior": 0.72,
+          "up_informed": 0.8156,
+          "hit_rate": 0.3333333333333333,
+          "direct_direction": 0.6333333333333333,
+          "direct_brier": 0.26626666666666665,
+          "direct_log": 0.7288011129015454,
+          "informed_direction": 0.7576,
+          "informed_brier": 0.3663824,
+          "informed_log": 0.9452328268839199
+        },
+        "oscars": {
+          "selected": 3,
+          "resolved": 3,
+          "direction_hits": 2,
+          "upward": 2,
+          "upward_yes": 1,
+          "downward": 1,
+          "downward_no": 1,
+          "low_prior_up": 2,
+          "low_prior_yes": 1,
+          "up_prior": 0.11,
+          "up_informed": 0.1852,
+          "hit_rate": 0.6666666666666666,
+          "direct_direction": 0.22333333333333333,
+          "direct_brier": 0.3756333333333334,
+          "direct_log": 1.0763087202405675,
+          "informed_direction": 0.30293333333333333,
+          "informed_brier": 0.30832170666666664,
+          "informed_log": 0.8520245933162962
+        },
+        "sanriku": {
+          "selected": 3,
+          "resolved": 3,
+          "direction_hits": 1,
+          "upward": 0,
+          "upward_yes": 0,
+          "downward": 3,
+          "downward_no": 1,
+          "low_prior_up": 0,
+          "low_prior_yes": 0,
+          "up_prior": null,
+          "up_informed": null,
+          "hit_rate": 0.3333333333333333,
+          "direct_direction": 0.25666666666666665,
+          "direct_brier": 0.05896666666666668,
+          "direct_log": 0.22998409655447538,
+          "informed_direction": 0.43833333333333335,
+          "informed_brier": 0.06654166666666668,
+          "informed_log": 0.2957735650513432
+        },
+        "superbowl": {
+          "selected": 3,
+          "resolved": 3,
+          "direction_hits": 2,
+          "upward": 2,
+          "upward_yes": 1,
+          "downward": 1,
+          "downward_no": 1,
+          "low_prior_up": 1,
+          "low_prior_yes": 1,
+          "up_prior": 0.53,
+          "up_informed": 0.6000000000000001,
+          "hit_rate": 0.6666666666666666,
+          "direct_direction": 0.49333333333333335,
+          "direct_brier": 0.5944,
+          "direct_log": 1.5675208439989134,
+          "informed_direction": 0.6198,
+          "informed_brier": 0.5249649466666667,
+          "informed_log": 1.5853034118110323
+        }
+      }
+    }
+  },
+  "notes_after_structure": {
+    "events": [
+      "artemis",
+      "cup",
+      "fomc",
+      "iran",
+      "midterms",
+      "oscars",
+      "sanriku",
+      "superbowl"
+    ],
+    "metrics": {
+      "direct": [
+        0.2797269700747549,
+        0.8458209105514147
+      ],
+      "informed": [
+        0.2465998045368719,
+        0.7256983424535107
+      ]
+    },
+    "cases": {
+      "artemis": {
+        "direct": [
+          0.2847109013333333,
+          0.9850112817509423
+        ],
+        "informed": [
+          0.19208797333333333,
+          0.6626056020921269
+        ]
+      },
+      "cup": {
+        "direct": [
+          0.16607439750000003,
+          0.5006440905988967
+        ],
+        "informed": [
+          0.20378017578125,
+          0.5799126328812925
+        ]
+      },
+      "fomc": {
+        "direct": [
+          0.21054099999999998,
+          0.5983008910655417
+        ],
+        "informed": [
+          0.07051276166666667,
+          0.2597302429310933
+        ]
+      },
+      "iran": {
+        "direct": [
+          0.20807613176470582,
+          0.6148806519462946
+        ],
+        "informed": [
+          0.20197849264705883,
+          0.5670784772762291
+        ]
+      },
+      "midterms": {
+        "direct": [
+          0.31463015,
+          0.8797679190189005
+        ],
+        "informed": [
+          0.37204357453333325,
+          0.9866726957562497
+        ]
+      },
+      "oscars": {
+        "direct": [
+          0.5122509900000001,
+          1.6154487421635568
+        ],
+        "informed": [
+          0.3446675208333333,
+          1.049194342899667
+        ]
+      },
+      "sanriku": {
+        "direct": [
+          0.17702891666666665,
+          0.5465999966576234
+        ],
+        "informed": [
+          0.20283754166666665,
+          0.6425254357027261
+        ]
+      },
+      "superbowl": {
+        "direct": [
+          0.3645032733333333,
+          1.0259137112095618
+        ],
+        "informed": [
+          0.3848903958333334,
+          1.057867310088701
+        ]
+      }
+    },
+    "top_three": {
+      "total": {
+        "selected": 24,
+        "resolved": 24,
+        "direction_hits": 16,
+        "upward": 11,
+        "upward_yes": 8,
+        "downward": 13,
+        "downward_no": 8,
+        "low_prior_up": 9,
+        "low_prior_yes": 7,
+        "up_prior": 0.30994363636363637,
+        "up_informed": 0.6429909090909091,
+        "hit_rate": 0.6666666666666666,
+        "direct_direction": 0.34744166666666665,
+        "direct_brier": 0.38344300136666665,
+        "direct_log": 1.0662918491661832,
+        "informed_direction": 0.6504583333333334,
+        "informed_brier": 0.26855923666666665,
+        "informed_log": 0.7431001724097487
+      },
+      "macro": {
+        "hit_rate": 0.6666666666666666,
+        "direct_direction": 0.34744166666666665,
+        "informed_direction": 0.6504583333333334,
+        "direct_brier": 0.38344300136666665,
+        "informed_brier": 0.26855923666666665,
+        "direct_log": 1.0662918491661832,
+        "informed_log": 0.7431001724097487
+      },
+      "cases": {
+        "artemis": {
+          "selected": 3,
+          "resolved": 3,
+          "direction_hits": 2,
+          "upward": 1,
+          "upward_yes": 1,
+          "downward": 2,
+          "downward_no": 1,
+          "low_prior_up": 1,
+          "low_prior_yes": 1,
+          "up_prior": 0.27608,
+          "up_informed": 0.8468,
+          "hit_rate": 0.6666666666666666,
+          "direct_direction": 0.20026666666666668,
+          "direct_brier": 0.4237881642666666,
+          "direct_log": 1.118111837782916,
+          "informed_direction": 0.7492,
+          "informed_brier": 0.18641007999999998,
+          "informed_log": 0.540774159325087
+        },
+        "cup": {
+          "selected": 3,
+          "resolved": 3,
+          "direction_hits": 1,
+          "upward": 1,
+          "upward_yes": 0,
+          "downward": 2,
+          "downward_no": 1,
+          "low_prior_up": 1,
+          "low_prior_yes": 0,
+          "up_prior": 0.43,
+          "up_informed": 0.75,
+          "hit_rate": 0.3333333333333333,
+          "direct_direction": 0.5271666666666667,
+          "direct_brier": 0.15953399000000001,
+          "direct_log": 0.5063455718770535,
+          "informed_direction": 0.7691666666666667,
+          "informed_brier": 0.3873520833333333,
+          "informed_log": 0.9954669820417021
+        },
+        "fomc": {
+          "selected": 3,
+          "resolved": 3,
+          "direction_hits": 3,
+          "upward": 1,
+          "upward_yes": 1,
+          "downward": 2,
+          "downward_no": 2,
+          "low_prior_up": 1,
+          "low_prior_yes": 1,
+          "up_prior": 0.305,
+          "up_informed": 0.9697,
+          "hit_rate": 1.0,
+          "direct_direction": 0.48666666666666664,
+          "direct_brier": 0.2900166666666667,
+          "direct_log": 0.7771921021148815,
+          "informed_direction": 0.8955666666666666,
+          "informed_brier": 0.021942363333333333,
+          "informed_log": 0.11763927833522161
+        },
+        "iran": {
+          "selected": 3,
+          "resolved": 3,
+          "direction_hits": 3,
+          "upward": 0,
+          "upward_yes": 0,
+          "downward": 3,
+          "downward_no": 3,
+          "low_prior_up": 0,
+          "low_prior_yes": 0,
+          "up_prior": null,
+          "up_informed": null,
+          "hit_rate": 1.0,
+          "direct_direction": 0.32453333333333334,
+          "direct_brier": 0.4811588533333333,
+          "direct_log": 1.3157880021357216,
+          "informed_direction": 0.6308333333333334,
+          "informed_brier": 0.16385625,
+          "informed_log": 0.5009585735469456
+        },
+        "midterms": {
+          "selected": 3,
+          "resolved": 3,
+          "direction_hits": 1,
+          "upward": 1,
+          "upward_yes": 1,
+          "downward": 2,
+          "downward_no": 0,
+          "low_prior_up": 1,
+          "low_prior_yes": 1,
+          "up_prior": 0.23,
+          "up_informed": 0.26,
+          "hit_rate": 0.3333333333333333,
+          "direct_direction": 0.2614666666666667,
+          "direct_brier": 0.25460112,
+          "direct_log": 0.7118475566457791,
+          "informed_direction": 0.4096,
+          "informed_brier": 0.35510314666666665,
+          "informed_log": 0.9224710064425771
+        },
+        "oscars": {
+          "selected": 3,
+          "resolved": 3,
+          "direction_hits": 3,
+          "upward": 3,
+          "upward_yes": 3,
+          "downward": 0,
+          "downward_no": 0,
+          "low_prior_up": 3,
+          "low_prior_yes": 3,
+          "up_prior": 0.0956,
+          "up_informed": 0.517,
+          "hit_rate": 1.0,
+          "direct_direction": 0.0956,
+          "direct_brier": 0.81821104,
+          "direct_log": 2.3617661700596755,
+          "informed_direction": 0.517,
+          "informed_brier": 0.23619366666666664,
+          "informed_log": 0.6654552998479512
+        },
+        "sanriku": {
+          "selected": 3,
+          "resolved": 3,
+          "direction_hits": 2,
+          "upward": 2,
+          "upward_yes": 1,
+          "downward": 1,
+          "downward_no": 1,
+          "low_prior_up": 0,
+          "low_prior_yes": 0,
+          "up_prior": 0.6375,
+          "up_informed": 0.9227000000000001,
+          "hit_rate": 0.6666666666666666,
+          "direct_direction": 0.525,
+          "direct_brier": 0.26597499999999996,
+          "direct_log": 0.7228450282912634,
+          "informed_direction": 0.7656333333333334,
+          "informed_brier": 0.38928296999999995,
+          "informed_log": 1.1683384833345656
+        },
+        "superbowl": {
+          "selected": 3,
+          "resolved": 3,
+          "direction_hits": 1,
+          "upward": 2,
+          "upward_yes": 1,
+          "downward": 1,
+          "downward_no": 0,
+          "low_prior_up": 2,
+          "low_prior_yes": 1,
+          "up_prior": 0.30325,
+          "up_informed": 0.425,
+          "hit_rate": 0.3333333333333333,
+          "direct_direction": 0.35883333333333334,
+          "direct_brier": 0.37425917666666664,
+          "direct_log": 1.0164385244221756,
+          "informed_direction": 0.4666666666666667,
+          "informed_brier": 0.4083333333333333,
+          "informed_log": 1.033697596403939
+        }
+      }
+    }
+  },
+  "structure_after_notes": {
+    "events": [
+      "oscars",
+      "sanriku",
+      "superbowl"
+    ],
+    "metrics": {
+      "direct": [
+        0.3103923611111111,
+        0.8997790096687047
+      ],
+      "informed": [
+        0.3107984861111111,
+        0.9165290295636981
+      ]
+    },
+    "cases": {
+      "oscars": {
+        "direct": [
+          0.32862708333333335,
+          1.035510787770245
+        ],
+        "informed": [
+          0.3446675208333333,
+          1.049194342899667
+        ]
+      },
+      "sanriku": {
+        "direct": [
+          0.18689166666666668,
+          0.5582550223549586
+        ],
+        "informed": [
+          0.20283754166666665,
+          0.6425254357027261
+        ]
+      },
+      "superbowl": {
+        "direct": [
+          0.41565833333333335,
+          1.1055712188809106
+        ],
+        "informed": [
+          0.3848903958333334,
+          1.057867310088701
+        ]
+      }
+    },
+    "top_three": {
+      "total": {
+        "selected": 9,
+        "resolved": 9,
+        "direction_hits": 6,
+        "upward": 2,
+        "upward_yes": 1,
+        "downward": 7,
+        "downward_no": 5,
+        "low_prior_up": 1,
+        "low_prior_yes": 1,
+        "up_prior": 0.46499999999999997,
+        "up_informed": 0.58725,
+        "hit_rate": 0.6666666666666666,
+        "direct_direction": 0.5266666666666666,
+        "direct_brier": 0.3811333333333334,
+        "direct_log": 0.997337084457364,
+        "informed_direction": 0.6434666666666666,
+        "informed_brier": 0.37537049333333333,
+        "informed_log": 1.061141715001049
+      },
+      "macro": {
+        "hit_rate": 0.6666666666666666,
+        "direct_direction": 0.5266666666666667,
+        "informed_direction": 0.6434666666666666,
+        "direct_brier": 0.3811333333333333,
+        "informed_brier": 0.37537049333333333,
+        "direct_log": 0.9973370844573641,
+        "informed_log": 1.061141715001049
+      },
+      "cases": {
+        "oscars": {
+          "selected": 3,
+          "resolved": 3,
+          "direction_hits": 1,
+          "upward": 0,
+          "upward_yes": 0,
+          "downward": 3,
+          "downward_no": 1,
+          "low_prior_up": 0,
+          "low_prior_yes": 0,
+          "up_prior": null,
+          "up_informed": null,
+          "hit_rate": 0.3333333333333333,
+          "direct_direction": 0.5833333333333334,
+          "direct_brier": 0.3641666666666667,
+          "direct_log": 0.966807364583222,
+          "informed_direction": 0.6936666666666667,
+          "informed_brier": 0.41207849999999996,
+          "informed_log": 1.1563121236127325
+        },
+        "sanriku": {
+          "selected": 3,
+          "resolved": 3,
+          "direction_hits": 2,
+          "upward": 1,
+          "upward_yes": 0,
+          "downward": 2,
+          "downward_no": 2,
+          "low_prior_up": 0,
+          "low_prior_yes": 0,
+          "up_prior": 0.75,
+          "up_informed": 0.9275,
+          "hit_rate": 0.6666666666666666,
+          "direct_direction": 0.7166666666666667,
+          "direct_brier": 0.25416666666666665,
+          "direct_log": 0.706754512066697,
+          "informed_direction": 0.8710666666666667,
+          "informed_brier": 0.3041966466666666,
+          "informed_log": 0.9893912312417187
+        },
+        "superbowl": {
+          "selected": 3,
+          "resolved": 3,
+          "direction_hits": 3,
+          "upward": 1,
+          "upward_yes": 1,
+          "downward": 2,
+          "downward_no": 2,
+          "low_prior_up": 1,
+          "low_prior_yes": 1,
+          "up_prior": 0.18,
+          "up_informed": 0.247,
+          "hit_rate": 1.0,
+          "direct_direction": 0.28,
+          "direct_brier": 0.5250666666666667,
+          "direct_log": 1.3184493767221732,
+          "informed_direction": 0.36566666666666664,
+          "informed_brier": 0.40983633333333336,
+          "informed_log": 1.0377217901486955
+        }
+      }
+    }
+  },
+  "notes_only": {
+    "events": [
+      "oscars",
+      "sanriku",
+      "superbowl"
+    ],
+    "metrics": {
+      "direct": [
+        0.36940955555555555,
+        1.0750004571991103
+      ],
+      "informed": [
+        0.3103923611111111,
+        0.8997790096687047
+      ]
+    },
+    "cases": {
+      "oscars": {
+        "direct": [
+          0.514612,
+          1.6021756572646004
+        ],
+        "informed": [
+          0.32862708333333335,
+          1.035510787770245
+        ]
+      },
+      "sanriku": {
+        "direct": [
+          0.2000916666666667,
+          0.5871795865504051
+        ],
+        "informed": [
+          0.18689166666666668,
+          0.5582550223549586
+        ]
+      },
+      "superbowl": {
+        "direct": [
+          0.393525,
+          1.035646127782325
+        ],
+        "informed": [
+          0.41565833333333335,
+          1.1055712188809106
+        ]
+      }
+    },
+    "top_three": {
+      "total": {
+        "selected": 9,
+        "resolved": 9,
+        "direction_hits": 5,
+        "upward": 6,
+        "upward_yes": 3,
+        "downward": 3,
+        "downward_no": 2,
+        "low_prior_up": 3,
+        "low_prior_yes": 3,
+        "up_prior": 0.4083333333333333,
+        "up_informed": 0.6816666666666666,
+        "hit_rate": 0.5555555555555556,
+        "direct_direction": 0.4222222222222222,
+        "direct_brier": 0.5374444444444445,
+        "direct_log": 1.4653963535507735,
+        "informed_direction": 0.6433333333333333,
+        "informed_brier": 0.35414444444444443,
+        "informed_log": 0.9827976269880602
+      },
+      "macro": {
+        "hit_rate": 0.5555555555555556,
+        "direct_direction": 0.4222222222222223,
+        "informed_direction": 0.6433333333333333,
+        "direct_brier": 0.5374444444444444,
+        "informed_brier": 0.3541444444444445,
+        "direct_log": 1.4653963535507735,
+        "informed_log": 0.9827976269880602
+      },
+      "cases": {
+        "oscars": {
+          "selected": 3,
+          "resolved": 3,
+          "direction_hits": 3,
+          "upward": 3,
+          "upward_yes": 3,
+          "downward": 0,
+          "downward_no": 0,
+          "low_prior_up": 3,
+          "low_prior_yes": 3,
+          "up_prior": 0.11333333333333334,
+          "up_informed": 0.5666666666666667,
+          "hit_rate": 1.0,
+          "direct_direction": 0.11333333333333334,
+          "direct_brier": 0.7867999999999999,
+          "direct_log": 2.2040350122937262,
+          "informed_direction": 0.5666666666666667,
+          "informed_brier": 0.18833333333333332,
+          "informed_log": 0.5688332084257438
+        },
+        "sanriku": {
+          "selected": 3,
+          "resolved": 3,
+          "direction_hits": 2,
+          "upward": 1,
+          "upward_yes": 0,
+          "downward": 2,
+          "downward_no": 2,
+          "low_prior_up": 0,
+          "low_prior_yes": 0,
+          "up_prior": 0.68,
+          "up_informed": 0.75,
+          "hit_rate": 0.6666666666666666,
+          "direct_direction": 0.5166666666666667,
+          "direct_brier": 0.3897666666666667,
+          "direct_log": 1.001254815083752,
+          "informed_direction": 0.6333333333333333,
+          "informed_brier": 0.31833333333333336,
+          "informed_log": 0.8471590004254649
+        },
+        "superbowl": {
+          "selected": 3,
+          "resolved": 3,
+          "direction_hits": 0,
+          "upward": 2,
+          "upward_yes": 0,
+          "downward": 1,
+          "downward_no": 0,
+          "low_prior_up": 0,
+          "low_prior_yes": 0,
+          "up_prior": 0.7150000000000001,
+          "up_informed": 0.8200000000000001,
+          "hit_rate": 0.0,
+          "direct_direction": 0.6366666666666667,
+          "direct_brier": 0.4357666666666667,
+          "direct_log": 1.1908992332748423,
+          "informed_direction": 0.73,
+          "informed_brier": 0.5557666666666667,
+          "informed_log": 1.5324006721129717
+        }
+      }
+    }
+  }
+}
