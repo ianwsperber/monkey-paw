@@ -1,0 +1,4 @@
+interface:
+  display_name: "Monkey Paw"
+  short_description: "Forecast cascading consequences and pivotal decisions"
+  default_prompt: "Use $monkey-paw to research what could happen after my event over the specified horizon."

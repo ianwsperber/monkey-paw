@@ -1,0 +1,114 @@
+[
+  {
+    "date": "2026-12-28",
+    "fact": "Trump described a limited objective and explicitly conditioned further escalation on subsequent Cuban conduct.",
+    "url": "https://uk.marketscreener.com/news/trump-says-us-hit-military-targets-in-cuba-ce7959dbdf8aff26",
+    "caveat": "Reuters could not independently verify reports that no further strikes were planned. Neither escalation nor cessation is established.",
+    "provider": "codex"
+  },
+  {
+    "date": "2026-12-27",
+    "fact": "CARICOM offered to mediate between Washington and Havana. Trinidad and Tobago dissociated itself from the statement, while Guyana expressed reservations.",
+    "url": "https://apnews.com/article/276cb60ce690e4b05964f61d926bd9dd",
+    "caveat": "The offer establishes an available diplomatic channel. Acceptance, negotiations and agreements remain separate potential developments.",
+    "provider": "codex"
+  },
+  {
+    "date": "2026-12-27",
+    "fact": "Incoming Senate Foreign Relations and Armed Services committee chairs Chris Coons and Jack Reed jointly opposed military action against Cuba.",
+    "url": "https://www.coons.senate.gov/news/press-releases/senators-coons-reed-warn-against-military-action-in-cuba/",
+    "caveat": "Their opposition preceded the announcement. Binding congressional restrictions would require additional political action.",
+    "provider": "codex"
+  },
+  {
+    "date": "2026-12-17",
+    "fact": "Cuba's prime minister reported that all 176 economic reforms had implementing rules, yet municipalities had approved no new nonstate enterprises primarily devoted to agricultural production.",
+    "url": "https://efe.com/economia/2026-12-18/cuba-reto-implementacion-reformas-economicas/",
+    "caveat": "Substantial economic liberalization was already underway on paper. Implementation and measurable improvements remain uncertain.",
+    "provider": "codex"
+  },
+  {
+    "date": "2026-12-16",
+    "fact": "Cuba announced 709 pardons in its third round of 2026. Cubalex documented 14 releases involving prisoners of conscience or protest participants.",
+    "url": "https://www.afp.com/en/cuba-pardons-over-700-prisoners-including-political-detainees",
+    "caveat": "Vatican involvement and earlier pardons complicate attribution of future releases to US pressure. Most beneficiaries were not identified as political prisoners.",
+    "provider": "codex"
+  },
+  {
+    "date": "2026-12-15",
+    "fact": "The UN resident coordinator reported that 76% of essential medicines were unavailable and over 2.3 million Cubans experienced water interruptions exceeding two weeks. Vaccination services remained protected.",
+    "url": "https://transcripts.un.org/en/asset/k1g/k1g2yur0ry",
+    "caveat": "Severe deprivation and some institutional resilience predated the announcement. Subsequent deterioration requires comparison against this baseline.",
+    "provider": "codex"
+  },
+  {
+    "date": "2026-07-10",
+    "fact": "Five years after Cuba's largest nationwide demonstrations since 1959, rights groups estimated approximately 800 political prisoners remained incarcerated, nearly half connected to the July 2021 protests.",
+    "url": "https://www.hrw.org/news/2026/07/10/five-years-on-hundreds-of-cuban-protesters-still-behind-bars",
+    "caveat": "The historical episode demonstrates that mass protest can coexist with prolonged political continuity. December pardons also make the July count outdated.",
+    "provider": "codex"
+  },
+  {
+    "date": "1994-09-09",
+    "fact": "During a migration crisis involving approximately 33,000 Cubans intercepted at sea, Washington and Havana agreed to at least 20,000 annual legal admissions directly from Cuba.",
+    "url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-NSIAD-95-211/html/GAOREPORTS-NSIAD-95-211.htm",
+    "caveat": "The episode demonstrates bilateral cooperation during severe tension. Different migration policies and demographic conditions limit numerical extrapolation.",
+    "provider": "codex"
+  },
+  {
+    "date": "2026-12-27",
+    "fact": "CARICOM offered to act as interlocutor between the US and Cuba, but only with both governments' concurrence. Trinidad and Tobago disassociated itself from the statement and Guyana reserved its position.",
+    "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions",
+    "caveat": "The offer predates the strike announcement and I found no reported US response. It shows a channel is available, not that either side accepts it. The split limits any assumption of a united Caribbean position.",
+    "provider": "claude"
+  },
+  {
+    "date": "2026-10-28",
+    "fact": "The UN General Assembly's annual resolution against the US embargo passed 130-17 with 25 abstentions. The 2025 vote was 165-7 with 12 abstentions.",
+    "url": "https://press.un.org/en/2026/ga12801.doc.htm",
+    "caveat": "The linked UN release was checked for the 2026 count; the 2025 count comes from separate coverage. The vote is non-binding and concerns the embargo, not the use of force, so states that abstained could still criticise strikes.",
+    "provider": "claude"
+  },
+  {
+    "date": "2026-01-05",
+    "fact": "Historical comparison: the Security Council held an emergency meeting two days after the US operation in Venezuela. About a month later, Security Council Report found no proposals for a Council product or follow-up meeting.",
+    "url": "https://www.securitycouncilreport.org/monthly-forecast/2026-02/in-hindsight-the-security-councils-muted-response-to-the-venezuela-crisis.php",
+    "caveat": "This is one precedent. Venezuela's leader was removed, whereas the announced Cuba objective is limited. Council membership also changes in January 2027. The US veto is the most transferable constraint.",
+    "provider": "claude"
+  },
+  {
+    "date": "2026-12-16",
+    "fact": "ECLAC projected that Cuba's GDP would shrink 11.5% in 2026 and a further 5.2% in 2027. Its 2026 forecast had been +0.1% in December 2025, -6.5% in April and -10.3% in August.",
+    "url": "https://oncubanews.com/cuba/economia/cepal-empeora-su-pronostico-la-economia-cubana-caera-un-115-en-2026-peor-que-en-tiempos-de-pandemia/",
+    "caveat": "The figures come from press coverage because the ECLAC PDF could not be read. They predate the strikes, so a 2027 contraction was already the baseline and should not be attributed to the strikes by default. Cuba's government projects growth of about 2% in 2027.",
+    "provider": "claude"
+  },
+  {
+    "date": "2026-12-15",
+    "fact": "The UN said 4.2 million people in Cuba need aid and 1.7 million had been reached, with about 60% of a roughly $94 million appeal funded. It also reported 76% of essential medicines unavailable and water interruptions of over two weeks affecting more than 2.3 million people.",
+    "url": "https://news.un.org/en/story/2026/12/1169010",
+    "caveat": "These are pre-strike figures. Later deterioration may reflect fuel shortages, sanctions or funding gaps rather than military action. 'Reached' does not mean needs were fully met.",
+    "provider": "claude"
+  },
+  {
+    "date": "2026-10-31",
+    "fact": "Less obvious baseline: US goods exports to Cuba reached about $1.31 billion in January-October 2026, including $337.1 million in fuel and oil. US fuel sales to Cuba in all of 2025 were only about $312,000.",
+    "url": "https://www.lacaribenanews.com/us-exports-cuba-1-3-billion-ten-months-fuel-private-firms-brazil-2026/",
+    "caveat": "The date is the end of the data period; the article was published on 17 December. It is secondary reporting of US trade data, and the underlying release was not checked. The fuel trade relies on US authorisation for private Cuban buyers, so policy could cut or expand it quickly. It does not show adequate supply for the state grid or public services.",
+    "provider": "claude"
+  },
+  {
+    "date": "2026-12-23",
+    "fact": "Cuba's statistics office counted 537,828 international visitors in January-November 2026, down 67% year on year, with only 30,745 in November. Annual arrivals were about 4.6 million in 2018.",
+    "url": "https://www.infobae.com/america/agencias/2026/12/23/el-turismo-a-cuba-se-desploma-un-67-hasta-noviembre-por-la-crisis-y-la-presion-de-eeuu/",
+    "caveat": "The date is that of the EFE report, and the official figures are preliminary. Tourism had largely collapsed before the strikes, so further losses may look small in absolute terms. The low base could also exaggerate percentage rebounds.",
+    "provider": "claude"
+  },
+  {
+    "date": "2026-11-03",
+    "fact": "Brazil received 33,185 asylum applications from Cubans in January-September 2026, including 4,885 in September, the highest month of the nine. At the end of September, 99,306 Cuban cases were pending.",
+    "url": "https://en.cibercuba.com/noticias/2026-11-03-u1-e74-s27061-nid344701-cubanos-presentan-33000-solicitudes-refugio-brasil-nueve",
+    "caveat": "The date is that of the article, which cites Brazil's migration observatory; the original dataset was not checked. Applications are not unique arrivals or approvals. Tracking only US border or sea encounters could miss displacement, but past overland flows do not predict the scale or route of any post-strike movement.",
+    "provider": "claude"
+  }
+]

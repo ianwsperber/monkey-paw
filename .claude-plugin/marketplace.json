@@ -1,0 +1,10 @@
+{
+  "name": "monkey-paw-tools",
+  "owner": {"name": "Monkey Paw"},
+  "description": "Research the cascading consequences of a new event.",
+  "plugins": [{
+    "name": "monkey-paw",
+    "source": "./plugins/monkey-paw",
+    "description":"Forecast the cascading consequences of a new event."
+  }]
+}

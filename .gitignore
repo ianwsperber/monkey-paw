@@ -1,0 +1,17 @@
+# Research and release products stay local unless deliberately curated.
+/local/
+/studies/
+/outputs/
+/work/
+/backtests/
+/dist/
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+node_modules/
+.DS_Store

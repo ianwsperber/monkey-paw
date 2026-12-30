@@ -1,0 +1,9 @@
+{
+  "name": "monkey-paw",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Research a new event, map pivotal decisions and forecast consequential surprises over a chosen horizon.",
+  "author": {"name":"Monkey Paw"},
+  "homepage": "https://ianwsperber.com/monkey-paw",
+  "repository": "https://github.com/ianwsperber/monkey-paw"
+}

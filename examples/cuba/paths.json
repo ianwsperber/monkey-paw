@@ -1,0 +1,360 @@
+{
+  "states": {
+    "leadership": "A new US incursion explicitly aimed at removing or incapacitating Cuban national leadership has begun, regardless of success.",
+    "renewed": "New US military action against Cuba after the initial episode, without such a leadership-removal incursion.",
+    "talks": "Neither of the above and both governments publicly confirm direct or mediated substantive talks about ending hostilities.",
+    "quiet": "None of the above. No new action or confirmed talks by this date does not imply a lasting peace."
+  },
+  "models": [
+    {
+      "week": [
+        2,
+        18,
+        6,
+        74
+      ],
+      "month": [
+        5,
+        30,
+        15,
+        50
+      ],
+      "year_any": 54,
+      "year_leadership": 14,
+      "tests": {
+        "n38": [
+          58,
+          8,
+          3,
+          2
+        ],
+        "n47": [
+          45,
+          75,
+          84,
+          87
+        ],
+        "n23": [
+          12,
+          4,
+          3,
+          2
+        ],
+        "n43": [
+          35,
+          12,
+          3,
+          5
+        ],
+        "n48": [
+          30,
+          9,
+          2,
+          4
+        ],
+        "n65": [
+          28,
+          9,
+          2,
+          4
+        ],
+        "n56": [
+          67,
+          49,
+          29,
+          33
+        ],
+        "n42": [
+          38,
+          24,
+          11,
+          15
+        ],
+        "n68": [
+          17,
+          6,
+          8,
+          4
+        ],
+        "n63": [
+          33,
+          23,
+          49,
+          9
+        ]
+      },
+      "why": "The stated limited objective, congressional opposition and available mediation favor initial restraint, while conditional escalation language and the Venezuela precedent leave substantial uncertainty. Annual new-action probabilities conditional on the four month states are 100, 100, 20 and 32 percent. Corresponding leadership-incursion probabilities are 100, 18, 4 and 6 percent. Leadership-directed escalation raises the likelihood of presidential departure, civilian harm, displacement and political discontinuity, although succession within the existing party remains plausible. Competitive elections and broad sanctions relief face additional institutional and legal barriers. Confirmed talks increase agreement prospects, while quiet permits unresolved confrontation. Severe pre-existing economic and water problems make further deprivation plausible across every state. Migration has historical precedent but alternative destinations complicate extrapolation. Strict publication requirements reduce probabilities for civilian deaths and displacement. Estimates include qualifying developments before day 30 and reflect associations with each state. The largest uncertainties concern subsequent political decisions, institutional continuity and reliable public reporting."
+    },
+    {
+      "week": [
+        3,
+        22,
+        13,
+        62
+      ],
+      "month": [
+        7,
+        31,
+        21,
+        41
+      ],
+      "year_any": 55,
+      "year_leadership": 15,
+      "tests": {
+        "n38": [
+          45,
+          4,
+          3,
+          1.5
+        ],
+        "n47": [
+          62,
+          84,
+          88,
+          92
+        ],
+        "n23": [
+          2.5,
+          0.7,
+          0.9,
+          0.4
+        ],
+        "n43": [
+          9,
+          3,
+          0.7,
+          0.7
+        ],
+        "n48": [
+          25,
+          6,
+          3,
+          2
+        ],
+        "n65": [
+          6,
+          2,
+          0.5,
+          0.4
+        ],
+        "n56": [
+          24,
+          18,
+          11,
+          11
+        ],
+        "n42": [
+          7,
+          3,
+          1.3,
+          1.2
+        ],
+        "n68": [
+          12,
+          3.5,
+          6,
+          2
+        ],
+        "n63": [
+          15,
+          9,
+          16,
+          4
+        ]
+      },
+      "why": "The stated limited objective and unverified reports of no further planned strikes favor no new action in the first week. Explicit conditionality on Cuban conduct, and precedents in which limited US action was later followed by more, keep renewed action substantial by day 30 and slightly above even over the year. Talks need public confirmation from both governments. The CARICOM channel exists but is divided and unaccepted, and Havana or Washington may deny or obscure contacts, so quiet remains the largest state. A leadership-removal incursion is a minority path. It dominates the differences for presidential exit, US personnel presence, party continuity and civilian harm. Even then, the party could survive the loss of a leader, as Venezuela's governing structure did in 2026, and the targeted leader might not be the sitting president. Party continuity is high elsewhere because of cohesive institutions, weak organized opposition and past survival of mass protest and economic collapse. A multiparty legislative election within a year would require rapid legal change, so it is very unlikely in every state. Water deprivation starts from a severe baseline of over 2.3 million people with long interruptions, so the 4 million threshold is plausible without escalation, but it depends on a qualifying published figure. Mass-casualty, displacement and maritime migration thresholds are high relative to a limited episode, and UN counting, civilian classification and interdiction policy further reduce resolution. Broad sanctions relief is constrained by US statute and by a preference for sector-specific licenses. It is likelier after political change or negotiations. A mutually accepted published agreement is most likely with confirmed talks or after major coercion, but informal or unilateral de-escalation is more common. The main uncertainties are Cuban retaliation, US domestic and congressional pressure, leadership cohesion, grid and fuel conditions, ambiguity over what counts as new action versus the initial episode, and reporting gaps. Conditional figures are associations and do not estimate the causal effect of any policy choice."
+    }
+  ],
+  "comparisons": {
+    "n38": {
+      "test": [
+        "by",
+        1,
+        30,
+        "The person who held the office of President of the Republic of Cuba at the end of 28 December 2026 has ceased to exercise that office for any reason (death, capture, resignation, removal, flight or formal replacement), as confirmed by Cuban state media or the Cuban government, or reported as fact by at least two of Reuters, AP and AFP. A temporary, disputed or unconfirmed absence does not count."
+      ],
+      "current": 6.1925,
+      "providers": [
+        6.75,
+        5.635
+      ],
+      "conditional": [
+        50.416666666666664,
+        5.967213114754099,
+        3.0,
+        1.7747252747252746
+      ]
+    },
+    "n47": {
+      "test": [
+        "at",
+        365,
+        365,
+        "The Communist Party of Cuba remains the ruling party in Havana: the person exercising the powers of Cuba's head of government from the capital is a party member or was one on 28 December 2026, and no legal act in force has ended the party's constitutional status as the superior leading political force or legalized competing political parties. Resolution uses official Cuban legal texts and reporting by Reuters, AP or AFP."
+      ],
+      "current": 83.715,
+      "providers": [
+        80.85,
+        86.58
+      ],
+      "conditional": [
+        54.916666666666664,
+        79.57377049180327,
+        86.33333333333333,
+        89.25274725274726
+      ]
+    },
+    "n23": {
+      "test": [
+        "by",
+        1,
+        365,
+        "Does Cuba hold a nationwide election for its national legislature in which at least 25 candidates publicly affiliated with political parties other than the Communist Party of Cuba appear on official ballots, as documented by electoral authorities or international election observers?"
+      ],
+      "current": 1.9975,
+      "providers": [
+        3.25,
+        0.7450000000000001
+      ],
+      "conditional": [
+        6.458333333333333,
+        2.322950819672131,
+        1.7750000000000001,
+        1.2791208791208792
+      ]
+    },
+    "n43": {
+      "test": [
+        "by",
+        1,
+        365,
+        "A UN body, or the Cuban authorities as reported by Reuters, AP or AFP, has published a cumulative count or estimate of at least 1,000 civilians killed in Cuba by conflict-related violence on or after 29 December 2026. Counts that do not distinguish civilians from combatants do not qualify, and for a range the lower bound must be at least 1,000."
+      ],
+      "current": 5.147,
+      "providers": [
+        8.3,
+        1.9939999999999998
+      ],
+      "conditional": [
+        19.833333333333332,
+        7.426229508196721,
+        1.6583333333333334,
+        3.0626373626373624
+      ]
+    },
+    "n48": {
+      "test": [
+        "at",
+        365,
+        365,
+        "The US government publicly acknowledges, or at least two of Reuters, AP and AFP report, that US military personnel are deployed on Cuban territory outside the Guantanamo Bay naval base."
+      ],
+      "current": 5.779999999999999,
+      "providers": [
+        6.5,
+        5.06
+      ],
+      "conditional": [
+        27.083333333333332,
+        7.475409836065574,
+        2.5833333333333335,
+        3.098901098901099
+      ]
+    },
+    "n65": {
+      "test": [
+        "by",
+        1,
+        150,
+        "UNHCR, IOM, OCHA or another UN body has published an estimate that at least 500,000 people were internally displaced within Cuba at one time on or after 29 December 2026 because of conflict, violence or insecurity. People displaced solely by natural hazards are excluded, and for a range the lower bound must be at least 500,000."
+      ],
+      "current": 3.8545000000000003,
+      "providers": [
+        6.4,
+        1.3090000000000002
+      ],
+      "conditional": [
+        15.166666666666666,
+        5.442622950819672,
+        1.125,
+        2.378021978021978
+      ]
+    },
+    "n56": {
+      "test": [
+        "by",
+        1,
+        123,
+        "A UN agency or Cuba's national water authority reports that at least 4 million people in Cuba simultaneously lack regular access to piped water or safe drinking water."
+      ],
+      "current": 26.49,
+      "providers": [
+        38.9,
+        14.08
+      ],
+      "conditional": [
+        41.916666666666664,
+        33.24590163934426,
+        18.5,
+        23.087912087912088
+      ]
+    },
+    "n42": {
+      "test": [
+        "by",
+        1,
+        180,
+        "At least 25,000 Cuban nationals in total have arrived irregularly by sea in the United States or been interdicted at sea by US authorities, counting only events on or after 29 December 2026. Resolution uses published figures from the US Coast Guard, US Customs and Border Protection or the Department of Homeland Security, or a compilation of those figures by Reuters or AP."
+      ],
+      "current": 10.2175,
+      "providers": [
+        18.25,
+        2.185
+      ],
+      "conditional": [
+        19.916666666666668,
+        13.327868852459016,
+        5.341666666666667,
+        8.782417582417583
+      ]
+    },
+    "n68": {
+      "test": [
+        "by",
+        1,
+        365,
+        "The US Treasury or Commerce Department has put into effect a rule or general license, first issued on or after 29 December 2026, that authorizes US persons to conduct most categories of previously prohibited trade or financial transactions with Cuba, or the Cuban Assets Control Regulations have been suspended or revoked. Authorizations limited to humanitarian goods, telecommunications, remittances, travel, or a single sector or company do not count."
+      ],
+      "current": 4.9275,
+      "providers": [
+        5.85,
+        4.005
+      ],
+      "conditional": [
+        14.083333333333334,
+        4.729508196721311,
+        6.833333333333333,
+        3.098901098901099
+      ]
+    },
+    "n63": {
+      "test": [
+        "by",
+        1,
+        180,
+        "The US government and an authority exercising executive power in Havana have both publicly confirmed that they accepted the same ceasefire, political transition or withdrawal agreement, and its text or principal terms have been published. Acceptance by both must occur on or after 29 December 2026. Unilateral pauses and local or purely humanitarian truces do not count."
+      ],
+      "current": 14.62,
+      "providers": [
+        20.4,
+        8.84
+      ],
+      "conditional": [
+        22.5,
+        15.885245901639344,
+        29.75,
+        6.747252747252747
+      ]
+    }
+  }
+}

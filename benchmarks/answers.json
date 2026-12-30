@@ -1,0 +1,613 @@
+{
+  "hungary": {
+    "Q01": {
+      "outcome": 0,
+      "reason": "Magyar won the premiership and remained PM through June.",
+      "sources": [
+        "https://kormany.hu/en/hirek/magyar-peter-magyarorszag-miniszterelnoke",
+        "https://magyarkozlony.hu/dokumentumok/7fe66c216c493f3563fd211f5037b55005e42541/letoltes"
+      ],
+      "direct": 0.4875,
+      "single_pivot": 0.58,
+      "two_pivots": 0.594465
+    },
+    "Q02": {
+      "outcome": 1,
+      "reason": "Forsthoffer took office May 9.",
+      "sources": [
+        "https://kormany.hu/en/hirek/magyar-peter-magyarorszag-miniszterelnoke"
+      ],
+      "direct": 0.87,
+      "single_pivot": 0.8612,
+      "two_pivots": 0.88981
+    },
+    "Q03": {
+      "outcome": 1,
+      "reason": "The president appointed the cabinet May 12.",
+      "sources": [
+        "https://www.sandorpalota.hu/en/head-state-appointed-ministers-new-government"
+      ],
+      "direct": 0.8325,
+      "single_pivot": 0.782,
+      "two_pivots": 0.82767
+    },
+    "Q04": {
+      "outcome": 1,
+      "reason": "Magyar elected May 9.",
+      "sources": [
+        "https://kormany.hu/en/hirek/magyar-peter-magyarorszag-miniszterelnoke"
+      ],
+      "direct": 0.4275,
+      "single_pivot": 0.2339,
+      "two_pivots": 0.21461
+    },
+    "Q05": {
+      "outcome": 1,
+      "reason": "First sitting May 9.",
+      "sources": [
+        "https://kormany.hu/en/hirek/magyar-peter-magyarorszag-miniszterelnoke"
+      ],
+      "direct": 0.9125,
+      "single_pivot": 0.9516,
+      "two_pivots": 0.9662
+    },
+    "Q06": {
+      "outcome": 0,
+      "reason": "52 seats.",
+      "sources": [
+        "https://valtor.valasztas.hu/valtort/jsp/ma1.jsp?EA=47"
+      ],
+      "direct": 0.065,
+      "single_pivot": 0.17442,
+      "two_pivots": 0.21738
+    },
+    "Q07": {
+      "outcome": 0,
+      "reason": "Only other party won six.",
+      "sources": [
+        "https://valtor.valasztas.hu/valtort/jsp/ma1.jsp?EA=47"
+      ],
+      "direct": 0.425,
+      "single_pivot": 0.329,
+      "two_pivots": 0.43806
+    },
+    "Q08": {
+      "outcome": 0,
+      "reason": "Tisza cabinet, no KDNP minister in the appointment slate.",
+      "sources": [
+        "https://mti.hu/hirek/2026/05/12/megalakult-tisza-kormany",
+        "https://www.sandorpalota.hu/en/head-state-appointed-ministers-new-government"
+      ],
+      "direct": 0.455,
+      "single_pivot": 0.5188,
+      "two_pivots": 0.51329
+    },
+    "Q09": {
+      "outcome": null,
+      "reason": "Did not verify a complete European Parliament resolution record.",
+      "sources": [
+        "https://www.europarl.europa.eu/plenary/en/texts-adopted.html"
+      ],
+      "direct": 0.265,
+      "single_pivot": 0.1954,
+      "two_pivots": 0.18988
+    },
+    "Q10": {
+      "outcome": null,
+      "reason": "No complete register of executive announcements.",
+      "sources": [],
+      "direct": 0.01625,
+      "single_pivot": 0.0079,
+      "two_pivots": 0.017635
+    },
+    "Q11": {
+      "outcome": 1,
+      "reason": "Sixteenth amendment dated June 15, gazetted June 19.",
+      "sources": [
+        "https://magyarkozlony.hu/dokumentumok/7fe66c216c493f3563fd211f5037b55005e42541/letoltes"
+      ],
+      "direct": 0.0425,
+      "single_pivot": 0.0506,
+      "two_pivots": 0.08628
+    },
+    "Q12": {
+      "outcome": 0,
+      "reason": "Checked current and former member election dates. The first 2026 appointment was in July.",
+      "sources": [
+        "https://alkotmanybirosag.hu/a-jelenlegi-tagok/",
+        "https://alkotmanybirosag.hu/a-korabbi-tagok/"
+      ],
+      "direct": 0.085,
+      "single_pivot": 0.1206,
+      "two_pivots": 0.11001
+    },
+    "Q13": {
+      "outcome": null,
+      "reason": "No complete MTI record of announcements.",
+      "sources": [],
+      "direct": 0.08,
+      "single_pivot": 0.0632,
+      "two_pivots": 0.10452
+    },
+    "Q14": {
+      "outcome": 1,
+      "reason": "András Kármán appointed May 12.",
+      "sources": [
+        "https://www.sandorpalota.hu/en/head-state-appointed-ministers-new-government"
+      ],
+      "direct": 0.6375,
+      "single_pivot": 0.6646,
+      "two_pivots": 0.69794
+    },
+    "Q15": {
+      "outcome": null,
+      "reason": "The Council procedure history does not settle all Commission announcements.",
+      "sources": [
+        "https://www.consilium.europa.eu/en/policies/article-7-procedures/"
+      ],
+      "direct": 0.045,
+      "single_pivot": 0.0374,
+      "two_pivots": 0.04147
+    },
+    "Q16": {
+      "outcome": null,
+      "reason": "Could not establish a complete roll of confidence motions.",
+      "sources": [],
+      "direct": 0.0475,
+      "single_pivot": 0.0562,
+      "two_pivots": 0.09807
+    },
+    "Q17": {
+      "outcome": null,
+      "reason": "Cabinet review of the budget does not establish a legislative filing.",
+      "sources": [],
+      "direct": 0.2325,
+      "single_pivot": 0.0916,
+      "two_pivots": 0.22495
+    },
+    "Q18": {
+      "outcome": 0,
+      "reason": "Forsthoffer held the speakership from May 9.",
+      "sources": [
+        "https://kormany.hu/en/hirek/magyar-peter-magyarorszag-miniszterelnoke",
+        "https://data.ipu.org/parliament/HU/HU-LC01/",
+        "https://magyarkozlony.hu/dokumentumok/7fe66c216c493f3563fd211f5037b55005e42541/letoltes"
+      ],
+      "direct": 0.4125,
+      "single_pivot": 0.484,
+      "two_pivots": 0.5049
+    },
+    "Q19": {
+      "outcome": 0,
+      "reason": "The Commission dates the first and final RRF payment request to September 30. Negotiating the plan does not count.",
+      "sources": [
+        "https://ec.europa.eu/commission/presscorner/detail/hu/ip_26_2546",
+        "https://reforms-investments.ec.europa.eu/document/download/dcde3acd-7135-4581-b5ab-bc063c372a91_en?filename=C_2026_9412_1_EN_ACT_part1_v3.pdf"
+      ],
+      "direct": 0.4875,
+      "single_pivot": 0.2514,
+      "two_pivots": 0.35596
+    },
+    "Q20": {
+      "outcome": null,
+      "reason": "No comprehensive register of coalition agreements.",
+      "sources": [],
+      "direct": 0.2125,
+      "single_pivot": 0.134,
+      "two_pivots": 0.25181
+    }
+  },
+  "ecb": {
+    "Q01": {
+      "outcome": 0,
+      "reason": "Held.",
+      "sources": [
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260319~3057739775.en.html"
+      ],
+      "direct": 0.5375,
+      "single_pivot": 0.65,
+      "two_pivots": 0.852325
+    },
+    "Q02": {
+      "outcome": 1,
+      "reason": "Deposit rate 2.00%.",
+      "sources": [
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260319~3057739775.en.html"
+      ],
+      "direct": 0.9075,
+      "single_pivot": 0.6525,
+      "two_pivots": 0.80011
+    },
+    "Q03": {
+      "outcome": 0,
+      "reason": "No cut.",
+      "sources": [
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260319~3057739775.en.html"
+      ],
+      "direct": 0.49,
+      "single_pivot": 0.585,
+      "two_pivots": 0.7329475
+    },
+    "Q04": {
+      "outcome": 1,
+      "reason": "Growth revised down to 0.9%.",
+      "sources": [
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260319~3057739775.en.html"
+      ],
+      "direct": 0.475,
+      "single_pivot": 0.5625,
+      "two_pivots": 0.593955
+    },
+    "Q05": {
+      "outcome": 1,
+      "reason": "2.6%.",
+      "sources": [
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260319~3057739775.en.html"
+      ],
+      "direct": 0.5925,
+      "single_pivot": 0.642,
+      "two_pivots": 0.715565
+    },
+    "Q06": {
+      "outcome": 0,
+      "reason": "Exactly 2.0%.",
+      "sources": [
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260319~3057739775.en.html"
+      ],
+      "direct": 0.5625,
+      "single_pivot": 0.5045,
+      "two_pivots": 0.58436
+    },
+    "Q07": {
+      "outcome": 1,
+      "reason": "The opening statement used the phrase.",
+      "sources": [
+        "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is260319~93b1cbad97.en.html"
+      ],
+      "direct": 0.925,
+      "single_pivot": 0.9325,
+      "two_pivots": 0.947975
+    },
+    "Q08": {
+      "outcome": 0,
+      "reason": "Held.",
+      "sources": [
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260430~81b7179e6f.en.html"
+      ],
+      "direct": 0.44,
+      "single_pivot": 0.4395,
+      "two_pivots": 0.6197825
+    },
+    "Q09": {
+      "outcome": 1,
+      "reason": "2.00%.",
+      "sources": [
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260430~81b7179e6f.en.html"
+      ],
+      "direct": 0.715,
+      "single_pivot": 0.2125,
+      "two_pivots": 0.558325
+    },
+    "Q10": {
+      "outcome": 1,
+      "reason": "Held.",
+      "sources": [
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260430~81b7179e6f.en.html"
+      ],
+      "direct": 0.4975,
+      "single_pivot": 0.5105,
+      "two_pivots": 0.3742875
+    },
+    "Q11": {
+      "outcome": 1,
+      "reason": "2.15 minus 2.00.",
+      "sources": [
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260430~81b7179e6f.en.html"
+      ],
+      "direct": 0.9425,
+      "single_pivot": 0.96,
+      "two_pivots": 0.92969
+    },
+    "Q12": {
+      "outcome": 0,
+      "reason": "No change to runoff.",
+      "sources": [
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260319~3057739775.en.html",
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260430~81b7179e6f.en.html"
+      ],
+      "direct": 0.055,
+      "single_pivot": 0.07,
+      "two_pivots": 0.048795
+    },
+    "Q13": {
+      "outcome": 0,
+      "reason": "Down from 0.9 to 0.8%.",
+      "sources": [
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260319~3057739775.en.html",
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260611~4d41bd5e83.en.html"
+      ],
+      "direct": 0.375,
+      "single_pivot": 0.3175,
+      "two_pivots": 0.369525
+    },
+    "Q14": {
+      "outcome": 0,
+      "reason": "Increased by 25 basis points.",
+      "sources": [
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260611~4d41bd5e83.en.html"
+      ],
+      "direct": 0.465,
+      "single_pivot": 0.5175,
+      "two_pivots": 0.454965
+    },
+    "Q15": {
+      "outcome": 0,
+      "reason": "2.25%.",
+      "sources": [
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260611~4d41bd5e83.en.html"
+      ],
+      "direct": 0.375,
+      "single_pivot": 0.105,
+      "two_pivots": 0.216295
+    },
+    "Q16": {
+      "outcome": 1,
+      "reason": "2.3%.",
+      "sources": [
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260611~4d41bd5e83.en.html"
+      ],
+      "direct": 0.4575,
+      "single_pivot": 0.485,
+      "two_pivots": 0.49279
+    },
+    "Q17": {
+      "outcome": 1,
+      "reason": "Held.",
+      "sources": [
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260723~29f24d99bc.en.html"
+      ],
+      "direct": 0.5575,
+      "single_pivot": 0.659,
+      "two_pivots": 0.547975
+    },
+    "Q18": {
+      "outcome": 0,
+      "reason": "No cuts in these four meetings. Still open after April.",
+      "sources": [
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260319~3057739775.en.html",
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260430~81b7179e6f.en.html",
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260611~4d41bd5e83.en.html",
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260723~29f24d99bc.en.html"
+      ],
+      "direct": 0.4875,
+      "single_pivot": 0.495,
+      "two_pivots": 0.73139
+    },
+    "Q19": {
+      "outcome": null,
+      "reason": "Statement published that day. Reporting by 08:19 EDT does not establish the exact Frankfurt release minute. CET versus summer time ambiguous.",
+      "sources": [
+        "https://www.marketscreener.com/news/ecb-keeps-rates-unchanged-but-september-hike-stays-in-play-ce7f51ded98cf123",
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260723~29f24d99bc.en.html"
+      ],
+      "direct": 0.955,
+      "single_pivot": 0.97,
+      "two_pivots": 0.967
+    },
+    "Q20": {
+      "outcome": 0,
+      "reason": "Issue 4 does not use either descriptor for euro area core inflation. A conditional warning on headline inflation and the name of a component index do not qualify.",
+      "sources": [
+        "https://www.ecb.europa.eu/press/economic-bulletin/html/eb202604.en.html"
+      ],
+      "direct": 0.53,
+      "single_pivot": 0.5655,
+      "two_pivots": 0.63269
+    }
+  },
+  "hockey": {
+    "Q01": {
+      "outcome": 1,
+      "reason": "Canada beat Finland in a semifinal.",
+      "sources": [
+        "https://www.iihf.com/tournaments/2026/2026-winter-olympics-men/standings"
+      ],
+      "direct": 0.7925,
+      "single_pivot": 0.694,
+      "two_pivots": 0.60457
+    },
+    "Q02": {
+      "outcome": 1,
+      "reason": "USA won the final in overtime.",
+      "sources": [
+        "https://www.iihf.com/tournaments/2026/2026-winter-olympics-men/standings"
+      ],
+      "direct": 0.28,
+      "single_pivot": 0.27,
+      "two_pivots": 0.29912
+    },
+    "Q03": {
+      "outcome": 0,
+      "reason": "Finland lost to Canada.",
+      "sources": [
+        "https://www.iihf.com/tournaments/2026/2026-winter-olympics-men/standings"
+      ],
+      "direct": 0.22,
+      "single_pivot": 0.254,
+      "two_pivots": 0.26326
+    },
+    "Q04": {
+      "outcome": 1,
+      "reason": "USA won gold.",
+      "sources": [
+        "https://www.iihf.com/tournaments/2026/2026-winter-olympics-men/standings"
+      ],
+      "direct": 0.4175,
+      "single_pivot": 0.518,
+      "two_pivots": 0.406
+    },
+    "Q05": {
+      "outcome": 0,
+      "reason": "Sweden lost in the quarters.",
+      "sources": [
+        "https://www.iihf.com/tournaments/2026/2026-winter-olympics-men/standings"
+      ],
+      "direct": 0.2475,
+      "single_pivot": 0.226,
+      "two_pivots": 0.2158
+    },
+    "Q06": {
+      "outcome": 0,
+      "reason": "Three goals in total.",
+      "sources": [
+        "https://www.iihf.com/tournaments/2026/2026-winter-olympics-men/standings"
+      ],
+      "direct": 0.3775,
+      "single_pivot": 0.38,
+      "two_pivots": 0.40758
+    },
+    "Q07": {
+      "outcome": 0,
+      "reason": "No Russian entrant.",
+      "sources": [
+        "https://www.iihf.com/tournaments/2026/2026-winter-olympics-men/standings"
+      ],
+      "direct": 0.04,
+      "single_pivot": 0.03,
+      "two_pivots": 0.03806
+    },
+    "Q08": {
+      "outcome": 0,
+      "reason": "Finland won 6–1.",
+      "sources": [
+        "https://www.iihf.com/tournaments/2026/2026-winter-olympics-men/standings"
+      ],
+      "direct": 0.085,
+      "single_pivot": 0.07,
+      "two_pivots": 0.08
+    },
+    "Q09": {
+      "outcome": 1,
+      "reason": "USA won 6–2.",
+      "sources": [
+        "https://www.iihf.com/tournaments/2026/2026-winter-olympics-men/standings"
+      ],
+      "direct": 0.12,
+      "single_pivot": 0.17,
+      "two_pivots": 0.128
+    },
+    "Q10": {
+      "outcome": 0,
+      "reason": "USA won.",
+      "sources": [
+        "https://www.iihf.com/tournaments/2026/2026-winter-olympics-men/standings"
+      ],
+      "direct": 0.1175,
+      "single_pivot": 0.13,
+      "two_pivots": 0.13242
+    },
+    "Q11": {
+      "outcome": 1,
+      "reason": "They met in the final.",
+      "sources": [
+        "https://www.iihf.com/tournaments/2026/2026-winter-olympics-men/standings"
+      ],
+      "direct": 0.27,
+      "single_pivot": 0.298,
+      "two_pivots": 0.23755
+    },
+    "Q12": {
+      "outcome": 0,
+      "reason": "Italy lost before the quarterfinals.",
+      "sources": [
+        "https://www.iihf.com/tournaments/2026/2026-winter-olympics-men/standings"
+      ],
+      "direct": 0.02375,
+      "single_pivot": 0.01,
+      "two_pivots": 0.02823
+    },
+    "Q13": {
+      "outcome": 0,
+      "reason": "Czechia lost in the quarters.",
+      "sources": [
+        "https://www.iihf.com/tournaments/2026/2026-winter-olympics-men/standings"
+      ],
+      "direct": 0.1775,
+      "single_pivot": 0.2424,
+      "two_pivots": 0.18392
+    },
+    "Q14": {
+      "outcome": 1,
+      "reason": "Neither semifinal went to overtime.",
+      "sources": [
+        "https://www.iihf.com/tournaments/2026/2026-winter-olympics-men/standings"
+      ],
+      "direct": 0.4575,
+      "single_pivot": 0.42,
+      "two_pivots": 0.4123
+    },
+    "Q15": {
+      "outcome": 0,
+      "reason": "Germany lost in the quarters.",
+      "sources": [
+        "https://www.iihf.com/tournaments/2026/2026-winter-olympics-men/standings"
+      ],
+      "direct": 0.1475,
+      "single_pivot": 0.14,
+      "two_pivots": 0.11646
+    },
+    "Q16": {
+      "outcome": 0,
+      "reason": "USA scored twice.",
+      "sources": [
+        "https://www.iihf.com/tournaments/2026/2026-winter-olympics-men/standings"
+      ],
+      "direct": 0.55,
+      "single_pivot": 0.57,
+      "two_pivots": 0.57358
+    },
+    "Q17": {
+      "outcome": 0,
+      "reason": "No three-goal scorer in the semifinals or bronze game. Neither team scored three in the final.",
+      "sources": [
+        "https://www.nhl.com/news/finland-canada-2026-olympics-game-recap-february-20",
+        "https://www.nhl.com/news/slovakia-usa-2026-olympics-game-recap-february-20",
+        "https://www.nhl.com/news/finland-slovakia-2026-olympics-bronze-medal-game-recap-february-21",
+        "https://www.iihf.com/tournaments/2026/2026-winter-olympics-men/standings"
+      ],
+      "direct": 0.11,
+      "single_pivot": 0.15,
+      "two_pivots": 0.11608
+    },
+    "Q18": {
+      "outcome": 0,
+      "reason": "Canada scored one.",
+      "sources": [
+        "https://www.iihf.com/tournaments/2026/2026-winter-olympics-men/standings"
+      ],
+      "direct": 0.07,
+      "single_pivot": 0.06,
+      "two_pivots": 0.06681
+    },
+    "Q19": {
+      "outcome": 0,
+      "reason": "USA won.",
+      "sources": [
+        "https://www.iihf.com/tournaments/2026/2026-winter-olympics-men/standings"
+      ],
+      "direct": 0.45,
+      "single_pivot": 0.52,
+      "two_pivots": 0.48116
+    },
+    "Q20": {
+      "outcome": 0,
+      "reason": "Switzerland lost in the quarters.",
+      "sources": [
+        "https://www.iihf.com/tournaments/2026/2026-winter-olympics-men/standings"
+      ],
+      "direct": 0.1575,
+      "single_pivot": 0.176,
+      "two_pivots": 0.12
+    }
+  }
+}

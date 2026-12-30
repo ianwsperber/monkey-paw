@@ -1,0 +1,14 @@
+{
+"statecraft":["International relations and security","Strategic power, cooperation, conflict, cross-border dependence and autonomy"],
+"institutions":["Government, law and rights","Public authority, budgets, institutional capacity, rights, liability and enforcement"],
+"production":["Production, trade and logistics","Physical output, inventories, flows of goods and services, substitution and bottlenecks"],
+"markets":["Firms, competition and prices","Business models, customer choices, entry, bargaining power, market structure and pricing"],
+"finance":["Finance and the wider economy","Capital, credit, insurance, asset values, public finances, inflation and demand"],
+"livelihoods":["Work, households and distribution","Employment, skills, income, affordability, inequality, care and informal activity"],
+"knowledge":["Science, education and technology","Invention, learning, diffusion, access to knowledge and technological capabilities"],
+"infrastructure":["Infrastructure and essential services","Networks, energy systems, transportation, communications and reliability"],
+"environment":["Resources, climate and ecosystems","Water, energy inputs, land, pollution, biodiversity and the stock of natural resources"],
+"health":["Health and human safety","Physical and mental health, injury, public health capacity and exposure to hazards"],
+"community":["Population, communities and place","Demographics, migration, housing, cohesion, geography and local institutions"],
+"information":["Information, culture and trust","Beliefs, norms, attention, media, public legitimacy, behavior and collective action"]
+}
