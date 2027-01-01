@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Accept status events that the Claude CLI prints after its final result. Every web research call stopped with CLI 2.1.358. Report a missing final answer plainly.
+
 ## 0.4.1 · Large study reporting · 2026-12-30
 
 - Split oversized synthesis inputs across isolated briefing calls, keeping all measurements with their test. Preserve the mapping in briefs.json and carry cited source records into final synthesis.

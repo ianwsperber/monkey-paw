@@ -56,6 +56,38 @@ class Isolation(unittest.TestCase):
         self.assertEqual(len(set(seen)), 3)
         self.assertFalse(any(Path(p).exists() for p in seen))
 
+    @patch("workers.shutil.which", return_value=True)
+    @patch("workers.subprocess.run")
+    def test_claude_events_after_result(self, runner, _):
+        from subprocess import CompletedProcess
+
+        import workers
+
+        def message(kind, **content):
+            return dict(type=kind, message=dict(content=[content]))
+
+        search = [
+            dict(type="system", subtype="init"),
+            message("assistant", type="tool_use", id="s1", name="WebSearch"),
+            message("user", type="tool_result", tool_use_id="s1"),
+        ]
+        final = dict(type="result", result='{"value":1}', modelUsage={"host": {}})
+        status = dict(type="system", subtype="task_summary")
+
+        def invoke(*events):
+            out = "\n".join(map(json.dumps, events))
+            runner.return_value = CompletedProcess([], 0, out, "")
+            return workers.invoke("claude", "host", "high", True, "packet")
+
+        for tail in ([], [status], [status, status]):
+            answer = invoke(*search, final, *tail)
+            self.assertEqual(answer["reply"], {"value": 1})
+            self.assertEqual(answer["searches"], 1)
+        failed = dict(type="result", subtype="error_during_execution")
+        for events in ([*search, status], [*search, failed, status]):
+            with self.assertRaisesRegex(ValueError, "no final answer"):
+                invoke(*events)
+
     def test_temporal_order(self):
         import worlds
 
