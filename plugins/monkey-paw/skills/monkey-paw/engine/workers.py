@@ -90,7 +90,9 @@ def invoke(provider, model, effort, web, prompt):
                 if web
                 else [json.loads(proc.stdout)]
             )
-            last = events[-1]
+            # Claude can print status events after its final result.
+            last = next((e for e in reversed(events) if "result" in e), None)
+            require(last, "Claude returned no final answer")
             raw = last["result"]
             models = list(last.get("modelUsage", {}))
             searches = None
